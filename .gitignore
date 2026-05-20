@@ -1,0 +1,9 @@
+# Obsidian UI state — high churn, not worth versioning
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# macOS junk
+.DS_Store
+
+# Trash (Obsidian's soft-delete)
+.trash/
