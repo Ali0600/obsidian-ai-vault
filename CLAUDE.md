@@ -146,6 +146,8 @@ Scan the wiki for:
 
 Report findings, propose fixes, wait for approval, then execute. Log the lint as `## [YYYY-MM-DD] lint | <domain>` with a summary.
 
+**For vault-wide or domain-wide lints:** use the `wiki-lint` skill (in `.claude/skills/wiki-lint/`) or the `/lint` slash command (`/lint apps`, `/lint stocks`, `/lint all`). The skill organizes the lint into five passes — structural, linking, content quality, growth (with web-search opportunities for missing data), and synthesis (cross-cutting connections and open questions) — and produces a single categorized findings report for approval.
+
 **For synthesis pages specifically:** use the `synthesis-review` skill (in `.claude/skills/synthesis-review/`). It codifies the two structural moves — proposing new section headings and spinning dense sections off into their own `concepts/` pages — and walks through the discuss-first restructuring flow. Triggers on phrases like "synthesis review", "lint the synthesis", or after a batch of ~5+ ingests on the same topic.
 
 ---
