@@ -18,7 +18,7 @@ _(no pages yet)_
 
 ## Synthesis
 
-_(no pages yet)_
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, marketing, growth, origin stories, failed pivots, lessons (0 sources, scaffold)
 
 ---
 
