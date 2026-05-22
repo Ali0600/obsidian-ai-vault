@@ -41,19 +41,28 @@ Each domain has the same structure:
 <domain>/
 ├── index.md         # Catalog of this domain's wiki pages
 ├── log.md           # Chronological log of ingests/queries/lints
-├── raw/
-│   ├── youtube/     # Pasted YouTube transcripts (kebab-case .md)
-│   ├── articles/    # Web-clipped articles (kebab-case .md)
-│   ├── pdfs/        # Reports, research, white papers (.pdf)
-│   └── notes/       # Quick personal notes / voice-memo transcripts (.md)
+├── raw/             # Immutable source material — subfolders by source type
+│   └── <type>/      # See "raw/ subfolders" below
 └── wiki/
     ├── entities/    # People, companies, products, frameworks, tools
     ├── concepts/    # Ideas, patterns, theses, mental models
-    ├── sources/     # Per-source summary pages (1 per raw file)
+    ├── sources/     # Per-source summary pages (1 per raw source or pair)
     └── synthesis/   # Cross-source analyses, comparisons, evolving theses
 ```
 
 `stocks/wiki/tickers/` also exists — per-ticker pages (e.g. `NVDA.md`, `AAPL.md`) live there.
+
+### raw/ subfolders
+
+`raw/` subfolders are **flexible** — create whatever subfolders make sense for the source types you're collecting in each domain. Common examples:
+
+- `youtube/` — pasted single-file YouTube transcripts.
+- `transcripts/` + `comments/` — the YouTube channel-downloader script's convention. Each video produces a paired `transcripts/<base>.md` and `comments/<base>.md` linked by a shared `pair:` field in YAML frontmatter. Treat the pair as one logical source.
+- `articles/` — web-clipped articles (e.g. via Obsidian Web Clipper).
+- `pdfs/` — reports, research, white papers.
+- `notes/` — quick personal notes, voice-memo transcripts.
+
+Hidden directories (anything starting with `.`, e.g. `raw/.state/`) are script bookkeeping and are excluded from `/status` checks and ingest workflows. Don't put real sources in them.
 
 ---
 
@@ -117,6 +126,8 @@ When the user adds a source and asks you to ingest it:
 9. **Confirm done** in chat with a brief recap of what was written.
 
 **Autonomy posture:** discuss first, then update. The user wants to stay involved per-source while the wiki is young. Don't write pages preemptively.
+
+**Batch mode:** for 5+ sources from the same feed (e.g., a YouTube channel's backlog, a folder of PDFs), use the `batch-ingest` skill instead of single-source ingest. It processes a wave of sources with one shared lens, handles YouTube transcript+comments pairs as single logical sources, only pauses for things that genuinely need a judgment call (new entity pages, contradictions, structural strain), and ends each wave with one recap. Suggested cadence: `/status` → wave of 5-8 → `synthesis-review` → next wave.
 
 ### 4.2 Query workflow
 
