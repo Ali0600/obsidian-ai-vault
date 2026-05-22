@@ -14,11 +14,15 @@ _(no pages yet)_
 
 ## Sources
 
-_(no pages yet)_
+- [[I Make 1.7M a Year in a Boring Niche]] — Bo / Savvy Nomad: US-expat-tax SaaS, $1.7M ARR, no-code Bubble stack, "boring niche" thesis (1 source)
+- [[My Two Apps Make 150K a Month Each]] — Nicole: 4 consumer apps, industrial UGC system at 400-500M monthly views, creator training course as core IP (1 source)
+- [[I Built a 20K App in 83 Days]] — Brian / Once: disposable-camera event app, "commitment metric" pre-build validation framework (1 source)
+- [[How I Work 77K Month Solopreneur]] — Marc Lou: 35 startups, 5% hit rate, $77K/month portfolio, single-threaded AI-coding routine (1 source)
+- [[I Made 1.5M from an App Youve Never Heard Of]] — Jordan / Parakeet Chat: AI chat for federal-prison inmates, $1.5M lifetime, split user/customer model (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, marketing, growth, origin stories, failed pivots, lessons (0 sources, scaffold)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, marketing, growth, origin stories, failed pivots, lessons (5 sources)
 
 ---
 
