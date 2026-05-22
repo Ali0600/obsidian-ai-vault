@@ -7,3 +7,7 @@
 
 # Trash (Obsidian's soft-delete)
 .trash/
+
+# Script bookkeeping under raw/ (YouTube downloader, etc.) — never vault content
+**/raw/.state/
+**/raw/**/.state/
