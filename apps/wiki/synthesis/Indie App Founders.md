@@ -31,7 +31,7 @@ _Pricing models, revenue tiers, freemium vs. paid-only, B2B vs. B2C, ARR/MRR mil
 
 ## Build stacks & tools
 
-_Frameworks (Next.js, Rails, etc.), backends, payments, auth, hosting. What's chosen and why. Wikilink to entity pages for specific tools when they appear._
+_Frameworks (Next.js, Rails, etc.), backends, payments, auth, hosting. What's chosen and why. **For a full tool-by-tool catalog + stack archetypes, see [[Build Stacks and Tools]].** This section keeps the cross-source pattern observations; that page is the inverse view (what tool → which sources)._
 
 - **No-code stack for non-technical operators:** Bubble + Framer + Ghost + Customer.io + Stripe + SavvyCal powers a $1.7M ARR business — [[I Make 1.7M a Year in a Boring Niche]].
 - **React Native + RevenueCat + Superwall** is the consumer-app default for paywalled mobile — [[My Two Apps Make 150K a Month Each]].
@@ -102,7 +102,7 @@ Looser channel observations and patterns that haven't (yet) spun off into focuse
 
 ## Marketing tools
 
-_Specific tools founders use to run those channels — newsletter platforms, scheduling, analytics, SEO tools, CRMs. Cross-reference with [[#Build stacks & tools]] when there's overlap._
+_Specific tools founders use to run those channels — newsletter platforms, scheduling, analytics, SEO tools, CRMs. Cross-reference with [[#Build stacks & tools]] when there's overlap. **For the full tool catalog see [[Build Stacks and Tools]].**_
 
 - **SideShift** — UGC creator inbound applications — [[My Two Apps Make 150K a Month Each]].
 - **Typeform** — creator application + onboarding — [[My Two Apps Make 150K a Month Each]].

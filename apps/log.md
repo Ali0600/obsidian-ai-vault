@@ -230,3 +230,24 @@ Lint findings:
 Synthesis page footer updated. apps/index.md updated with new Micro-SaaS Niche Playbook entry.
 
 Wave 5 can proceed cleanly. The synthesis page now has visible h3 structure across 5 of its 8 sections (Marketing channels, Growth tactics, Lessons, Origin stories, Failed pivots). The remaining flat sections (Monetization patterns, Build stacks & tools, AI-as-builder posture, Marketing tools) are all under threshold.
+
+## [2026-05-23] note | Created Build Stacks and Tools reference page
+
+User requested a consolidated reference page listing all tools and stack combinations across the wiki sources, since the tooling info had been scattered across 23 source pages and only partially captured in the synthesis page's Build stacks & tools section.
+
+Created `apps/wiki/concepts/Build Stacks and Tools.md` — a navigation hub structured in two halves:
+
+1. **Recurring stack archetypes** (10 archetypes): No-code SaaS, Lightweight indie mobile, Native iOS + AI-coding, Modern TypeScript SaaS, Cross-platform mobile (Flutter), Android-first / Google ecosystem, Open-source developer-tool, Cheap consumer-traffic, WordPress plugin / portfolio, Mobile B2C with industrial UGC. Each includes components, which sources use it, and best-fit guidance.
+
+2. **Tool catalog by category** (~80 tools): AI coding / dev tools, No-code / Low-code builders, Frontend / Mobile frameworks, Backend / Database, Hosting / Cloud Infrastructure, LLM / AI APIs, Payments / Subscription / Monetization, Analytics, Email, Customer support / Comms, Marketing / SEO, Creator / Community pipeline, Productivity / Ops, Content creation / Video / Recording, Scheduling / Cron, Compliance, Distribution / Marketplaces. Each entry: tool name + brief description + cost (where known) + which sources cite it.
+
+Plus a "What's notably missing from the wiki" section flagging tools commonly mentioned in indie hacker discourse but absent from our sources (Rails, Django, Bun, Convex, PlanetScale, Neon, etc.) — useful as a calibration on what *isn't* in the wiki yet.
+
+The page sits in `concepts/` (rather than `entities/`) because it's a reference compilation, not a single entity. The wiki schema doesn't have a "references" subfolder; concepts is the closest fit.
+
+Cross-references added:
+- Synthesis page's Build stacks & tools section now points to [[Build Stacks and Tools]] for the full catalog.
+- Synthesis page's Marketing tools section also points to [[Build Stacks and Tools]].
+- apps/index.md Concepts section updated with the new entry (cited as 23 sources since it consolidates all of them).
+
+This effectively addresses the "tool entity pages still on backlog" lint finding from previous synthesis-reviews — instead of 80 individual entity pages, we have one consolidated reference. Individual tool entity pages can still be created later if any single tool warrants deeper coverage (e.g., a Cursor entity page summarizing pricing tiers / capabilities / community).

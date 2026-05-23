@@ -25,6 +25,7 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[Content Flywheel]] — turn customer pain into compounding YouTube content via 4 explicit pain-harvesting touchpoints. Vikash / Bulk Mockup. (1 source)
 - [[Multi-Product Cross-Promotion]] — build a portfolio of related products for the same customer; bundles + post-purchase emails + segmented campaigns + settings-page banners. Horizontal counterpart to Tentpole Strategy. Katie / Barn2. (1 source)
 - [[Micro-SaaS Niche Playbook]] — Nick's 7-step framework for the slow-compound months between validation and traction. 1:1 ICP obsession + 1%-per-day improvement + asymmetric marketing curve. Sits between [[Commitment Metric]] (pre-build) and [[First 100 SaaS Customers Playbook]] (post-launch distribution) on the timeline. (1 source)
+- [[Build Stacks and Tools]] — cross-source reference: 10 stack archetypes + comprehensive tool catalog by category (AI coding / no-code / frontend / backend / hosting / LLM APIs / payments / analytics / email / marketing / creator pipeline / productivity / compliance / distribution). Inverse view of the synthesis page's Build stacks & tools and Marketing tools sections. (23 sources)
 
 ## Sources
 
