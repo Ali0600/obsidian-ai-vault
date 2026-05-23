@@ -67,3 +67,31 @@ The Marc Lou entity page was proposed but rejected. Schema rule added to `CLAUDE
 Synthesis page updated: the Commitment Metric bullet under Growth tactics shortened to a wikilink + one-line summary. Footer updated to reflect the review pass.
 
 apps/index.md updated: Entities and Concepts sections now have their first entries.
+
+## [2026-05-23] ingest | batch wave 2: 6 Starter Story sources + 5 concept pages
+
+Processed wave 2: the next-newest 6 unprocessed Starter Story transcripts from `apps/raw/transcripts/`. Wave 1 cumulative count was 5; total now 11.
+
+Sources processed:
+- [[I Spent 24 Hours With a SaaS Millionaire]] — Jeremy / Task Magic (browser-automation SaaS, sold for high-7-figures, Tentpole Strategy)
+- [[My App Makes 20K a Month]] — Ethan / Cut Coach (19yo dropout, niche combat-sport weight-cutting app)
+- [[How This App Makes 35K a Month]] — Flo / Money AI (German solo dev, expense tracker, Influencer-for-Equity partnership 10×'d MRR in a week)
+- [[Im 14 and I Built a 14K Month App]] — Evan / Locked (14yo gamified habit tracker, CPM-disciplined influencer playbook)
+- [[My App Made 120K in 24 Hours]] — Umberto / Flogga (yoga app, $120K launch via Lifetime Deal pre-launch)
+- [[I Built a 100K Month Android App]] — Steve / Joinable (AI calorie counter, ~$1M ARR, 80% from Android, 6-step Google Play Ads playbook)
+
+Concept pages created (user pre-approved concepts for Starter Story content):
+- [[Tentpole Strategy]] — ecosystem of SEO-specific spoke SaaS products funneling users to a core tentpole.
+- [[Influencer-for-Equity]] — single creator with profit-share, ~3 high-quality videos/month.
+- [[CPM-Disciplined Influencer Playbook]] — RPM-vs-CPM economics + four deal structures.
+- [[Lifetime Deal Launch]] — ~1-month pre-launch sequence + 3-tier LTD pricing + Telegram feedback flywheel.
+- [[Google Play Ads Playbook]] — 6-step Android-first framework + the Android-vs-iOS unit economics thesis.
+
+Synthesis page `Indie App Founders.md` updated to incorporate all 11 sources across the 8 scaffolded sections. Section counts now: Monetization ~12 bullets, Build stacks & tools ~14, Marketing channels ~16, Marketing tools ~9, Growth tactics ~17, Origin stories ~13, Failed pivots ~11, Lessons ~16.
+
+**Watch list flagged for next synthesis-review (held per user decision):**
+- Promote "AI-as-builder posture" to its own section (7+/11 sources explicitly use Cursor / Claude Code / Cloud Code as primary dev mechanism).
+- Marketing channels (~16) and Growth tactics (~17) are at/past the ~15-entry spin-off threshold. Either trim, group, or spin off subsections.
+- Influencer marketing now spans 3 distinct named frameworks ([[Influencer-for-Equity]], [[CPM-Disciplined Influencer Playbook]], and Nicole's UGC system from wave 1). Possibly its own meta-concept page or sub-grouping.
+
+19 unprocessed Starter Story transcripts remain in `apps/raw/transcripts/`. Next: run `synthesis-review` before wave 3, or proceed directly to wave 3 if user prefers.
