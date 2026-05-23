@@ -408,3 +408,38 @@ Wave 7 watch list for next synthesis-review:
 - **Anton's "$200K/month paid ads"** is the highest paid-acquisition spend on the channel. Watch for adjacent paid-spend stories.
 
 Commit: wave 7 ingest + synthesis-review wave 7 as a single revertible unit (6 source pages + 2 new concept pages + 2 existing concept pages extended + synthesis structural pass + index + this log entry).
+
+## [2026-05-23] ingest | batch wave 8: 6 sources + 3 concept pages — backlog drained
+
+Processed the final 6 transcripts in the unprocessed backlog (2025-10-30 → 2025-11-18). **Backlog is now drained to 0 processable transcripts.** Only xeUhKuJbeWQ ("I Built 4 SaaS Apps to $100K MRR") remains unprocessable due to empty transcript file; will ingest if/when the transcript becomes available. Light synthesis integration only — full synthesis-review structural pass just happened in wave 7.
+
+Sources added (6):
+
+- [[How We Built It 30K Month Mobile App]] — Eyal + Yali / Prop GPT: AI sports-betting analytics, $30K MRR. **The "great distribution, bad product" inversion** — stuck at $1-2K MRR with high download volume → diagnosed product failure via trial-to-paid gap → 4 months of zero marketing while rebuilding from scratch → $30K MRR in 10 weeks post-relaunch. 48% trial-to-paid post-rebuild.
+- [[My Website Makes 35K Month Built in 3 Hours]] — Pontus + Victor / Cursor Directory: directory of Cursor rules + MCPs **built in 3 hours on a flight to France**. $35K/month, **99.8% margins, $525/month operating cost, 3 hours/month maintenance**. Design-as-moat thesis. Launched via X (~1M impressions) + HN front page + organic YouTube coverage.
+- [[How I Built It 400K Month Mobile App Gravl]] — Julian / Gravl: AI fitness app from Argentina, **$400K/month ($440K last month)**, 70K+ subscribers. **Cloned Fitbot's UI/UX + built a proper workout engine**. Distribution: Reddit launch → paid ads → Spanish-language translation + South-America targeting at <$50/day ads.
+- [[I Flipped 4 Apps and Made 500000]] — Lots / London: **$500K+ across 4 flips since 2022** (Bible Buddy + Magic Music + Toxic Traits + Pray Screen). Builds to $10-20K MRR, flips for cash. 1.2M-Christian-email-list as durable infrastructure. Notably: **Lots's Pray Screen is the explicit origin Mat copied for Prayer Lock** ([[I Built a 20K Month Mobile App in 6 Months]]).
+- [[I Built 3 SaaS Apps to 200K MRR Here's My Exact Playbook]] — Mike / Australia: 5-SaaS bootstrap holding company at **$200K+ MRR combined, never had a failure**. 10-step playbook + 4 co-founders + 25% each + multi-stage LTD funding + anti-AI-API-dependency thesis.
+- [[I Vibe Coded a 12K Month Mobile App Stoppr Breakdown]] — David Adias / France: ex-quant-trader vibe-coded a near-1:1 clone of Quitter ($200K/mo US app). **Switched: alcohol → sugar, US → France, mixed audience → Gen Z women.** $12K MRR in 5 months. The most explicit clone-with-niche-switch case study.
+
+Concept pages spun off (3):
+
+- [[Build-to-Flip Playbook]] — Lots primary. 7-step build-to-flip framework: spot trends → pick niche where you have an edge → make single-player → highly shareable OR high retention → simple tech stack for handoff → UGC + Meta Ads → sell at $10-20K MRR to 3rd-highest bidder. **The "stack cash + financial freedom" philosophy.** Distinct from [[Portfolio of Income Streams]] (keep-and-compound).
+- [[10-Step LTD-Funded SaaS Playbook]] — Mike primary. **Multi-stage lifetime-deal funding** (private LTD → content writing → AppSumo LTD → final closing LTD → MRR transition). Bootstrap to $10K+ MRR. Distinct from [[Lifetime Deal Launch]] (Umberto's 1-day peak launch). Structural prerequisites: 4 co-founders + 25% each + designer in founding team + anti-AI-API-dependency.
+- [[App Cloning Playbook]] — synthesized cross-source playbook across **7+ sources** (David, Julian, Mat, Ethan, George, Max, Maddox). Four sub-variants: 1:1 clone + niche/geography/demographic switch / clone UI/UX + improve engine / copy onboarding patterns / inspired-by-but-different. **The most aggressive operationalization of "validated but better" anti-novelty thesis** (now at 7+ sources total with this consolidation).
+
+Other notable observations from wave 8:
+
+- **"Great distribution, bad product" inversion** (Eyal + Yali) is the inverse of Flo's "distribution is the bottleneck" thesis. Both can be true — the diagnostic is the **trial-to-paid gap**. Added as a synthesis bullet under Growth tactics → Product+build.
+- **"Co-founders as structural primitive"** thesis now at 7+ sources (Mike, Anton, Loic, Hassam, Sweeney brothers, Eyal+Yali, Pontus+Victor). Strong cross-source pattern — added Recurring-shapes bullet.
+- **VC-disillusionment → bootstrap pivot** pattern now at 5+ sources (Brian, Mickey, Umberto, Gil, Lots). Could surface as a sub-cluster on next synthesis-review.
+- **"Target non-US markets / language localization"** now at 4 sources (Flo, Steve, Julian, David) — concept-page candidate.
+- **Mat's Prayer Lock origin is officially traced** — Mat ([[I Built a 20K Month Mobile App in 6 Months]]) explicitly built off of Pray Screen (Lots's flipped app, [[I Flipped 4 Apps and Made 500000]]). Same mechanic, two viable winners — Lots flipped at ~$15K MRR; Mat kept and scaled to $20K MRR.
+- **Lots's "1.2M-Christian-email-list moat that survives the flip"** is a novel data point on audience-as-moat — the email list compounds across multiple flipped apps.
+- **Pontus's "design as moat in AI-generated-content world"** strongly reinforces (and extends) the "simplicity as moat" thesis. Now 5+ sources for the broader UX/design-as-moat pattern.
+
+Light synthesis integration: AI-as-builder count → 37+/49; "Validated but better" → 7+ sources; "Co-founders as structural primitive" added; "Standing on shoulders of giants UI copying" consolidated into [[App Cloning Playbook]] reference; new diagnostic bullet for Eyal+Yali; updated "Target non-US markets" to 4 sources; updated "Ruthless simplicity as moat" to 5+ sources with Pontus.
+
+**Apps domain is now at 49/50 ingested** (1 unprocessable empty transcript). Future ingestion will be incremental as new Starter Story transcripts land. Next structural synthesis-review can be invoked any time — wave 8 watch list (recorded in synthesis page footer) will drive it.
+
+Commit: wave 8 ingest as a single revertible unit (6 source pages + 3 new concept pages + synthesis light integration + index + this log entry).

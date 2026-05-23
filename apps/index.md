@@ -37,7 +37,10 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[Content-First Validation Playbook]] — synthesized "validate-before-building" inversion across 3 sources (Push School + Glow Up + Coherence/Sweeney brothers). Three mechanisms: fake-footage validation video, TikTok hashtag + comment mining, X-thread escalator. Particularly powerful for visual consumer apps with visualizable mechanics. (3 sources)
 - [[Pre-Sale Validation Playbook]] — Gil's 4-step pre-sale framework: build audience → email list → do the math → run paid pre-sale with money-back guarantee + tiered Hormozi-style offer. Subscribr made **$20K in 2-3 days BEFORE writing product code**. Distinct from waitlist playbooks (which gather signups, not payment). (1 source)
 - [[YouTube Creator Partnership Playbook]] — Loic's systematic playbook for working with YouTube creators at scale (500+ creators partnered). 4-step system + optional creator-as-co-founder variant. YouTube long-form > TikTok for SaaS conversion because predictable views + compounding evergreen content + repurposable. (1 source)
-- [[Build Stacks and Tools]] — cross-source reference: 10 stack archetypes + comprehensive tool catalog by category (AI coding / no-code / frontend / backend / hosting / LLM APIs / payments / analytics / email / marketing / creator pipeline / productivity / compliance / distribution). Inverse view of the synthesis page's Build stacks & tools and Marketing tools sections. (43 sources)
+- [[Build-to-Flip Playbook]] — Lots's 7-step playbook for building apps to $10-20K MRR then flipping for cash on MicroAcquire/Twitter. 4 flips totaling $500K+ since 2022. Single-player + highly shareable OR high-retention + simple tech stack + UGC + Meta Ads + sell to 3rd-highest bidder for fast close. Distinct from [[Portfolio of Income Streams]] (keep-and-compound). (1 source)
+- [[10-Step LTD-Funded SaaS Playbook]] — Mike's 10-step framework for bootstrapping B2B SaaS via multi-stage lifetime-deal funding (private LTD → content writing → AppSumo LTD → final closing LTD → MRR transition). 3 live SaaS at $200K+ MRR combined, never had a failure. 4 co-founders + 25% each as structural primitive. Anti-AI-API-dependency thesis. Distinct from [[Lifetime Deal Launch]]. (1 source)
+- [[App Cloning Playbook]] — synthesized cloning playbook across 7+ sources. Four sub-variants: 1:1 clone + niche/geography/demographic switch (David/Stoppr), clone UI/UX + improve engine (Julian/Gravl, Mat), copy onboarding patterns (Ethan/George/Max/Hassam), inspired-by-but-different (Maddox). Unifying: validate via existing-app revenue + don't copy the niche + adopt proven UI patterns + ship faster. The most aggressive operationalization of "validated but better." (7 sources)
+- [[Build Stacks and Tools]] — cross-source reference: 10 stack archetypes + comprehensive tool catalog by category (AI coding / no-code / frontend / backend / hosting / LLM APIs / payments / analytics / email / marketing / creator pipeline / productivity / compliance / distribution). Inverse view of the synthesis page's Build stacks & tools and Marketing tools sections. (49 sources)
 
 ## Sources
 
@@ -84,10 +87,16 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[My Apps Failed Until I Discovered This Playbook 35K Month Apps]] — Loic / Drop Magic + Minea: French founder, 10+ SaaS launched, 3 successful via YouTube creator partnerships at 500+ creator scale. Minea peaked $750K MRR. 5 years of pre-product silence first (1 source)
 - [[How He Makes 250K Per Month From a Simple App Letterly Breakdown]] — Anton / Letterly: voice-to-well-written-text mobile app, $250K/month, 30K MAU, 20K paid subs. Ruthless simplicity as moat. $200K/month paid ads. 15 years of failures before (1 source)
 - [[Our Mobile App Made 85K in 8 Months]] — Jack + Nick Sweeney / Coherence: breath-work app, $85K total in 8 months. X-thread-escalator content-first validation. Sibling co-founders. Nick's athletic-injury-to-breath-work-recovery origin (1 source)
+- [[How We Built It 30K Month Mobile App]] — Eyal + Yali / Prop GPT: AI sports-betting analytics, $30K MRR. The "great distribution, bad product" inversion — 4 months of zero marketing while rebuilding from scratch saved the app (1 source)
+- [[My Website Makes 35K Month Built in 3 Hours]] — Pontus + Victor / Cursor Directory: directory of Cursor rules built in 3 hours on a flight to France. $35K/month, 99.8% margins, $525/month operating cost, 3 hours/month maintenance (1 source)
+- [[How I Built It 400K Month Mobile App Gravl]] — Julian / Gravl: AI fitness app from Argentina, $400K/month, 70K+ subscribers. Cloned Fitbot UI/UX + built proper workout engine. Spanish-language + South-America paid ads (1 source)
+- [[I Flipped 4 Apps and Made 500000]] — Lots / London: $500K+ across 4 flips since 2022 (Bible Buddy + Magic Music + Toxic Traits + Pray Screen). The build-to-flip playbook. 1.2M-Christian-email-list as durable infrastructure (1 source)
+- [[I Built 3 SaaS Apps to 200K MRR Here's My Exact Playbook]] — Mike / Australia: 5-SaaS bootstrap holding company at $200K+ MRR combined, never had a failure. The 10-step LTD-funded SaaS playbook. 4 co-founders + 25% each (1 source)
+- [[I Vibe Coded a 12K Month Mobile App Stoppr Breakdown]] — David Adias / France: ex-quant-trader vibe-coded a near-1:1 clone of Quitter (sugar instead of alcohol, France instead of US, Gen Z women). $12K MRR in 5 months (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (43 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (49 sources)
 
 ---
 

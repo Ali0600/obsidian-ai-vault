@@ -1,0 +1,157 @@
+*A consolidated playbook for **building a successful app by cloning an already-successful one** — with multiple distinct variants observed across **7+ sources** on this channel. The unifying principle: **don't invent the demand; relocate it.** Sub-variants: **1:1 clone + niche/geography switch** (David/Stoppr — cloned Quitter), **clone UI/UX + improve engine** (Julian/Gravl — cloned Fitbot UI but built better workouts; Mat/Prayer Lock — copied Praycreen mechanic), **copy onboarding patterns** (Ethan/Cut Coach, George/Wrestle AI from Opel/Cali, Max for every new app, Hassam for Launch Fast), **inspired-by-but-different** (Maddox/Duckmath). The shared foundation: validate via existing-app revenue + adopt proven UI patterns + ship faster than competitors could.*
+
+# App Cloning Playbook
+
+The dominant "build something completely new" orthodoxy has been quietly losing ground on this channel. As of wave 8, **7+ sources** have explicitly endorsed varying degrees of cloning successful apps as their go-to-market mechanism. This concept page synthesizes the variants and the unifying principles.
+
+## When app cloning works
+
+- **You can identify a clearly successful app in a viable adjacent niche.** Sensor Tower + App Store top-charts research validates the source app's revenue.
+- **The source app's value proposition translates to your target niche/geography/demographic without losing core appeal.** Quitter (quit alcohol) → Stoppr (quit sugar) translates cleanly because the mechanic is "quit a habit + track progress."
+- **You can execute faster than the source app's team.** AI coding tools + Figma MCP + reusable templates have collapsed the build window to weeks.
+- **You're not directly competing with the source app for the same customers.** Switch niche, geography, or demographic to avoid head-to-head competition.
+
+It does *not* work for:
+
+- Categories with strong network effects (cloning Uber-for-X without driver supply doesn't work).
+- Products requiring brand reputation built over years (consulting, education).
+- Founders unwilling to learn what makes the source app work — you can't clone what you don't understand.
+
+## The four sub-variants
+
+### Variant 1: 1:1 clone with niche/geography/demographic switch (David / Stoppr)
+
+The most aggressive variant. **Copy everything but the niche.**
+
+- **Source app:** Quitter ($200K/month, US, Gen Z teen-founder team).
+- **David's clone:** Stoppr ($12K/month, France, Gen Z women, sugar-cravings).
+- **What was identical:** Onboarding flow + screen layouts + most UI elements.
+- **What changed:** Color (black → pink), category (alcohol → sugar), geography (US → France), demographic targeting (general → Gen Z women).
+
+> *"I changed black to pink, I replaced [their content] with sugar, and then done."* — David
+
+The trick: the source app's customers are in a different market segment. You're not stealing them; you're capturing the analogous customer in your switched market.
+
+### Variant 2: Clone UI/UX + improve the underlying engine (Julian / Gravl)
+
+The "better mousetrap" variant.
+
+- **Source app:** Fitbot — major incumbent, beautiful UX, but actual workouts were "weird and sometimes dangerous."
+- **Julian's clone:** Gravl — adopted Fitbot's UI/UX wholesale but built a **proper workout-generation engine** with serious business logic (equipment + weekly goal + consistency + gender/weight/age + training split).
+- **Result:** $400K/month.
+
+> *"This is it. We need to build Fitbot UI/UX with an actual proper workout engine."* — Julian
+
+The trick: the source app's UX is good but its core mechanic is broken. You inherit the marketing-validation while delivering the actual value the marketing promises.
+
+### Variant 3: Copy onboarding + add your differentiation (Mat / Ethan / George / Max / Hassam)
+
+The "stand on shoulders of giants UI copying" pattern — now 5+ sources.
+
+- **Mat / Prayer Lock:** Copied Praycreen (Pray Screen by Lots) mechanic — block apps until you pray.
+- **Ethan / Cut Coach:** Copied UI/onboarding patterns from successful adjacent apps before AI involvement.
+- **George / Wrestle AI:** Copied onboarding from Opel + Cali specifically.
+- **Max / 28 apps:** Studies 2-3 competitors per new app before defining the core feature.
+- **Hassam / Launch Fast:** Took Legacy X's existing systems + SOPs + workflows + combined with his own private-label process.
+
+> *"Some great onboarding processes are Opel, Cali, just look up whatever apps that are high converting. Copy their onboarding and apply the same elements to your onboarding."* — George
+
+The trick: onboarding is the conversion gate. Source apps have spent years A/B testing theirs. Copy + add your branding + adjust niche-specific copy.
+
+### Variant 4: Inspired-by-but-different (Maddox / Duckmath, Pri / Wellness Company)
+
+The lightest variant.
+
+- **Maddox:** Saw a younger TikToker doing the unblocked-games-AdSense play → built his own (Duckmath) at higher scale.
+- **Pri:** Saw the consumer-app health space → built 3 wellness apps using his domain expertise to differentiate from generic competitors.
+
+Distinction from cloning proper: the source app provides the *category proof* but not the specific UI/onboarding patterns to copy.
+
+## The unifying playbook
+
+Whichever variant you're running, the validation + execution sequence is similar:
+
+### Step 1: Find a successful source app
+
+- Browse App Store top categories.
+- Use **Sensor Tower** to confirm revenue numbers.
+- Watch YouTube interviews / podcasts about the founders (Quitter / Fitbot / Praycreen all had public coverage).
+
+### Step 2: Validate the niche-switch
+
+- **Google Trends** — is the new niche's keyword growing? (David's "stop sugar" was on a 5-year growth trend.)
+- **TikTok + Instagram hashtag research** — are influencers in the new niche talking about the problem?
+- **Existing-spend signal** — does the audience pay for adjacent products? (David's Korean-skincare ideal example: people already spend on real procedures.)
+
+### Step 3: Screenshot every screen of the source app
+
+- **Mobbin.com** or **screen.design.com** — download all screenshots of a target app in one click.
+- Import to Figma via the Figma plugin.
+- ~80% of screens import near-perfect; minor edits where discrepancies exist.
+
+### Step 4: Use Cursor + Figma MCP to build
+
+- Prompt: *"Please make the same screen with the same visual elements, same color, same image."*
+- **With Figma MCP, build time drops from ~1 month to ~2 weeks for full MVP.** (David's specific data point.)
+
+### Step 5: Differentiate where it matters
+
+- **Color + branding:** match the new niche (pink for Gen Z women).
+- **Copy:** rewrite for new niche / language.
+- **Core engine:** if Variant 2, this is where you actually improve the value delivery.
+- **Distribution:** target the audience-owners (influencers, communities, marketplaces) in your new niche.
+
+## "Don't copy the niche"
+
+Pat Walls's articulated rule, agreed-on across sources:
+
+> *"It's totally okay to copy an app, and actually I think that's the right thing to do, especially when you're starting out. The only thing that you shouldn't do is don't copy the niche. You don't want to go and take their customers, take everything they did, and put it to a different niche. You're not taking their customers."*
+
+The shift creates a non-overlapping market — both apps win simultaneously.
+
+## Why this works (the meta-thesis)
+
+In a world where:
+
+- **Building is cheap** (AI coding tools collapse build time).
+- **Validation is the hard part** (most products fail because nobody wants them).
+- **Distribution is the moat** (audience access is the scarce resource).
+
+Cloning relocates a validated demand signal into a new market where you have distribution advantages. The validation is done for you; you compete on execution + niche-specific advantages.
+
+This is the same pattern as Anton's "validated but better" thesis ([[How He Makes 250K Per Month From a Simple App Letterly Breakdown]]) and Mike's "pick an idea that's been done before" ([[10-Step LTD-Funded SaaS Playbook]]).
+
+## Anti-patterns
+
+- **Cloning in the same niche.** You're now competing for the source app's customers — they have the brand + first-mover + distribution. You'll lose.
+- **Cloning without revenue verification.** Just because it's #1 in the App Store doesn't mean it's profitable. Sensor Tower verification is non-negotiable.
+- **Copying onboarding without copying conversion intent.** The flow exists for a reason. Don't strip-mine UI patterns without understanding why they work.
+- **Cloning categories that require network effects.** Doesn't work for marketplaces, social platforms, multiplayer games. Stick to single-player categories (per [[Build-to-Flip Playbook]]'s same insight).
+- **Believing you can't add value because you didn't invent the concept.** You can — through niche switch, geography switch, demographic switch, or engine improvement. The concept is the easy part; execution is hard.
+
+## Cross-source connections
+
+- **Reinforces "validated but better" / anti-novelty thesis** — 6+ sources now (Anton, Loic, Mat, Lara, Hassam, George, Mike). Cloning is the most direct executable version of "validated but better."
+- **Reinforces [[Build-to-Flip Playbook]]** — Lots's flipped apps (Bible Buddy, Magic Music, Toxic Traits, Pray Screen) all started as recognizable category clones with niche-switches. The flip strategy depends on cloning working.
+- **Reinforces [[10-Step LTD-Funded SaaS Playbook]]** — Mike's "pick an idea that's been done before" is essentially the cloning thesis applied to B2B SaaS instead of consumer mobile.
+
+## Closing principle
+
+> *"Fastest way to make some money right now is to do one-to-one copy of a very successful app. Change the colors, change the niche, change the demographic. Don't copy the niche — that would mean competing for the same customers."* — David (Stoppr)
+
+## Sources
+
+- [[I Vibe Coded a 12K Month Mobile App Stoppr Breakdown]] — David Adias / Stoppr: 1:1-clone + niche/geography/demographic switch variant.
+- [[How I Built It 400K Month Mobile App Gravl]] — Julian / Gravl: clone UI/UX + improve engine variant.
+- [[I Built a 20K Month Mobile App in 6 Months]] — Mat / Prayer Lock: copy mechanic + change category variant.
+- [[My App Makes 20K a Month]] — Ethan / Cut Coach: copy onboarding patterns variant.
+- [[How I Grew My Mobile App to 17K Per Month]] — George / Wrestle AI: copy onboarding from Opel/Cali variant.
+- [[I Make 10K Month From 28 Apps]] — Max: study 2-3 competitors per new app variant (portfolio-velocity scale).
+- [[I Make 15K a Month From One Website]] — Maddox / Duckmath: inspired-by-but-different variant.
+
+## Related
+
+- [[Build-to-Flip Playbook]] — cloning is the build mechanism that feeds the flip strategy
+- [[10-Step LTD-Funded SaaS Playbook]] — Mike's anti-novelty thesis at B2B SaaS scale
+- [[Boring Niche Thesis]] — adjacent "build where validation already exists" framing
+- [[Indie App Founders]] — synthesis
