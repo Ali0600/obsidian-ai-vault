@@ -112,3 +112,32 @@ Lint findings (no action taken, just flagged):
 - No contradictions, redundancies, or stale claims surfaced.
 
 Footer updated on the synthesis page. apps/index.md updated with the new meta-concept page entry. Next watch list (post-25 sources): Lessons (~16) and Failed pivots (~11) may want spin-off attention if they cross ~20 entries.
+
+## [2026-05-23] ingest | batch wave 3: 6 Starter Story sources + 4 concept pages
+
+Processed wave 3: the next-newest 6 unprocessed transcripts from `apps/raw/transcripts/`. Wave 2 cumulative was 11; total now 17.
+
+Sources processed:
+- [[I Make 250K a Month From 13 Businesses]] — Jackie: portfolio of 13 SEO/SaaS products, daily YouTube as insurance against AI-Overviews disruption
+- [[I Make 17K a Month With One Strategy]] — Ben / Follow Buddy: $0 ad spend, 100% organic YouTube search, detailed awareness-ladder playbook
+- [[I Make 60K a Month From the Most Boring SaaS]] — Thomas / Packager: Microsoft Intune deployment tool, Bubble.io stack, MVP partnerships
+- [[How This 250K SaaS Got Its First 100 Users]] — Joseph / Super Demo: AI interactive demos, $3M ARR, 3-step "first 100 customers" framework
+- [[I Built a 10K SaaS Using Other Peoples Customers]] — Ivan / Lancer: AI agent for Upwork, Connector Strategy with Upwork coaches as affiliates
+- [[Zero to 40K With One Marketing Channel]] — Mickey / Late: social-media API, $0 → $40K MRR in 7 months on unified Google Search Stack
+
+Concept pages created (user pre-approved concepts for Starter Story content):
+- [[YouTube Search Playbook]] — combines Ben's search-SEO mechanics with Jackie's daily-upload inventory approach. YouTube as search engine, not broadcast.
+- [[First 100 SaaS Customers Playbook]] — Joseph's 3-step framework: low-hanging-fruit SEO + things that don't scale (publicly) + distribution density.
+- [[Connector Strategy]] — Ivan's one-layer-above-ICP affiliate model. Also pulls in Thomas's Microsoft MVP partnerships as a parallel case.
+- [[Google Search Stack]] — Mickey's unified organic + paid Google framework on one keyword set.
+
+Synthesis page `Indie App Founders.md` updated incrementally across all 8 sections. Multiple sections now past the ~15-entry spin-off threshold (Growth tactics ~25, Marketing channels ~19, Lessons ~22, Origin stories ~18). Footer explicitly flags this — next synthesis-review should run BEFORE wave 4 starts.
+
+**Cross-source themes surfaced in wave 3 (for synthesis-review attention):**
+- "Single-channel obsession vs. distribution density" — Mickey hit $40K on one channel; Joseph runs 4-5 channels at scale. Both work; stage-dependent.
+- YouTube as search engine (Ben + Jackie) emerging as a major channel pattern, distinct from broadcast YouTube.
+- "Boring niche" thesis reinforced (Thomas joins Bo) — could warrant its own concept page.
+- AI agents on top of existing platforms (Lancer / Upwork; references to Fiverr / Pinterest / Poshmark / Photoshop adjacencies) — recurring app-category framing.
+- Agency-owner-pivots-to-product pattern (Ivan + Ben + others) — distinct origin-story shape from the engineer-leaving-bigco pattern.
+
+13 unprocessed Starter Story transcripts remain in `apps/raw/transcripts/` after wave 3. Recommended next: run `synthesis-review` to address section size + emerging themes before wave 4.

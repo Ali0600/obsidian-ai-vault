@@ -17,6 +17,10 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[Lifetime Deal Launch]] — ~1-month pre-launch warm-up + 3-tier LTD pricing + time/spot limits + Telegram feedback flywheel. Umberto (Flogga) (1 source)
 - [[Google Play Ads Playbook]] — 6-step framework for Android-first consumer apps via Google Ads, including the contrarian Android-first thesis. Steve (Joinable) (1 source)
 - [[Influencer Marketing for Indie Apps]] — meta-concept comparing the three influencer playbooks (equity, UGC system, CPM-disciplined) along depth-of-partnership × number-of-partners. (3 sources)
+- [[YouTube Search Playbook]] — treat YouTube as a search engine, not broadcast. Search-SEO mechanics (Ben) + daily-upload inventory (Jackie). (2 sources)
+- [[First 100 SaaS Customers Playbook]] — Joseph's 3-step framework: low-hanging-fruit SEO → things that don't scale → distribution density. (1 source)
+- [[Connector Strategy]] — partner with one layer above your ICP (coaches, MVPs) as high-commission affiliates. (2 sources)
+- [[Google Search Stack]] — unified organic + paid Google playbook on one keyword set. Mickey / Late. (1 source)
 
 ## Sources
 
@@ -31,10 +35,16 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[Im 14 and I Built a 14K Month App]] — Evan / Locked: 14yo gamified habit tracker, $14K/month, CPM-disciplined paid-influencer playbook with 4 deal structures (1 source)
 - [[My App Made 120K in 24 Hours]] — Umberto / Flogga: yoga teacher app, $120K+ launch day via Lifetime Deal pre-launch sequence (1 source)
 - [[I Built a 100K Month Android App]] — Steve / Joinable: AI calorie counter, ~$1M ARR, 80% revenue from Android, 6-step Google Play Ads playbook (1 source)
+- [[I Make 250K a Month From 13 Businesses]] — Jackie: portfolio of 13 businesses ($250K/month total), daily YouTube as insurance after AI Overviews wiped his content sites (1 source)
+- [[I Make 17K a Month With One Strategy]] — Ben / Follow Buddy: Instagram unfollower tracker, $20K MRR, $0 ad spend, 100% organic from YouTube search SEO (1 source)
+- [[I Make 60K a Month From the Most Boring SaaS]] — Thomas / Packager: Microsoft Intune deployment tool, $60K/month, Bubble.io stack + MVP partnerships, reinforces boring-niche thesis (1 source)
+- [[How This 250K SaaS Got Its First 100 Users]] — Joseph / Super Demo: AI interactive demos, $3M ARR, 3-step "first 100 customers" playbook (1 source)
+- [[I Built a 10K SaaS Using Other Peoples Customers]] — Ivan / Lancer: AI agent for Upwork, $10K MRR via Connector Strategy (one layer above ICP as affiliates) (1 source)
+- [[Zero to 40K With One Marketing Channel]] — Mickey / Late: developer-friendly social-media API, $40K MRR in 7 months, unified Google Search Stack (organic + paid) (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, marketing, growth, origin stories, failed pivots, lessons (11 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (17 sources)
 
 ---
 
