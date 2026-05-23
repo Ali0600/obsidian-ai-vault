@@ -95,3 +95,20 @@ Synthesis page `Indie App Founders.md` updated to incorporate all 11 sources acr
 - Influencer marketing now spans 3 distinct named frameworks ([[Influencer-for-Equity]], [[CPM-Disciplined Influencer Playbook]], and Nicole's UGC system from wave 1). Possibly its own meta-concept page or sub-grouping.
 
 19 unprocessed Starter Story transcripts remain in `apps/raw/transcripts/`. Next: run `synthesis-review` before wave 3, or proceed directly to wave 3 if user prefers.
+
+## [2026-05-23] lint | synthesis review wave 2: Indie App Founders
+
+Ran `synthesis-review` on `apps/wiki/synthesis/Indie App Founders.md` after wave 2 (11 sources, ~115 bullets across 8 sections). Two structural moves approved and executed:
+
+1. **New section: AI-as-builder posture.** 7+/11 sources explicitly use AI coding tools (Cursor, Claude Code, Cloud Code, Cloud Co-Work) as primary dev mechanism — strong cross-source thread that was scattered across Build stacks & tools and Lessons. Promoted to its own section with 7 bullets covering: AI as the new tech stack, build time collapse, Conductor parallel CC instances, "AI not good at design" carve-out, "tech stack matters less than execution speed" cross-source quote, Marc Lou's contra-productivity-tool-maximalism posture, and the downstream consequence (distribution / validation / marketing become durable advantages). Build stacks & tools dropped from ~14 → ~9 bullets.
+
+2. **Spin-off: Influencer Marketing for Indie Apps meta-concept page.** Three named playbooks (Influencer-for-Equity, UGC creator system, CPM-Disciplined) are now tracked in the wiki; created `apps/wiki/concepts/Influencer Marketing for Indie Apps.md` to consolidate the comparison with a depth-of-partnership × number-of-partners spectrum, a "how to pick" decision table, and cross-cutting force multipliers (Meta-Ads repurposing, non-US markets, first-15-seconds rule, app-profile social handles). Marketing channels dropped from ~16 → ~12 bullets by consolidating the four influencer-related bullets into one summary bullet pointing at the new meta-concept page. The "Compare with adjacent frameworks" sections in `Influencer-for-Equity.md` and `CPM-Disciplined Influencer Playbook.md` were also shrunk to single sentences linking to the meta-concept page.
+
+Growth tactics intentionally kept at ~17 bullets — most are wikilink directory entries to focused concept pages, so the density is functional rather than disorganized.
+
+Lint findings (no action taken, just flagged):
+
+- Many tools (Cursor, Stripe, RevenueCat, Supabase, Figma, Superwall, etc.) recur across multiple sources but exist only as plain text. Per the user's rule, tools and websites ARE worth tracking — these are candidates for entity pages but creating 10-15 tool pages now would be a big diff for marginal value. Better created on-demand when a query motivates the need.
+- No contradictions, redundancies, or stale claims surfaced.
+
+Footer updated on the synthesis page. apps/index.md updated with the new meta-concept page entry. Next watch list (post-25 sources): Lessons (~16) and Failed pivots (~11) may want spin-off attention if they cross ~20 entries.

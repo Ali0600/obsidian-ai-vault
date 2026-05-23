@@ -78,10 +78,7 @@ The most-skipped step. Most outreach is "love your content, want to work togethe
 
 ## Compare with adjacent frameworks
 
-- **[[CPM-Disciplined Influencer Playbook]]** — the *opposite* approach: many creators, flat or CPM contracts, RPM-vs-CPM economic discipline. Works at scale; works for founders who'd rather spend time on math than relationships.
-- **UGC creator system** (Nicole, from wave 1) — yet another model: 200+ small creators managed via a structured course + Discord + CRM. Industrial-scale UGC.
-
-All three influencer-marketing approaches *work* — the right one depends on founder personality, capital, and stage.
+See [[Influencer Marketing for Indie Apps]] for the full comparison of this playbook against [[CPM-Disciplined Influencer Playbook]] (many-creator paid contracts) and Nicole's UGC creator system (industrial-scale managed pipeline). All three work; the right one depends on founder personality, capital, and stage.
 
 ## Sources
 

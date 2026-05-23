@@ -16,6 +16,7 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[CPM-Disciplined Influencer Playbook]] — RPM-vs-CPM economics + four standardized deal structures. Evan (Locked) (1 source)
 - [[Lifetime Deal Launch]] — ~1-month pre-launch warm-up + 3-tier LTD pricing + time/spot limits + Telegram feedback flywheel. Umberto (Flogga) (1 source)
 - [[Google Play Ads Playbook]] — 6-step framework for Android-first consumer apps via Google Ads, including the contrarian Android-first thesis. Steve (Joinable) (1 source)
+- [[Influencer Marketing for Indie Apps]] — meta-concept comparing the three influencer playbooks (equity, UGC system, CPM-disciplined) along depth-of-partnership × number-of-partners. (3 sources)
 
 ## Sources
 

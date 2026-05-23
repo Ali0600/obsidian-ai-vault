@@ -115,10 +115,7 @@ At ~$800 payment for ~1M views, the effective CPM was $0.80. At ~$3,000 revenue,
 
 ## Compare with adjacent frameworks
 
-- **[[Influencer-for-Equity]]** — the opposite approach: one aligned creator, profit-share, deep relationship. Trust over math.
-- **UGC creator system** (Nicole, wave 1) — 200+ small creators managed via Course + Discord + CRM. Industrial-scale UGC where individual deals are less negotiated.
-
-The three sit on a spectrum: depth-of-partnership × number-of-partners. Pick based on founder personality and stage.
+See [[Influencer Marketing for Indie Apps]] for the full comparison of this playbook against [[Influencer-for-Equity]] (single creator profit-share) and Nicole's UGC creator system (industrial-scale managed pipeline). The three sit on a spectrum of depth-of-partnership × number-of-partners. Pick based on founder personality and stage.
 
 ## Sources
 
