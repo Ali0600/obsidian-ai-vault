@@ -1,4 +1,4 @@
-*The portfolio mindset for online founders: instead of one big bet, build many smaller projects sequentially, one at a time, with reduced emotional and financial pressure on each. Florin Pop is the explicit articulator ($500K+ from 8 income streams over ~6 years), but the pattern recurs across at least 5 other founders on this channel: Marc Lou (35 startups, 5% hit rate), Jackie (13 businesses), Nicole (4 apps), Katie (19 plugins), Jeremy (spoke products feeding a tentpole). The unifying claim: portfolios reduce risk and compound earlier than single-bet strategies, **if** they are built sequentially and concentrated in one niche.*
+*The portfolio mindset for online founders: instead of one big bet, build many smaller projects sequentially, one at a time, with reduced emotional and financial pressure on each. Florin Pop is the explicit articulator ($500K+ from 8 income streams over ~6 years), but the pattern recurs across **8+ founders** on this channel: Marc Lou (35 startups, 5% hit rate), Jackie (13 businesses), Nicole (4 apps), Katie (19 plugins), Jeremy (spoke products feeding a tentpole), Max (28 apps in 8 months), Lewis Pereira (15-20 tools before AudioPen), Pri (3 health apps + 1 launching, all same-audience). The unifying claim: portfolios reduce risk and compound earlier than single-bet strategies, **if** they are built sequentially and concentrated in one niche.*
 
 # Portfolio of Income Streams
 
@@ -57,6 +57,30 @@ Niche: developers. **Same audience, different product types.**
 - Different shape: many small SEO-specific spoke SaaS funneling into one core tentpole.
 - See [[Tentpole Strategy]] for the vertical funnel variant.
 - Per [[I Spent 24 Hours With a SaaS Millionaire]].
+
+### Max — 28 apps in 8 months, the velocity-extreme variant
+
+- iOS engineer; full-time job + builds in off-hours.
+- **28 mobile apps in 8 months, $10K MRR.** 80/20 split — 4 apps each ~$1.5K MRR; rest small.
+- Record: 2-hour-from-idea-to-App-Store via Flutter template reuse.
+- ASO-keyword-driven research (popularity ≥20%, difficulty ≤70%, competitor revenue ≥$100-200/mo).
+- Per [[I Make 10K Month From 28 Apps]].
+
+### Lewis Pereira — AudioPen, the 12-hour-build-publicly variant
+
+- 15-20 failed tools built publicly on Twitter (including the "Half-Day Build" community he founded).
+- AudioPen's MVP shipped in **12 hours** during a Sunday hackathon. Stripe notifications started before the hackathon ended.
+- Now $15K/month, 200K users, 5K+ paying customers.
+- The "luck-engineering" framing: *"You will not know what will work. The cost of experimentation is so low today that you might as well build a bunch of things and see what sticks, then double down."*
+- Per [[I Shipped My App in 12 Hours and Now It Makes 15K Month]].
+
+### Pri / The Wellness Company — 3 apps, same-audience-different-micro-niches variant
+
+- 3 live health apps + 1 launching. **$120K ARR**.
+- All wellness-adjacent but each addresses a distinct daily activity: Go Polar (cold plunge), SunSeek (vitamin D), Posture AI (desk worker posture), Tempo (health aggregator).
+- **Cross-promotion is automatic**: existing customers are the warm audience for each new launch. Same audience overlap.
+- Distinct from Florin (cross-format) and Katie (cross-product-same-format) — Pri's variant is **same-audience-different-micro-niches** within one domain.
+- Per [[I Make 120K Year From 3 Mobile Apps]].
 
 ## What separates portfolios that work from portfolios that don't
 
@@ -131,12 +155,14 @@ This is the same mechanic that powers Marc Lou's 35-startup portfolio, Jackie's 
 
 | Variant | Source | Structure |
 | --- | --- | --- |
-| **Cross-format, same audience** | Florin Pop, Marc Lou | Different product *types* (course, SaaS, ebook) for one audience. |
-| **Cross-product, same audience** | Katie/Barn2, Nicole | Different products of *same type* (plugins, mobile apps) for one audience. See [[Multi-Product Cross-Promotion]]. |
+| **Cross-format, same audience** | Florin Pop, Marc Lou | Different product *types* (course, SaaS, ebook, YouTube) for one audience. |
+| **Cross-product, same audience** | Katie/Barn2 (plugins), Nicole (consumer apps) | Different products of *same type* for one audience. See [[Multi-Product Cross-Promotion]]. |
+| **Same-audience, different-micro-niches** | Pri / The Wellness Company | Different products in *adjacent micro-niches* within one broader domain. Cross-promotion is the strongest in this variant — Go Polar users become SunSeek users automatically. |
+| **Velocity-extreme** | Max (28 apps / 8 months), Lewis (15-20 tools) | Ship at extreme cadence with template reuse + ASO research. Let data pick winners. 80/20 dominates ruthlessly. |
 | **Vertical funnel** | Jeremy/Task Magic | Many small SEO-specific spokes feed one tentpole. See [[Tentpole Strategy]]. |
 | **Distribution-diversification** | Jackie | Many businesses to insure against platform disruption (Google AI Overviews zeroing out content sites). |
 
-All four are valid portfolio shapes. Pick the one that fits your skills, audience, and risk profile.
+All six are valid portfolio shapes. Pick the one that fits your skills, audience, and risk profile.
 
 ## Why portfolios accelerate learning
 
@@ -164,6 +190,9 @@ Florin's distilled version: *"Stop comparing your level 3 with someone's level 2
 - [[I Make 250K a Month From 13 Businesses]] — Jackie: 13 businesses, daily YouTube as insurance.
 - [[My Two Apps Make 150K a Month Each]] — Nicole: 4 consumer apps.
 - [[I Make 150K a Month From 20 Tiny Apps]] — Katie / Barn2: 19 plugins, 10-year build.
+- [[I Make 10K Month From 28 Apps]] — Max: velocity-extreme variant, 28 apps in 8 months.
+- [[I Shipped My App in 12 Hours and Now It Makes 15K Month]] — Lewis Pereira / AudioPen: build-publicly-in-12-hours variant; 15-20 failed tools before AudioPen.
+- [[I Make 120K Year From 3 Mobile Apps]] — Pri / The Wellness Company: same-audience-different-micro-niches variant (3 health apps + 1 launching).
 - [[How This 250K SaaS Got Its First 100 Users]] — Joseph: serial-builder pattern-recognition origin.
 - [[Im 14 and I Built a 14K Month App]] — Evan: many failed ventures before Locked.
 

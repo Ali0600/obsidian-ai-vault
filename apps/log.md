@@ -349,3 +349,62 @@ Other notable observations:
 Synthesis-review explicitly **deferred** to a future invocation. The synthesis page has light integration only — no structural h3 sub-groupings or major reorgs in this commit. The wave-6 watch list (recorded in synthesis page footer) will drive that future review.
 
 Commit: wave 6 ingest as a single revertible unit (7 source pages + 4 concept pages + synthesis integration + index + this log entry).
+
+## [2026-05-23] ingest | batch wave 7: 6 sources + 2 concept pages (+1 unavailable)
+
+Processed transcripts uploaded 2025-11-20 → 2025-12-09. **One transcript file was empty** (xeUhKuJbeWQ "I Built 4 SaaS Apps to $100K MRR" — the downloader produced "no transcript available"). Skipped per CLAUDE.md "don't invent facts" rule. `/status` will continue to flag it as unprocessed — correct behavior since no `wiki/sources/` page cites it. If a transcript becomes available later, it can be ingested then.
+
+Sources added (6):
+
+- [[I Shipped My App in 12 Hours and Now It Makes 15K Month]] — Lewis Pereira / AudioPen: $15K MRR voice-to-text AI tool, **MVP built in 12 hours during a "Half-Day Build" Twitter hackathon** Lewis founded. Stripe notifications arrived BEFORE the 12-hour window ended. 15-20 failed tools before AudioPen.
+- [[I Make 120K Year From 3 Mobile Apps]] — Pri / The Wellness Company: $120K ARR portfolio of 3 health apps + 1 launching. All same-audience-different-micro-niches (cold plunge / vitamin D / posture / health aggregator). Cross-promotion is automatic.
+- [[How I Built It 30K Month Micro-SaaS Subscribr Breakdown]] — Gil / Subscribr: $30K MRR AI script-writing for YouTube creators. **Made $20K in pre-sales BEFORE writing product code.** Multiple VC exits prior (Squidoo to $10M, crypto SaaS).
+- [[My Apps Failed Until I Discovered This Playbook 35K Month Apps]] — Loic / Drop Magic + Minea: French founder, 10+ SaaS, 3 successful via YouTube-creator-partnership playbook at 500+ creator scale. Minea peaked $750K MRR. 5 years of pre-product silence first.
+- [[How He Makes 250K Per Month From a Simple App Letterly Breakdown]] — Anton / Letterly: $250K/month speech-to-text app. **Ruthless simplicity as the only moat**. $200K/month paid ads. 15 years + 6-7 failed startups before Letterly.
+- [[Our Mobile App Made 85K in 8 Months]] — Jack + Nick Sweeney / Coherence: $85K total in 8 months breath-work app. X-thread-escalator content-first validation. Sibling co-founders. Nick's athletic-injury-to-recovery origin.
+
+Concept pages spun off (2):
+
+- [[Pre-Sale Validation Playbook]] — Gil primary. 4-step framework: build audience → email list with weekly cadence → do the math (audience size + conversion + pricing → required buyers) → run pre-sale with money-back guarantee + tiered Hormozi-style FOMO offer. **Validates via credit-card swipe, not waitlist signups.** Distinct from [[Pre-Launch Waitlist Playbook]] and [[Content-First Validation Playbook]].
+- [[YouTube Creator Partnership Playbook]] — Loic primary. 4-step system (find via keyword search → vet by engagement>10% + ≥100 comments + ≥3 repeat brand deals → 7-email reach-out → fixed-fee + commission deals with test-then-scale). Optional creator-as-co-founder variant. YouTube > TikTok for SaaS because predictable views + long-form demonstration + compounding evergreen content + repurposable.
+
+Concept pages extended:
+
+- [[Content-First Validation Playbook]] — added Coherence as 3rd source. Now documents 3 distinct mechanisms: fake-footage validation video (Push School), TikTok hashtag + comment mining (Glow Up), **X-thread escalator** (Sweeney brothers — X thread goes viral → upstream to short-form → long-form → app).
+- [[Portfolio of Income Streams]] — extended from 6 to **8 sources** (added Lewis + Pri). Now documents 6 distinct variants: cross-format (Florin), cross-product-same-format (Katie, Nicole), same-audience-different-micro-niches (Pri), velocity-extreme (Max, Lewis), vertical funnel (Jeremy), distribution-diversification (Jackie).
+
+Other notable observations from wave 7:
+
+- **"Validated but better"** anti-novelty thesis surfaces strongly: Anton (Letterly's "find something working + do it better"), Loic (5 years on a unique-idea-nobody-needed), Mat ("copy successful competitor"), Lara ("validated business model better simpler"), Hassam ("execute better in proven markets"), George ("copy onboarding from working apps"). **5+ sources now**. Strong concept-page candidate on next review — tension/reconciliation with George's "Gotcha Moment" novelty thesis.
+- **Simplicity as moat** also surfaces strongly: Anton (Letterly's $250K/mo "UX as multiplier"), Lewis (AudioPen "do one thing really well"), Jonathan (Chartbrew "reducing friction beats adding features"), Mat (Prayer Lock no-auth/no-DB). **4+ sources**. Possible concept-page candidate.
+- **5-15+ years of failed startups before the winner** now confirmed across **4+ sources** (Lewis 15-20, Gil 15, Anton 15, Loic 5). Added as a "Recurring shapes" bullet in Origin stories.
+- **Sibling-cofounder pattern** now at **2 sources** (Evan + Zach Locked, Jack + Nick Sweeney). One handles content/marketing, the other handles product/domain — complementary partnership.
+- **Co-founder-as-leverage thesis** strengthened: Anton (built Letterly with co-founders day one), Loic (creator-as-cofounder variant), Hassam (audience-owner-as-partner variant), Sweeney brothers (sibling), Sam (built solo but consciously). Added a cross-source bullet under Lessons → Personal posture.
+
+Wave 7 also triggered the **synthesis-review structural pass** (logged separately below).
+
+## [2026-05-23] lint | synthesis review: Indie App Founders wave 7 (43 sources, ~250 bullets)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 7 (43 sources). Structural moves executed:
+
+1. **Marketing channels → Other channel tactics sub-grouped into 7 sub-categories** (Cold outreach + DMs / Audience-build channels / TikTok organic scale + mechanics / Niche+search channels / Paid acquisition / Launch-day + spike tactics / Channel-strategy meta-observations). Section crossed ~30 entries with wave 7 additions.
+2. **Growth tactics → Other tactics sub-grouped into 5 sub-categories** (Idea+validation / Product+build / Distribution+acquisition / Founder+operating / Meta-observations + philosophy). Section crossed ~25 entries with wave 7 additions. Both sub-groupings deferred from wave-5 + wave-6 watch lists.
+3. **2 new concept pages added to Named frameworks**: [[Pre-Sale Validation Playbook]] (Gil) and [[YouTube Creator Partnership Playbook]] (Loic).
+4. **2 existing concept pages extended**: [[Content-First Validation Playbook]] → 3 sources (added Coherence X-thread-escalator variant); [[Portfolio of Income Streams]] → 8 sources (added Lewis Pereira + Pri).
+5. **AI-as-builder count updated** to 32+/43 sources. Added Lovable + Bolt + Rork to the explicit tool list.
+6. **Origin stories sub-bullets added** to existing sub-groups: Crisis-driven (Nick Sweeney's athletic-injury origin); Corporate refugees (Lewis full-time-day-job, Pri 7-year angel-investor employee, Gil multiple-VC-exits → bootstrap); Domain-expertise (Jack Sweeney's university-YouTube origin, Nick's domain-expert-coach origin); Recurring shapes (5-15+ years of failed startups now at 4 sources, sibling-cofounder pattern now at 2 sources).
+7. **Failed pivots additions**: Loic's 5 years building unused SaaS; Anton's 15 years 6-7 failed startups; Anton's "build-unique-idea-no-one-needs" anti-pattern; Loic's emotional-attachment-past-viability anti-pattern.
+8. **Lessons additions** distributed across existing sub-groups: "painkiller not vitamin" (Gil), "validated but better" (Anton+Loic), "simplicity as separate feature" (Anton), "profit > growth" (Gil), "generate money from day one" (Anton), "work with co-founders from day one" (Anton + cross-source), "behave like an indie hacker not a big company" (Lewis), "you don't have to love the idea" (Louis Glow Up), "move around throughout the day" (Jack Sweeney — now 2 sources with Vikash), "move first and adjust later" (Louis), "build many things for fun" (Lewis), "if you care about it, ship it" (Pri), "don't get emotionally attached to a project" (Loic extended).
+
+Wave 7 watch list for next synthesis-review:
+
+- **"Validated but better" anti-novelty thesis** at 5+ sources — strong concept-page candidate. Reconciles tension with George's "Gotcha Moment" novelty thesis as a meta-concept (different validation approaches for different stages/categories).
+- **"Simplicity as moat / UX-as-multiplier"** at 4+ sources — could surface as a standalone concept page.
+- **"Vibe-coding-without-coding-background + Fiverr dev for AI-can't-handle layer"** still at 3 sources. Watch for 4th.
+- **Non-native-English-speaker founder using AI as bridge** still at 2 sources (Roman, Nevo). Watch for 3rd.
+- **Lessons → "On the audience/distribution objection"** cluster now genuinely dense (10+ entries). On the next review, consider further sub-grouping.
+- **5-15+ years of failed startups before the winner** as a possible standalone synthesis section ("The long-arc-of-failure pattern") distinct from Failed Pivots.
+- **Same-audience-multiple-product-types portfolio** (Pri + Florin + Katie + Nicole) — could justify a clarifying sub-section of [[Portfolio of Income Streams]] differentiating from velocity-extreme (Max).
+- **Anton's "$200K/month paid ads"** is the highest paid-acquisition spend on the channel. Watch for adjacent paid-spend stories.
+
+Commit: wave 7 ingest + synthesis-review wave 7 as a single revertible unit (6 source pages + 2 new concept pages + 2 existing concept pages extended + synthesis structural pass + index + this log entry).
