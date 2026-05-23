@@ -251,3 +251,17 @@ Cross-references added:
 - apps/index.md Concepts section updated with the new entry (cited as 23 sources since it consolidates all of them).
 
 This effectively addresses the "tool entity pages still on backlog" lint finding from previous synthesis-reviews — instead of 80 individual entity pages, we have one consolidated reference. Individual tool entity pages can still be created later if any single tool warrants deeper coverage (e.g., a Cursor entity page summarizing pricing tiers / capabilities / community).
+
+## [2026-05-23] note | Pre-compact session updates + /wrap-up command
+
+Before compacting, codified two emerging conventions and refreshed the memory pointer so a fresh post-compact session can pick up cleanly:
+
+1. **`synthesis-review` skill now documents Move 3: h3 sub-groupings.** Used successfully in synthesis-reviews 3 and 4 (Marketing channels, Growth tactics, Lessons, Origin stories, Failed pivots). Sits between Move 1 (new section) and Move 2 (spin-off concept page) as the appropriate response when a section crosses ~15 entries but the content is "more of the same theme" rather than something with a distinct standalone name.
+
+2. **`CLAUDE.md` §7 now documents the consolidated-reference pattern.** Cites [[Build Stacks and Tools]] as the example. Future Claude sessions will know to consolidate small entities (many tools mentioned across sources) into one reference page rather than creating dozens of per-tool entity pages.
+
+3. **Memory file refreshed** (`~/.claude/projects/-Users-ah-Documents-AI-Notes/memory/personal_llm_wiki.md`) — was the day-zero "Initialized 2026-05-20" stub; now describes the current state (23 sources, 14+ concept pages, 4 batch-ingest waves + 4 synthesis-reviews completed, workflow cadence).
+
+4. **New `/wrap-up` slash command** at `.claude/commands/wrap-up.md` — wiki-aware pre-compact orientation generator. Inspects git state + synthesis-page footers + /status + recent log entries. Looks for conventions used 2+ times that aren't yet codified. Produces a checklist + proposed edits + a post-compact orientation paragraph. Discuss-first; waits for approval before executing edits. Use this before future compacts.
+
+**Out of scope for this turn:** wave 5 ingest + final synthesis-review. The user originally asked for those but redirected to pre-compact updates. Wave 5 (7 remaining unprocessed transcripts in `apps/raw/transcripts/`) and the next synthesis-review can run in a fresh post-compact session — the `/wrap-up` orientation note will tell future Claude exactly where to pick up.

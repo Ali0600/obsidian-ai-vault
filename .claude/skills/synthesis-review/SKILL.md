@@ -37,6 +37,31 @@ Heuristic for spin-offs:
 
 Be conservative. Spinning a section off is disruptive — the user has to learn a new page location and the synthesis page loses local detail. Only propose it when the case is clear.
 
+### Move 3: h3 sub-groupings within a section
+
+The middle option between Move 1 (new section) and Move 2 (spin-off). When a section grows past the ~15-entry threshold but the bullets are still cohesively about the section's topic, **prefer h3 sub-headings inside the existing section over spinning off into a concept page.**
+
+Decision rule:
+
+- **Spin off (Move 2)** when the content has a name a reader would search for on its own ("Cold outreach strategies," "Marketing channels for indie apps") — a focused concept page is the right home.
+- **Sub-group (Move 3)** when the content is "more of the same theme" at higher volume — the section's identity is intact; you just need visible structure to scan it.
+
+Heuristic for sub-grouping:
+
+- The section has crossed ~15 entries but the bullets are clearly subcategories of one topic.
+- A reader scanning the section would benefit from 3-6 named sub-groups they can navigate.
+- The sub-group names should themselves be useful as references — not "Group A, Group B" but "Crisis-driven pivots," "Corporate refugees," etc.
+
+This has been applied successfully in the [[Indie App Founders]] synthesis across five sections:
+
+- **Growth tactics:** "Named frameworks" (wikilinks to concept pages) + "Other tactics" (loose bullets).
+- **Marketing channels:** "Named channels / playbooks" (wikilinks) + "Other channel tactics" (loose bullets).
+- **Lessons:** 6 themed clusters — ship faster, audience-objection, validation-competition, focus-vs-diversification, routine-sustainability, personal posture.
+- **Origin stories:** 6 founder-shape clusters — crisis-driven pivots, corporate-VC refugees, agency-freelancer-to-product, young-builder, domain-expertise, recurring shapes.
+- **Failed pivots:** 4 failure-type clusters — previous-startups-shut-down, mid-product-pivots, many-shipped-few-worked, strategic-mistakes-and-distribution-failures.
+
+The pattern: visible structure inside a section preserves the synthesis-as-hub function while making dense content scannable. Sub-groupings are typically the first move when a section crosses ~15 entries; spin-off is the move when content genuinely deserves a standalone reference page.
+
 ## Lint dimensions to also check
 
 While you're already reading the synthesis page and its sources, check these too. Most synthesis reviews surface at least one or two of these alongside the structural moves.
