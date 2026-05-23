@@ -64,20 +64,9 @@ The idea itself came from him and his girlfriend traveling to 7-8 countries with
 - Validation > building in an AI era. The cost of building has collapsed; the cost of being wrong has not.
 - Design is one of the few things AI is still bad at. Don't shortcut taste.
 
-## Audience signal from comments
-
-The audience signal is mixed — and instructive:
-
-- **Multiple "this isn't novel" comments.** `@hellochriis`: *"Isn't that functionality already built into Google Photos and iCloud Shared Albums?"* `@pablonescafebar6043`: *"my best friend had a platform like this at their wedding 3 years ago."* `@rayrayray`: *"forgot to mention that this wasn't your idea... it's a clone of existing apps."* Worth surfacing: product novelty is overstated; the *execution* is the value, not the idea.
-- **Photo-storage / cost concerns.** `@cenkyenikoylu2670`: *"do the photos remain on the server forever? This would create a huge server cost."* `@jl86nl`: *"Could be a security nightmare if that gets hacked."* These point at unit-economics and operational risk the interview didn't cover.
-- **One $20K revenue claim doubted** (`@Camus1212`).
-- **Recurring "no underlying expense disclosure" theme** (`@leo-shopify`): comments asking for LLM/API cost transparency across the channel. Suggests the synthesis page should track "claimed revenue" separately from "verified net economics" when possible.
-- **The cheat-sheet phone-number gate** (`@oscarsperspective7681`) — separate from product, but it's audience-signal that the channel's lead-gen feels skeevy.
-
 ## Citation
 
 - [transcript](../raw/transcripts/2026-05-10_i-built-a-20k-month-app-in-83-days_r4R_Hlw7sbo.md)
-- [comments](../raw/comments/2026-05-10_i-built-a-20k-month-app-in-83-days_r4R_Hlw7sbo.md)
 - Video: [Starter Story on YouTube](https://www.youtube.com/watch?v=r4R_Hlw7sbo) (uploaded 2026-05-10)
 
 ## Related

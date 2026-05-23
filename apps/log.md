@@ -37,3 +37,14 @@ Synthesis page `Indie App Founders.md` updated incrementally — every section n
 - "AI for design: yes" (Jordan) vs. "AI for design: no" (Brian) — vertical-dependent, both held in the synthesis as a tension.
 
 15 unprocessed Starter Story pairs remain in `apps/raw/transcripts/`. Recommended next: run `synthesis-review` on `Indie App Founders.md` before wave 2.
+
+## [2026-05-23] note | Dropped YouTube comments from ingest pipeline
+
+User decided not to track YouTube comments. Actions:
+- Deleted all 20 files in `apps/raw/comments/` and removed the folder.
+- Stripped `## Audience signal from comments` sections and `[comments](...)` citations from each of the 5 wave-1 source pages.
+- Removed audience-signal references from `Indie App Founders.md` synthesis (the "audience-signal / disputed claims" candidate section was abandoned).
+- Updated `CLAUDE.md` §2 — `raw/transcripts/` is now documented as a one-file-per-source convention; the comments + pair convention is gone.
+- Updated `.claude/skills/batch-ingest/SKILL.md` — removed pair-handling logic, "read both files" instructions, and the audience-signal recap field.
+
+The user's downloader script may still produce comments files; they'll need to update it on their end to stop fetching comments going forward. Going forward, one raw file = one source.

@@ -57,7 +57,7 @@ Each domain has the same structure:
 `raw/` subfolders are **flexible** — create whatever subfolders make sense for the source types you're collecting in each domain. Common examples:
 
 - `youtube/` — pasted single-file YouTube transcripts.
-- `transcripts/` + `comments/` — the YouTube channel-downloader script's convention. Each video produces a paired `transcripts/<base>.md` and `comments/<base>.md` linked by a shared `pair:` field in YAML frontmatter. Treat the pair as one logical source.
+- `transcripts/` — the YouTube channel-downloader script's convention. Each video produces one `transcripts/<base>.md` with rich YAML frontmatter (`video_id`, `title`, `channel`, `url`, `upload_date`, `duration_seconds`, etc.). One file = one source.
 - `articles/` — web-clipped articles (e.g. via Obsidian Web Clipper).
 - `pdfs/` — reports, research, white papers.
 - `notes/` — quick personal notes, voice-memo transcripts.

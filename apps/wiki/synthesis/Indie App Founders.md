@@ -42,7 +42,7 @@ _Where founders find their first 100 / first 1k users. Twitter, Reddit, SEO, You
 - **Personal network sweep before going wider.** Three social tabs open side-by-side, walk the friend list, circle anyone relevant. "Exhaust your personal network" — [[I Built a 20K App in 83 Days]].
 - **Word of mouth + internal referral programs** drive compounding growth when the product solves a genuinely hidden problem. Parakeet Chat: $1.5M lifetime, all word-of-mouth, plus credit-for-referrals — [[I Made 1.5M from an App Youve Never Heard Of]].
 - **Cross-platform launch tweets:** Twitter/X + LinkedIn + Threads + Reddit on launch day — [[How I Work 77K Month Solopreneur]].
-- **Marketing absence as a tell.** Savvy Nomad's interview never covered marketing — multiple commenters flagged the gap. Inferred SEO + content (Ahrefs + Ghost), but the interview is incomplete on this dimension. The pattern recurs across Starter Story — be skeptical of completeness — [[I Make 1.7M a Year in a Boring Niche]].
+- **Marketing absence as a tell.** Savvy Nomad's interview never explicitly covered marketing. Inferred SEO + content (Ahrefs + Ghost), but the interview is incomplete on this dimension. The pattern recurs across Starter Story — be skeptical of channel completeness when marketing isn't addressed — [[I Make 1.7M a Year in a Boring Niche]].
 - **"If you haven't been banned 2x you haven't tried enough"** — Brian on cold-outreach intensity. The volume tolerance for cold DM is higher than most founders realize — [[I Built a 20K App in 83 Days]].
 - **Closed-ecosystem advantage:** when target customers can't Google or click ads, lateral peer recommendation spreads faster than in normal markets — [[I Made 1.5M from an App Youve Never Heard Of]].
 
@@ -56,7 +56,6 @@ _Specific tools founders use to run those channels — newsletter platforms, sch
 - **Discord** — creator management chat (often paired with bi-weekly/monthly feedback calls) — [[My Two Apps Make 150K a Month Each]].
 - **Ahrefs** — SEO research and tracking — [[I Make 1.7M a Year in a Boring Niche]].
 - **Customer.io** — transactional + retention email — [[I Make 1.7M a Year in a Boring Niche]].
-- **Tooling debate to track:** commenters challenged Nicole's use of both RevenueCat and Superwall on the grounds that RevenueCat now has its own paywall product. Possible double-spend or possible genuine differentiation — worth tracking when more sources cover paywall tooling — [[My Two Apps Make 150K a Month Each]].
 
 ## Growth tactics
 
@@ -123,4 +122,4 @@ _The "if I started over" reflections that close most founder interviews. Often w
 
 ---
 
-_Last reviewed: 2026-05-21 (wave 1: 5 sources). Run `synthesis-review` before the next wave — Marketing channels and Growth tactics are filling out fastest; an "audience-signal / disputed claims" section is a candidate proposal._
+_Last reviewed: 2026-05-21 (wave 1: 5 sources). Run `synthesis-review` before the next wave — Marketing channels and Growth tactics are filling out fastest._

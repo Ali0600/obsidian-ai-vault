@@ -68,19 +68,9 @@ The point Jordan emphasizes: this is a **10-year arc**, not an overnight thing. 
 - **The "no overnight success" lesson.** Apparent overnight successes are 10-year arcs you're seeing the final mile of.
 - **Word of mouth beats every channel when the product actually works.** This requires the product to be 10x better than alternatives — Parakeet was, vs. the existing prison-services scam landscape.
 
-## Audience signal from comments
-
-- **A "ChatGPT wrapper" critique** (`@FortbloxNET`): *"its another 100 millionth chatgpt wrapper app… why is nobody just using chatgpt itself but pay 10x more for an app that uses chatgpt API?"* — The answer is the closed-ecosystem distribution: incarcerated users *cannot* access ChatGPT directly. But the comment surfaces a real recurring objection about wrapper-style products in general.
-- **A "is the prison admin OK with this?" question** (`@Hajjat`) — left unanswered in the interview. Regulatory/permission posture is a real risk surface that wasn't covered.
-- **An attempted name-confusion comment** (`@lomotions2001`) describing "ParakeetAI" as an interview-cheating tool — appears to be either a different product or astroturf. Worth flagging if more confusion appears.
-- **One AI-generated summary comment** from `@LoggedOutTimer-m9v` — a Gemini auto-summary with timestamped highlights. Useful as a cross-check on the transcript content; the summary is consistent with what's in the transcript.
-- **Standard "are these paid actors?" suspicion** (`@polyglotomathotheophilos1941`) but lower-volume than on the Nicole video.
-- One commenter found the interview structure annoying: *"He doesn't talk about the app til almost 9 mins in lol"* — a critique of Starter Story format, not the underlying business.
-
 ## Citation
 
 - [transcript](../raw/transcripts/2026-04-12_i-made-1-5m-from-an-app-youve-never-heard-of_bq3-qH-CpYQ.md)
-- [comments](../raw/comments/2026-04-12_i-made-1-5m-from-an-app-youve-never-heard-of_bq3-qH-CpYQ.md)
 - Video: [Starter Story on YouTube](https://www.youtube.com/watch?v=bq3-qH-CpYQ) (uploaded 2026-04-12)
 
 ## Related

@@ -64,28 +64,11 @@ Built first apps as a college sophomore during what she called an "existential c
 - Distribution is the bottleneck now, not building. *"AI has made it so easy to build apps and features, but marketing and distribution has become harder and more important than ever before."*
 - Virality is systematizable, not luck. *"I do see myself as a very lucky person, but I think you can always maximize the surface area of your luck."*
 
-## Audience signal from comments
-
-> **Contradiction (2026-05-22):** Third-party tools dispute the revenue claims.
-
-Multiple commenters challenged the published numbers:
-
-- `@Matt-s3h9i`: *"Sensor Tower says that Glam Up has almost no downloads and revenue. The app had the latest update MORE THAN A YEAR AGO."*
-- `@SIMOPRO96`: *"It's fake information this app gets less than 1k$ a month and it's 2 years on the market"*
-- `@thesomantics`: *"after seeing the 30th person to do this on your channel, I get the feeling these are just paid actors"*
-- `@Truthscorer` bot report: TruthScore 59%, six explicit "scam/fake" comments, 9% dislike ratio.
-- `@manipura4049`: *"There are a lot of gaps in these stories. People have long backgrounds in the skills they are using."*
-
-The Glam Up revenue claim should not be treated as confirmed. Treat the **methodology** (UGC system, creator training) as the signal here; treat the specific MRR numbers as **claimed, not verified**.
-
-Also worth tracking: `@droberteirvenlatasa2355`: *"I got goldmine info on the onboarding part for their creators. simple but i think powerful to copy."* — the audience that's actually buying it is buying the *system*, not the revenue claim.
-
 ## Citation
 
 - [transcript](../raw/transcripts/2026-05-17_my-two-apps-make-150k-month-each_32vqaJa90kw.md)
-- [comments](../raw/comments/2026-05-17_my-two-apps-make-150k-month-each_32vqaJa90kw.md)
 - Video: [Starter Story on YouTube](https://www.youtube.com/watch?v=32vqaJa90kw) (uploaded 2026-05-17)
 
 ## Related
 
-- [[Indie App Founders]] — feeds Build stacks, Marketing channels, Marketing tools, Growth tactics, Origin stories, Failed pivots, Lessons sections. Also: candidate input to a future "Skepticism / disputed claims" thread.
+- [[Indie App Founders]] — feeds Build stacks, Marketing channels, Marketing tools, Growth tactics, Origin stories, Failed pivots, Lessons sections.

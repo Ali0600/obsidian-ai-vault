@@ -63,18 +63,9 @@ Not deeply explored in this format — Marc opens already at $77K/month. The imp
 - **Deep work blocks must be defended from inbound** (email, customer support, social). Inbound triggers context-switching to "fix the bug" mode and kills creation time.
 - **"This little voice telling you it's too early or it's not good enough" is the biggest barrier.** Ship anyway.
 
-## Audience signal from comments
-
-- **Marc himself is the top commenter** (`@marc-lou`, 251 likes): *"It's such an honour to be on your channel again ❤. I watched the video with my wife, and she cried at the end. Storytelling, editing, everything is top-notch."* — confirms his identity and that this is at least his second Starter Story appearance.
-- **Question audience actually wanted answered:** *"How to get the first set of users as someone does not have a big social media following?"* (`@sarthakmangalmurti1602`) — the answer was missing from the episode. The audience build is implicit, not taught.
-- **One commenter** (`@N34R4T0M4T`) pushes back on the scatter approach: *"He in general should focus more on each of his projects instead of this scatter approach, each of them can become big but you need to dedicate resources to it."* — direct counter-thesis to Marc's "keep rolling the dice." Worth keeping as a tension, not a contradiction.
-- **A few scam accusations** (`@DALTRON666`: *"Dude is NOT making 77k a month"*) but lower volume than on Nicole's video.
-- The interview format itself was praised — viewers liked the documentary style over webcam-Q&A.
-
 ## Citation
 
 - [transcript](../raw/transcripts/2026-04-26_how-i-work-77k-month-solopreneur_D4fkiQfzw_I.md)
-- [comments](../raw/comments/2026-04-26_how-i-work-77k-month-solopreneur_D4fkiQfzw_I.md)
 - Video: [Starter Story on YouTube](https://www.youtube.com/watch?v=D4fkiQfzw_I) (uploaded 2026-04-26)
 
 ## Related

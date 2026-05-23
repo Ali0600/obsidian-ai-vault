@@ -58,17 +58,9 @@ Ukraine war forced Bo to rebuild his life and navigate "a much more internationa
 - *"The difference between a winner and a loser is that the winner tried one more time. Every successful founder I know has a story exactly like this. If you are in that place right now, try one more time."*
 - Boring + concrete value beats sexy + vague promise. The pitch writes itself when you can quote a dollar savings.
 
-## Audience signal from comments
-
-- **Marketing absence noted explicitly.** `@Reyizbaba3878`: *"How did he market it. Why no mention?"* `@joestar-tz1bi`: *"We forget to talk about his marketing 😅??"* Multiple commenters flagged this — the playbook is incomplete without a marketing story.
-- **"Boring" framing fatigue.** One commenter counted "boring" said 21x and "unsexy" 10x in a 16-minute video — suggests the framing is becoming a Starter Story trope.
-- **Some "is this paid promotion" suspicion** (`@Mojji20610`: *"Is it true that the developers pay, to be featured on the channel?"*) — recurring theme across many Starter Story videos in this wave.
-- **Spam comments from Radarjay** (a Reddit/X monitoring tool) appearing on multiple Starter Story videos — not signal about the actual business.
-
 ## Citation
 
 - [transcript](../raw/transcripts/2026-05-21_i-make-1-7m-year-in-the-most-boring-niche-imaginable_BHhg-l9AZpM.md)
-- [comments](../raw/comments/2026-05-21_i-make-1-7m-year-in-the-most-boring-niche-imaginable_BHhg-l9AZpM.md)
 - Video: [Starter Story on YouTube](https://www.youtube.com/watch?v=BHhg-l9AZpM) (uploaded 2026-05-21)
 
 ## Related

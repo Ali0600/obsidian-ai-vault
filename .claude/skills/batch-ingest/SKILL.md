@@ -1,6 +1,6 @@
 ---
 name: batch-ingest
-description: Process multiple raw sources in a wave (typically 5-8 at a time) with a pre-loaded lens, instead of the discuss-first single-source flow defined in CLAUDE.md §4.1. Use whenever the user says "batch ingest", "ingest the next N", "process the next batch", "batch the unprocessed sources", "process all the new Starter Story transcripts", "drain the queue", or similar phrases referring to multi-source ingestion. Also use proactively when the user has 5+ unprocessed sources in a single domain's raw/ folder (visible via the /status command). Light-touch within a wave (no per-source approval friction), but discuss-first at the wave boundaries — lens established at start, only blockers raised mid-wave, single recap at end. Pair-aware: handles the YouTube transcripts/+comments/ convention where one video has two paired raw files but is one logical source. Suggests running synthesis-review between waves so the synthesis page adapts to real evidence. Project-scoped to the AI Notes vault.
+description: Process multiple raw sources in a wave (typically 5-8 at a time) with a pre-loaded lens, instead of the discuss-first single-source flow defined in CLAUDE.md §4.1. Use whenever the user says "batch ingest", "ingest the next N", "process the next batch", "batch the unprocessed sources", "process all the new Starter Story transcripts", "drain the queue", or similar phrases referring to multi-source ingestion. Also use proactively when the user has 5+ unprocessed sources in a single domain's raw/ folder (visible via the /status command). Light-touch within a wave (no per-source approval friction), but discuss-first at the wave boundaries — lens established at start, only blockers raised mid-wave, single recap at end. Suggests running synthesis-review between waves so the synthesis page adapts to real evidence. Project-scoped to the AI Notes vault.
 ---
 
 # Batch Ingest
@@ -21,19 +21,11 @@ A wave is **5-8 sources**, processed together. Why not 1 (default mode) and why 
 
 If the user explicitly asks for more (e.g., "process the next 15"), do it but warn first.
 
-## YouTube pair handling (transcripts/ + comments/)
+## One file = one source
 
-The vault's YouTube downloader script produces **paired files**: `<domain>/raw/transcripts/<base>.md` and `<domain>/raw/comments/<base>.md`, linked by a `pair: <base>` field in their YAML frontmatter and sharing the same `video_id`. These are **one logical source**, not two.
+For the YouTube downloader script and most other source types, one raw file is one logical source. Each `<domain>/raw/<subfolder>/<base>.md` becomes one `<domain>/wiki/sources/<Title>.md` page citing it.
 
-Behavior:
-
-- **Detect pairs.** When a `transcripts/<base>.md` exists, look for `comments/<base>.md` with the same `pair:` field. If both exist, they pair up.
-- **One `wiki/sources/<Title>.md` page per pair.** Cite both files: the transcript as primary (`[transcript](../raw/transcripts/<base>.md)`) and comments as supplementary (`[comments](../raw/comments/<base>.md)`).
-- **Read both files.** The transcript carries the interview content; the comments carry audience signal — what viewers found notable, contested, or contradicted. Comments are often where contradictions surface ("the revenue numbers don't match the screen shown at 4:32") that don't appear in the transcript itself.
-- **Status counts both files as one.** When reporting "8 sources processed in this wave," that means 8 pairs (16 raw files), not 16.
-- **Lone files are fine.** If a transcript exists without a comments pair (or vice versa), treat it as a single source. The pair convention is opportunistic, not required.
-
-For non-YouTube sources (articles, PDFs, notes) there's no pairing — one raw file = one source.
+(Historical note: an earlier convention also tracked a paired `comments/<base>.md` per video. That was removed on 2026-05-23 — comments aren't ingested or tracked.)
 
 ## Workflow
 
@@ -58,23 +50,22 @@ find <domain>/raw -mindepth 2 -maxdepth 2 -type f ! -name '.gitkeep' ! -path '*/
 done
 ```
 
-Then pair up transcripts with comments by matching `pair:` values from frontmatter (or by base filename). Pick the next ~5-8 pairs/sources.
+Pick the next ~5-8 unprocessed sources.
 
 ### 3. Read everything in the wave
 
-Read each raw file fully. For YouTube pairs, read both transcript and comments. Don't skim — patterns emerge from details.
+Read each raw file fully. Don't skim — patterns emerge from details.
 
 Light normalization in your wiki/sources writeup is fine (decode `&gt;&gt;` to `>>`, mark `[sponsor]` or `[intro]` sections) but **never edit the raw files** — they're immutable per CLAUDE.md §7.
 
 ### 4. Produce artifacts per source
 
-For each source/pair:
+For each source:
 
 - **Create `<domain>/wiki/sources/<Title Case Source>.md`.** Naming: use the title from frontmatter, converted to Title Case, trimmed to something reasonable. E.g., `My App Makes 20k Per Month.md` (drop quotes, keep words). Use the standard wiki page structure:
   - Italicized one-liner at top.
   - Body covering the lens dimensions (revenue, build stack, marketing channels, etc.). Include key quotes with rough timestamps when useful.
-  - Audience-signal section if comments revealed something interesting (skepticism, corrections, alternative claims).
-  - `## Citation` with relative links to transcript and comments raw files.
+  - `## Citation` with a relative link to the raw file plus the original URL.
   - `## Related` with wikilinks to entities/concepts mentioned.
 
 - **Incrementally update the synthesis page.** Add bullets under the right sections. Each bullet must cite its source page with a wikilink: `- Charges $19/month for premium tier — [[My App Makes 20k Per Month]]`.
@@ -117,9 +108,6 @@ One chat message with this exact shape:
 **Contradictions surfaced (M):**
 - Source A says paid ads were essential; Source D says paid ads burned cash and content compounded better. Flagged in synthesis with callout.
 
-**Audience signal from comments:**
-- 3 sources had skeptical comments about revenue claims (e.g., "Play Store says 1k downloads" on the $20k/month app). Worth noting in the synthesis under a "Skepticism / disputed claims" thread.
-
 **Suggested next:**
 - Run `synthesis-review` on <synthesis page> before next wave — <reason>.
 - K unprocessed sources remain in <domain>. Next wave?
@@ -148,10 +136,9 @@ This keeps git history readable — one wave = one revertible unit.
 
 ## Anti-patterns
 
-- **Don't process more than ~10 pairs per wave.** Context bloat, synthesis-page thrash, no checkpoint.
+- **Don't process more than ~10 sources per wave.** Context bloat, synthesis-page thrash, no checkpoint.
 - **Don't pre-create entity/concept pages unilaterally.** Propose; user decides. This is the one place batch mode stays strictly discuss-first.
 - **Don't summarize at the raw layer.** Raw stays untouched. Summaries go in `wiki/sources/`.
-- **Don't ignore comments.** They're not noise — they're free audience-validation signal. At minimum, scan them for revenue/claim skepticism.
 - **Don't fire `synthesis-review` mid-wave.** Finish the wave, recap, then suggest synthesis-review before the next wave.
 - **Don't resolve contradictions silently.** Surface with the standard callout; user adjudicates.
 - **Don't lose track on interruption.** `/status` recovers state — any source without a `wiki/sources/` citation is still unprocessed. Resumption is just running the wave again on still-unprocessed items.
