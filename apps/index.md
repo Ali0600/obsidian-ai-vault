@@ -24,6 +24,7 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[Boring Niche Thesis]] — counter-positioning thesis: find unsexy categories with real demand + low founder competition + concrete value. 5-step playbook composite from Bo / Thomas + Joseph's adjacent "find pain points" framing. (3 sources)
 - [[Content Flywheel]] — turn customer pain into compounding YouTube content via 4 explicit pain-harvesting touchpoints. Vikash / Bulk Mockup. (1 source)
 - [[Multi-Product Cross-Promotion]] — build a portfolio of related products for the same customer; bundles + post-purchase emails + segmented campaigns + settings-page banners. Horizontal counterpart to Tentpole Strategy. Katie / Barn2. (1 source)
+- [[Micro-SaaS Niche Playbook]] — Nick's 7-step framework for the slow-compound months between validation and traction. 1:1 ICP obsession + 1%-per-day improvement + asymmetric marketing curve. Sits between [[Commitment Metric]] (pre-build) and [[First 100 SaaS Customers Playbook]] (post-launch distribution) on the timeline. (1 source)
 
 ## Sources
 

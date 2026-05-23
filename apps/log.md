@@ -196,3 +196,37 @@ Synthesis page `Indie App Founders.md` updated incrementally across all 8 sectio
 - Ukrainian-displaced founders now at 2/23 (Bo + Nick) — coincidence at this scale, but if more land it becomes a notable pattern.
 
 7 unprocessed Starter Story transcripts remain in `apps/raw/transcripts/` after wave 4. Recommended next: run `synthesis-review` on the now-23-source synthesis before wave 5; Origin stories + Failed pivots need sub-grouping.
+
+## [2026-05-23] lint | synthesis review wave 4: Indie App Founders
+
+Ran `synthesis-review` on `apps/wiki/synthesis/Indie App Founders.md` after wave 4 (23 sources, ~165 bullets). Three structural moves approved and executed:
+
+1. **h3 sub-groupings within Origin stories** (~22 bullets → 6 sub-groups):
+   - Crisis-driven pivots (Bo, Nick, Nicole, Jackie)
+   - Corporate / VC refugees → indie product (Jordan, Thomas, Pat Walls, Brian, Mickey, Umberto)
+   - Agency / freelancer → product (Ivan, Ben, Vikash)
+   - Young-builder / school-skipping (Maddox, Ethan, Evan, Joseph)
+   - Domain-expertise / hobby-driven (Ethan combat-sport, Steve, Umberto, Katie, Jeremy, Jonathan)
+   - Recurring shapes across all origins (personal anchor incident, inspired-by-others, sibling-cofounder, Marc Lou's no-breakthrough-narrative anti-pattern)
+   
+   Also added Nick's previously-missing Ukrainian-displacement bullet (wave 4 ingest omitted it — caught here) and Pat Walls's NYC-dev-job → Starbucks-mornings → solo-channel chronology (relevant context now that we have [[I Sold My Company]]).
+
+2. **h3 sub-groupings within Failed pivots** (~19 bullets → 4 sub-groups):
+   - Previous startups shut down before the winner (Bo, Umberto)
+   - Mid-product pivots (PrepearAI → Sprout, Cut Coach v1 → v2, Chartbrew SQL+AI → ChartDB, Task Magic v1 → automation)
+   - Many shipped, few worked / volume failures (Marc Lou, Joseph, Evan, Ethan, Nick, Jordan)
+   - Strategic mistakes and distribution failures (Brian VC→bootstrap, Ivan agency-stayed-too-long, Ben everything-to-everyone, Flo 2-year-overbuild, Flo $300-MRR-stretch, Jackie AI-Overviews wipeout, Vikash hacked-build-rewrite)
+
+3. **New concept page: [[Micro-SaaS Niche Playbook]]** — Nick's 7-step framework spun out. The unifying frame (1:1 ICP obsession + asymmetric marketing curve + 1%-per-day improvement) is distinct enough from [[Commitment Metric]] (pre-build) and [[First 100 SaaS Customers Playbook]] (post-launch distribution density) to deserve its own page. Sits between them on the founder-stage timeline.
+
+Lint findings:
+- **Refreshed the stale "AI is the new tech stack" bullet** in AI-as-builder posture. Was "~7 of 11 sources"; now "~15+ of 23 sources" with the expanded founder list. Pattern is near-universal among recent founders.
+- No new contradictions, redundancies, or stale claims.
+- Tool entity pages still on backlog.
+- "Open-Source Developer Tools Playbook" still 1-source (Jonathan only). Revisit when a 2nd lands.
+- "1:1 ICP obsession" theme is captured across multiple concept pages already (Content Flywheel, Micro-SaaS Niche Playbook, First 100, Commitment Metric). A meta-concept page would dilute. Defer indefinitely.
+- "Ukrainian-war-displaced founder" pattern now at 2 sources (Bo + Nick). If a 3rd lands, consider as a stable origin-story sub-group rather than just a Crisis-driven pivots entry.
+
+Synthesis page footer updated. apps/index.md updated with new Micro-SaaS Niche Playbook entry.
+
+Wave 5 can proceed cleanly. The synthesis page now has visible h3 structure across 5 of its 8 sections (Marketing channels, Growth tactics, Lessons, Origin stories, Failed pivots). The remaining flat sections (Monetization patterns, Build stacks & tools, AI-as-builder posture, Marketing tools) are all under threshold.

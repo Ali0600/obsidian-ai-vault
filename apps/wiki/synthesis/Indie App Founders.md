@@ -55,7 +55,7 @@ _Frameworks (Next.js, Rails, etc.), backends, payments, auth, hosting. What's ch
 
 _How founders relate to AI coding tools and what changes when "building" is no longer the bottleneck. Strong cross-source thread: 7+ of 11 sources treat AI coding tools as the primary build mechanism, with build times collapsing to weeks and the durable competitive advantages shifting downstream toward distribution / validation / marketing._
 
-- **AI is the new tech stack.** ~7 of 11 sources explicitly use AI coding tools (Cursor, Claude Code, Cloud Code, Cloud Co-Work) as primary dev mechanism. Jordan claims he hasn't opened a code editor in 3-6 months; Marc Lou runs single-threaded AI chat as his "boring" primary dev loop; Brian "lives on Cloud Code"; Ethan, Flo, Evan, Steve all on Cursor / Cloud Code variants — [[I Built a 20K App in 83 Days]], [[How I Work 77K Month Solopreneur]], [[I Made 1.5M from an App Youve Never Heard Of]], [[My App Makes 20K a Month]], [[How This App Makes 35K a Month]], [[Im 14 and I Built a 14K Month App]], [[I Built a 100K Month Android App]].
+- **AI is the new tech stack.** ~15+ of 23 sources explicitly use AI coding tools (Cursor, Claude Code, Cloud Code, Cloud Co-Work, GitHub Copilot, ChatGPT, Codex) as primary dev mechanism. The pattern is now near-universal among recent founders. Jordan claims he hasn't opened a code editor in 3-6 months; Marc Lou runs single-threaded AI chat as his "boring" primary dev loop; Brian "lives on Cloud Code"; Vikash uses Claude Code Max; Joseph rotates between Claude Code / Cursor / Codex depending on which is most performant for the task; Ethan, Flo, Evan, Steve, Mickey, Maddox, Jonathan, Ivan, Nick all on Cursor / Cloud Code variants. Pre-AI-tool exceptions: Katie's 10-year-old plugin business pre-dates the shift; Thomas built Packager before AI tools existed (notes "great that they exist now") — [[I Built a 20K App in 83 Days]], [[How I Work 77K Month Solopreneur]], [[I Made 1.5M from an App Youve Never Heard Of]], [[My App Makes 20K a Month]], [[How This App Makes 35K a Month]], [[Im 14 and I Built a 14K Month App]], [[I Built a 100K Month Android App]], [[How I Built a 12K Month Micro-SaaS]], [[How This 250K SaaS Got Its First 100 Users]], [[I Built a 10K SaaS Using Other Peoples Customers]], [[Zero to 40K With One Marketing Channel]], [[I Make 15K a Month From One Website]], [[I Built a Niche App to 9K MRR]], [[I Make 16K a Month Even in a Tiny Niche]].
 - **Build time has collapsed to weeks.** 1-1.5 month idea-to-App-Store is now common — Ethan, Evan, Flo all report this range — [[My App Makes 20K a Month]], [[Im 14 and I Built a 14K Month App]], [[How This App Makes 35K a Month]].
 - **Conductor** — runs multiple Claude Code instances in parallel on different git worktrees. One of many AI-tooling tactics for solo speed — [[I Built a 20K App in 83 Days]].
 - **"AI not good at design"** is the recurring carve-out. Brian explicitly does design in Figma without AI; Marc Lou's setup is "the most boring ever." Design is treated as taste-driven even in AI-coded products — [[I Built a 20K App in 83 Days]], [[How I Work 77K Month Solopreneur]].
@@ -146,6 +146,7 @@ These are the focused playbooks that have spun off into their own concept pages.
 - **[[Boring Niche Thesis]]** — find unsexy categories with real demand, low founder competition, and concrete quantifiable value. Build where you have credibility, look for pain points (not ideas), productize one workflow, charge early. Bo / Thomas / Joseph all articulate variants — [[I Make 1.7M a Year in a Boring Niche]], [[I Make 60K a Month From the Most Boring SaaS]], [[How This 250K SaaS Got Its First 100 Users]].
 - **[[Content Flywheel]]** — turn customer pain into compounding YouTube content via 4 explicit pain-harvesting touchpoints (communities, onboarding emails, customer support as education, competitor-video comments). Each video targets a long-tail pain → SEO-optimized for YouTube + Google → compounds as an asset. Even 370-view videos generate $300+ MRR — [[How I Built a 12K Month Micro-SaaS]].
 - **[[Multi-Product Cross-Promotion]]** — build a portfolio of related products for the *same customer* over time (not the same product for different customers). Bundles + post-purchase emails + Black Friday segmented campaigns + settings-page banners + list segmentation by plugin ownership. Distinct from [[Tentpole Strategy]] — horizontal, not hierarchical. Powers Katie's 19-plugin $1.7M ARR portfolio — [[I Make 150K a Month From 20 Tiny Apps]].
+- **[[Micro-SaaS Niche Playbook]]** — Nick's 7-step framework for the slow-compound months between validation and traction. Research deeply, build for ONE specific person, treat them like your employer, improve 1% per day. Unifying frame: 1:1 ICP obsession + asymmetric marketing curve. Sits between [[Commitment Metric]] (pre-build) and [[First 100 SaaS Customers Playbook]] (post-launch distribution density) on the founder-stage timeline — [[I Make 16K a Month Even in a Tiny Niche]].
 
 ### Other tactics
 
@@ -173,52 +174,99 @@ Standalone tactics, observations, and meta-patterns that haven't (yet) spun off 
 
 ## Origin stories
 
-_How founders got started — prior career, side projects, what triggered the leap. Common shapes that recur (engineer-leaving-bigco, indie-hacker-from-college, agency-owner-pivoting-to-product, etc.). Useful for pattern-matching reader's own situation._
+_How founders got started — prior career, side projects, what triggered the leap. Common shapes that recur. Useful for pattern-matching reader's own situation. Clustered by founder-shape._
+
+### Crisis-driven pivots
+
+War, depression, or external collapse forcing a new direction.
 
 - **War-displacement origin.** Bo lost his life in Ukraine and learned international taxation while rebuilding it — [[I Make 1.7M a Year in a Boring Niche]].
+- **War + depression → indie hacking.** Nick (Ukrainian) was on a corporate-track software-engineering path until the 2022 war + a long depression forced a re-evaluation. Found the indie hackers community, started shipping. Bo + Nick are now both instances of the Ukrainian-war-displacement pattern — [[I Make 16K a Month Even in a Tiny Niche]].
 - **College "existential crisis" → solo travel → viral TikTok → SF startup job → product co-founder** — Nicole — [[My Two Apps Make 150K a Month Each]].
-- **VC-backed B2B co-founder → indie hacker conversion** — Brian — [[I Built a 20K App in 83 Days]].
-- **Engineer → corporate → freelance → product** — Jordan's 10-year arc — [[I Made 1.5M from an App Youve Never Heard Of]].
-- **Anti-pattern: no breakthrough narrative.** Marc Lou's "how I work" feature has no founding-moment — just routine + ship-rate philosophy — [[How I Work 77K Month Solopreneur]].
-- **"Inspired by someone else's product or tweet"** — Glam Up came from looking at UMAX; Trust the Moat from a Peter Levels tweet — [[My Two Apps Make 150K a Month Each]], [[How I Work 77K Month Solopreneur]].
-- **Personal anchor incident as the trigger.** Jordan's client got sent to prison; Brian's disposable-camera travels; Bo's war displacement; Steve's 100lb weight-loss; Ethan's combat-sport background — the trigger is almost always a personally felt experience — [[I Made 1.5M from an App Youve Never Heard Of]], [[I Built a 20K App in 83 Days]], [[I Make 1.7M a Year in a Boring Niche]], [[I Built a 100K Month Android App]], [[My App Makes 20K a Month]].
-- **Combat-sport-athlete-builds-for-own-sport** — Ethan was a national wrestling champion before building Cut Coach — [[My App Makes 20K a Month]].
-- **Lost-100lbs-and-built-the-app pattern** — Steve at Joinable used calorie tracking to lose 100lbs, then built a less-complex calorie tracker because he knew the existing tools' pain — [[I Built a 100K Month Android App]].
-- **Kickstarter physical product → digital evolution** — Umberto's Play Pause Be yoga decks evolved into Flogga app — [[My App Made 120K in 24 Hours]].
-- **Sibling-cofounder pattern** — Evan's older brother Zach suggested the app space; they build together — [[Im 14 and I Built a 14K Month App]].
-- **Non-linear path through "off-tech" careers** — Umberto: failed startup → ski instructor → fashion photographer → growth strategist → second-act founder. The off-tech years became the validation/launch skill set — [[My App Made 120K in 24 Hours]].
-- **Sold a previous startup, building the next one** — Jeremy sold Task Magic for high-7-figures and is presumably building the next ecosystem — [[I Spent 24 Hours With a SaaS Millionaire]].
-- **Agency owner pivots to product.** Ivan (MB Masters dev agency → Lancer) and Ben (marketing agency for 7 years → Follow Buddy) both used agency cash flow to bootstrap a product. The agency teaches the channel; the channel feeds the product — [[I Built a 10K SaaS Using Other Peoples Customers]], [[I Make 17K a Month With One Strategy]].
-- **Engineer-leaving-corporate-IT pattern.** Thomas built Packager from his Intune-deployment daily pain at his day job; bootstrapped to $60K/month — [[I Make 60K a Month From the Most Boring SaaS]].
-- **Serial-builder since teens.** Joseph started businesses at 14-15 (Craigslist arbitrage, candles, clothing, agency, seafood marketplace) before Super Demo. Pattern recognition from many ventures beats expertise in any one — [[How This 250K SaaS Got Its First 100 Users]].
 - **Lost-content-sites-to-AI-Overviews pivot.** Jackie's foodie blog and other content sites were obliterated by Google's late-2023 algo update. The pivot wasn't "different product" — it was "different distribution model" (productized SaaS + daily YouTube) — [[I Make 250K a Month From 13 Businesses]].
+
+### Corporate / VC refugees → indie product
+
+Engineers, corporate-IT workers, and VC-backed founders leaving structured employment to build solo.
+
+- **Engineer → corporate → freelance → product.** Jordan's 10-year arc starting in robotics (moon rover, Fortune 100) — [[I Made 1.5M from an App Youve Never Heard Of]].
+- **Engineer-leaving-corporate-IT pattern.** Thomas built Packager from his Intune-deployment daily pain at his day job; bootstrapped to $60K/month — [[I Make 60K a Month From the Most Boring SaaS]].
+- **NYC-dev-job → Starbucks-mornings → solo channel.** Pat Walls built Starter Story over years of pre-work deep-work sessions before quitting his developer job with $12K savings to go all-in. The channel was eventually acquired by HubSpot in Feb 2026 — [[I Sold My Company]].
+- **VC-backed B2B co-founder → indie hacker conversion.** Brian deliberately went bootstrap after running a 50-person sales-driven VC startup, framing it as the antidote — [[I Built a 20K App in 83 Days]].
 - **VC-experience → bootstrap pivot.** Mickey co-founded a 100-employee VC-backed Spanish startup before going bootstrap with Late. Same shape as Brian (Once) and Umberto (Flogga) — VC experience teaches the systems, bootstrap product applies them at human scale — [[Zero to 40K With One Marketing Channel]].
-- **Built-in-dorm-room while in college pattern.** Maddox (Duckmath) built and sold a $120K business while still in college — [[I Make 15K a Month From One Website]]. Joins Ethan ([[My App Makes 20K a Month]]) and Evan ([[Im 14 and I Built a 14K Month App]]) — the school-skipping origin shape is now well-represented.
-- **Freelancer-to-product pattern.** Vikash hacked a Photoshop script for a single Upwork client → became a $12K MRR plugin business. Adjacent to but distinct from agency-to-product — a single freelance gig is the source of the product idea, not a sustained agency operation — [[How I Built a 12K Month Micro-SaaS]].
-- **Open-source contributor → SaaS founder.** Jonathan built Chartbrew as an open-source product first, then monetized via cloud hosting. Distinct from typical SaaS launch because the open-source phase is its own validation channel — [[I Built a Niche App to 9K MRR]].
+- **Non-linear path through "off-tech" careers.** Umberto: failed VC startup → ski instructor → fashion photographer → growth strategist → second-act founder. The off-tech years became the validation/launch skill set — [[My App Made 120K in 24 Hours]].
+
+### Agency / freelancer → product
+
+- **Agency owner pivots to product.** Ivan (MB Masters dev agency → Lancer) and Ben (marketing agency for 7 years → Follow Buddy) both used agency cash flow to bootstrap a product. The agency teaches the channel; the channel feeds the product — [[I Built a 10K SaaS Using Other Peoples Customers]], [[I Make 17K a Month With One Strategy]].
+- **Single-freelance-gig → product pattern.** Vikash hacked a Photoshop script for one Upwork client → that script became a $12K MRR plugin business. Distinct from agency-to-product — a single freelance moment is the source of the product idea, not a sustained agency operation — [[How I Built a 12K Month Micro-SaaS]].
+
+### Young-builder / school-skipping
+
+Builders who started before / during / instead of higher education.
+
+- **Built-in-dorm-room.** Maddox (Duckmath) built and sold a $120K business while still in college — [[I Make 15K a Month From One Website]].
+- **19yo college dropout.** Ethan left university after discovering Cursor accelerated development; built Cut Coach to $20K/month — [[My App Makes 20K a Month]].
+- **14yo with older brother as co-founder.** Evan and brother Zach built Locked together; Zach suggested the app space after Evan's earlier dropshipping / vending machine attempts flopped — [[Im 14 and I Built a 14K Month App]].
+- **Serial-builder since teens.** Joseph started businesses at 14-15 (Craigslist arbitrage, candles, clothing, agency, seafood marketplace) before Super Demo. Pattern recognition from many ventures beats expertise in any one — [[How This 250K SaaS Got Its First 100 Users]].
+
+### Domain-expertise / hobby-driven
+
+Founder builds from existing expertise — day job, sport, hobby, prior product line.
+
+- **Combat-sport-athlete-builds-for-own-sport.** Ethan was a national wrestling champion before building Cut Coach for combat-sport weight-cutting — [[My App Makes 20K a Month]].
+- **Lost-100lbs-and-built-the-app pattern.** Steve at Joinable used calorie tracking to lose 100lbs, then built a less-complex calorie tracker because he knew the existing tools' pain — [[I Built a 100K Month Android App]].
+- **Kickstarter physical product → digital evolution.** Umberto's Play Pause Be yoga decks evolved into Flogga app — [[My App Made 120K in 24 Hours]].
 - **Decade-of-domain-expertise origin.** Katie spent years building WordPress sites for clients before launching her first plugin. The 10-year arc of building the 19-plugin portfolio relies on that foundational expertise — [[I Make 150K a Month From 20 Tiny Apps]].
+- **Sold-previous-startup, building-next.** Jeremy sold Task Magic for high-7-figures and is presumably building the next ecosystem — [[I Spent 24 Hours With a SaaS Millionaire]].
+- **Open-source contributor → SaaS founder.** Jonathan built Chartbrew as an open-source product first, then monetized via cloud hosting. Distinct from typical SaaS launch because the open-source phase is its own validation channel — [[I Built a Niche App to 9K MRR]].
+
+### Recurring shapes across all origins
+
+Meta-observations that surface across many founders' stories regardless of category.
+
+- **Personal anchor incident as the trigger.** Jordan's client got sent to prison; Brian's disposable-camera travels; Bo's war displacement; Steve's 100lb weight-loss; Ethan's combat-sport background; Vikash's stunned Upwork client — the trigger is almost always a personally felt experience — [[I Made 1.5M from an App Youve Never Heard Of]], [[I Built a 20K App in 83 Days]], [[I Make 1.7M a Year in a Boring Niche]], [[I Built a 100K Month Android App]], [[My App Makes 20K a Month]], [[How I Built a 12K Month Micro-SaaS]].
+- **"Inspired by someone else's product or tweet."** Glam Up came from looking at UMAX; Trust the Moat from a Peter Levels tweet; Maddox started Duckmath after seeing a younger TikToker doing the same — [[My Two Apps Make 150K a Month Each]], [[How I Work 77K Month Solopreneur]], [[I Make 15K a Month From One Website]].
+- **Sibling-cofounder pattern.** Evan's older brother Zach suggested the app space and they build together — [[Im 14 and I Built a 14K Month App]].
+- **Anti-pattern: no breakthrough narrative.** Marc Lou's "how I work" feature has no founding-moment — just routine + ship-rate philosophy. Demonstrates that some founders simply iterate for years until the routine itself is the answer — [[How I Work 77K Month Solopreneur]].
 
 ## Failed pivots before traction
 
-_Most founders describe an earlier failed attempt. Track what didn't work, what they learned, and how the failure shaped the eventual hit. If this section grows past ~15 entries, candidate for a spin-off `concepts/` page._
+_Most founders describe an earlier failed attempt. Track what didn't work, what they learned, and how the failure shaped the eventual hit. Clustered by failure type._
 
-- **Previous startup shut down before the winning one.** Bo's digital-nomad-tax startup folded; Umberto's 2012 VC-backed startup failed → 4 years off-tech → return as growth strategist — [[I Make 1.7M a Year in a Boring Niche]], [[My App Made 120K in 24 Hours]].
-- **Pivot within a product.** PrepearAI's beauty space → Sprout's college-student job space, driven by purchasing-power gap — [[My Two Apps Make 150K a Month Each]].
-- **Pivot mid-product to direct-to-user.** Cut Coach v1 had coaches distributing plans to athletes; the wrestling club didn't use it. v2 went athletes-direct and worked — [[My App Makes 20K a Month]].
-- **VC → bootstrap as deliberate restart** — Brian's prior B2B company wasn't a failure but he reframes bootstrap as the antidote — [[I Built a 20K App in 83 Days]].
+### Previous startups shut down before the winner
+
+- **Bo's digital-nomad-tax startup folded.** Years of work, shut it down, "I was defeated. I could have stopped there, but something in me still wanted to go." Savvy Nomad came after — [[I Make 1.7M a Year in a Boring Niche]].
+- **Umberto's 2012 VC-backed startup failed.** 4 years off-tech (ski instructor, fashion photographer) → return as growth strategist → Kickstarter physical product → Flogga digital evolution — [[My App Made 120K in 24 Hours]].
+
+### Mid-product pivots (kept the project, changed direction)
+
+- **PrepearAI → Sprout: pivoted from beauty space to college-student job-seekers** because the new target had higher purchasing power. Same product, repositioned — [[My Two Apps Make 150K a Month Each]].
+- **Cut Coach v1 → v2: pivoted from coach-distributed to athlete-direct.** v1 had coaches sending plans to athletes; the wrestling club didn't use it. v2 cut out the middle layer and worked — [[My App Makes 20K a Month]].
+- **Chartbrew: pivoted from "SQL + AI database client" to "paste a query, get a visual schema."** The original required credentials, install, and trust — adoption stalled. The simpler version (no install, no signup, immediate wow effect) was the wedge. **The lesson: reducing friction beats adding features for product-market fit** — [[I Built a Niche App to 9K MRR]].
+- **Task Magic v1 → automation.** The original no-code-app-builder didn't scale beyond seven figures. The 2021 pivot to browser automation became the actual wedge → $3M ARR → sold for high-7-figures — [[I Spent 24 Hours With a SaaS Millionaire]].
+
+### Many shipped, few worked (volume failures)
+
+The portfolio-approach school. Each failed product contributed pattern-recognition; the survivors paid for everything.
+
 - **5% hit rate over 35 startups.** Marc Lou treats the 30 dead products as the cost of the 5 that worked — [[How I Work 77K Month Solopreneur]].
-- **Multiple failed business models before apps.** Evan: dropshipping, reselling, clipping, vending machines all flopped before Locked. Then two prior apps (Problem Pal — sold modest; Clear AI — no traction) before the winner — [[Im 14 and I Built a 14K Month App]].
-- **Multiple unmarketed apps.** Ethan built several apps in early 2025 before realizing the issue was no marketing, not bad apps — [[My App Makes 20K a Month]].
-- **2-year over-build then crickets.** Flo built a previous app over 2 years, launched, nobody cared. Shipped Money AI in 1-2 months as antidote — [[How This App Makes 35K a Month]].
-- **Implicit decade of mistakes.** Jordan: "It took me 10 years to get to this point" — [[I Made 1.5M from an App Youve Never Heard Of]].
-- **Task Magic's v1 no-code-builder didn't scale** beyond seven figures; the 2021 pivot to browser automation was the wedge — [[I Spent 24 Hours With a SaaS Millionaire]].
-- **Long flat stretch at low MRR.** Flo spent 1.5 years at $300 MRR before the influencer partnership flipped the trajectory. Distribution gap, not PMF gap — [[How This App Makes 35K a Month]].
-- **Platform-change wipeout.** Jackie's content sites lost their revenue when Google's helpful-content update + AI Overviews zero-clicked his foodie blog and similar properties. Not a product failure — a distribution-model failure that's increasingly common in the AI era — [[I Make 250K a Month From 13 Businesses]].
+- **Multiple early ventures before pattern-recognition.** Joseph's Craigslist arbitrage + candles + clothing + agency + seafood marketplace before Super Demo. None was the breakthrough; together they were the training — [[How This 250K SaaS Got Its First 100 Users]].
+- **Multiple failed business models before apps.** Evan: dropshipping, reselling, clipping, vending machines all flopped. Then two prior apps (Problem Pal — sold modest; Clear AI — no traction) before Locked — [[Im 14 and I Built a 14K Month App]].
+- **Multiple unmarketed apps.** Ethan built several apps in early 2025 before realizing the issue was no marketing, not bad apps. Cut Coach was the first he marketed aggressively — [[My App Makes 20K a Month]].
+- **Multiple failed AI apps before finding the right niche.** Nick built several AI apps in 2022-2023 that all went to zero. The unlock came from running a cocktails blog → discovering Pinterest worked → building the Pinterest tool. **Side-pivots reveal the right product** — [[I Make 16K a Month Even in a Tiny Niche]].
+- **Implicit decade of mistakes.** Jordan: *"It took me 10 years to get to this point. I had previously made enough mistakes that I didn't make them later on."* The failures aren't named individually but they're the foundation — [[I Made 1.5M from an App Youve Never Heard Of]].
+
+### Strategic mistakes and distribution failures
+
+Acknowledged-in-retrospect mistakes about strategy / channel / sequencing — not product failures per se, but durable lessons.
+
+- **VC → bootstrap as deliberate restart** — Brian's prior B2B company wasn't a failure but he reframes bootstrap as the antidote to VC growth pressure — [[I Built a 20K App in 83 Days]].
 - **Agency-stayed-too-long regret.** Ivan: *"I delayed jumping into the arena to optimize for income and financial security... probably the wrong approach."* High-paying job security as anti-pattern for would-be founders — [[I Built a 10K SaaS Using Other Peoples Customers]].
-- **Multiple early ventures before pattern-recognition kicks in.** Joseph's Craigslist arbitrage + candles + clothing + agency + seafood marketplace — each contributed pattern-recognition but none was the breakthrough — [[How This 250K SaaS Got Its First 100 Users]].
 - **"Try to offer everything to everyone" agency learning.** Ben's early marketing agency tried to serve any client; "horrible way to run a business." Quickly corrected to a focused SaaS niche — [[I Make 17K a Month With One Strategy]].
-- **Multiple failed AI apps before finding the right niche.** Nick built several AI apps in 2022-2023 that all went to zero revenue. The unlock came from running a cocktails blog → discovering Pinterest worked → building the Pinterest tool. Side-pivots reveal the right product — [[I Make 16K a Month Even in a Tiny Niche]].
-- **Wrong pivot direction (too complex).** Chartbrew started as a "SQL + AI database client" — required credentials, install, trust. Adoption stalled. Pivoted to "paste a query, get a visual" — simpler, no install, immediate wow effect. The lesson: reducing friction beats adding features for product-market fit — [[I Built a Niche App to 9K MRR]].
+- **2-year over-build then crickets.** Flo built a previous app over 2 years, launched, nobody cared. Shipped Money AI in 1-2 months as the antidote — [[How This App Makes 35K a Month]].
+- **Long flat stretch at low MRR.** Flo spent 1.5 years at $300 MRR before the influencer partnership flipped the trajectory. **Distribution gap, not PMF gap** — [[How This App Makes 35K a Month]].
+- **Platform-change wipeout.** Jackie's content sites lost their revenue when Google's helpful-content update + AI Overviews zero-clicked his foodie blog. Not a product failure — a distribution-model failure that's increasingly common in the AI era — [[I Make 250K a Month From 13 Businesses]].
 - **Hacked solo build → had to be rewritten.** Vikash's first Photoshop script was sold as one-time LTD for years because he didn't know license validation. Eventually hired an Upwork dev to polish into a true SaaS once revenue justified it — [[How I Built a 12K Month Micro-SaaS]].
 
 ## Lessons / what they'd do differently
@@ -301,4 +349,4 @@ _The "if I started over" reflections that close most founder interviews. Often w
 
 ---
 
-_Last reviewed: 2026-05-23 (synthesis-review wave 3, 17 sources). **Wave 4 (2026-05-23)** added 6 sources + 2 new concept pages ([[Content Flywheel]], [[Multi-Product Cross-Promotion]]) without a fresh synthesis review. Wave 4 also confirmed the **HubSpot acquisition of Starter Story** (the channel itself) — context tracked in [[Starter Story]] entity page. Now at **23 sources, ~165 bullets**. Sections are holding structure well thanks to the wave-3 h3 sub-groupings, though Origin stories (~22) and Failed pivots (~19) are now past threshold. Watch list for next synthesis-review: (1) sub-group Origin stories by founder shape (school-skipping / engineer-leaving-bigco / agency-to-product / freelancer-to-product / Ukrainian-displaced / etc.); (2) sub-group Failed pivots by failure type (product-pivot / distribution-wipeout / agency-stayed-too-long / multiple-failed-apps / etc.); (3) candidate "Open-Source Developer Tools Playbook" concept page (Jonathan-only currently; revisit if a 2nd source lands); (4) candidate "Micro-SaaS Niche Playbook" concept page (Nick's 7-step framework — overlaps with First 100 + Commitment Metric but distinct enough). Tool entity pages still on backlog._
+_Last reviewed: 2026-05-23 (synthesis-review wave 4, 23 sources). Three structural moves executed: (1) **h3 sub-groupings within Origin stories** (6 sub-groups: crisis-driven pivots / corporate-VC refugees / agency-freelancer-to-product / young-builder / domain-expertise / recurring shapes) — also added Nick's previously-missing Ukrainian-displacement bullet and Pat Walls's NYC-dev-job chronology. (2) **h3 sub-groupings within Failed pivots** (4 sub-groups: previous-startups-shut-down / mid-product-pivots / many-shipped-few-worked / strategic-mistakes-and-distribution-failures). (3) **New concept page** [[Micro-SaaS Niche Playbook]] — Nick's 7-step framework spun out. Also refreshed the stale "AI is the new tech stack" count (now ~15+ of 23 sources). Watch list for next synthesis-review: (1) "Open-Source Developer Tools Playbook" still 1-source (Jonathan); revisit if 2nd lands. (2) "Ego business vs. real business" framing remains a Lessons bullet — could promote if it recurs in more interviews. (3) "1:1 ICP obsession" theme appears across 4+ sources but is captured in each one's respective concept page (Content Flywheel, Micro-SaaS Niche Playbook, First 100, Commitment Metric); a meta-concept would dilute. (4) Tool entity pages still on backlog. (5) "Ukrainian-war-displaced founder" pattern now at 2 sources — if a 3rd lands, consider as a stable origin-story sub-group rather than just a Crisis-driven pivots entry._
