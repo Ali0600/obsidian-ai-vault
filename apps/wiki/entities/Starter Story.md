@@ -1,6 +1,25 @@
 # Starter Story
 
-*YouTube channel hosted by Pat Walls covering indie / bootstrapped app founders. Primary feed for the [[Indie App Founders]] synthesis. Distinct editorial framing worth tracking so that future ingests from other channels (Lenny Rachitsky, My First Million, IndieHackers podcast, etc.) can be contrasted.*
+*YouTube channel hosted by Pat Walls covering indie / bootstrapped app founders. Primary feed for the [[Indie App Founders]] synthesis. **Acquired by HubSpot in February 2026** (announced in [[I Sold My Company]]); same team, same mission going forward, with HubSpot bringing additional production resources. Distinct editorial framing worth tracking so that future ingests from other channels (Lenny Rachitsky, My First Million, IndieHackers podcast, etc.) can be contrasted.*
+
+## Ownership
+
+- **Acquired by HubSpot** in February 2026. Sale amount undisclosed beyond "life-changing."
+- **Pat Walls continues to lead the channel** post-acquisition.
+- **Same team, same mission, same channel name.** HubSpot stated intent was scale without changing what Starter Story was built on.
+- **The HubSpot sponsorships visible across most episodes** (the "free database of 190 proven micro-SaaS ideas" lead magnet, frequent Starter Story Build call-outs) now make sense — HubSpot was the long-term partner who eventually acquired the channel. Future Starter Story episodes that recommend HubSpot products / databases / boot camps are effectively internal cross-promotion within the same company.
+- Pat plans a follow-up video covering deal mechanics, negotiation, and "how to build a sellable business." Source: [[I Sold My Company]].
+
+## Pat Walls's background (channel context)
+
+From [[I Sold My Company]]'s documentary segments:
+
+- Worked a developer job at a small NYC startup ~10 years ago. Six figures, stable, but unfulfilled.
+- Built Starter Story as a side project during 2-hour pre-work deep-work sessions at a Starbucks every morning.
+- Quit the corporate job with $12K in savings to go all-in.
+- First hire was his sister.
+- Channel grew gradually — *"It never exploded overnight. It just accumulated."*
+- Originally said publicly he would never sell; the eventual offer changed that calculus.
 
 ## Format
 
@@ -56,9 +75,27 @@ When using Starter Story as a source for the wiki:
 - [[My Two Apps Make 150K a Month Each]] — Nicole (2026-05-17).
 - [[I Built a 20K App in 83 Days]] — Brian / Once (2026-05-10).
 - [[How I Work 77K Month Solopreneur]] — Marc Lou (2026-04-26).
+- [[I Spent 24 Hours With a SaaS Millionaire]] — Jeremy / Task Magic (2026-04-19).
 - [[I Made 1.5M from an App Youve Never Heard Of]] — Jordan / Parakeet Chat (2026-04-12).
+- [[My App Makes 20K a Month]] — Ethan / Cut Coach (2026-04-08).
+- [[How This App Makes 35K a Month]] — Flo / Money AI (2026-04-05).
+- [[Im 14 and I Built a 14K Month App]] — Evan / Locked (2026-04-01).
+- [[My App Made 120K in 24 Hours]] — Umberto / Flogga (2026-03-29).
+- [[I Built a 100K Month Android App]] — Steve / Joinable (2026-03-25).
+- [[I Make 250K a Month From 13 Businesses]] — Jackie (2026-03-22).
+- [[I Make 17K a Month With One Strategy]] — Ben / Follow Buddy (2026-03-19).
+- [[I Make 60K a Month From the Most Boring SaaS]] — Thomas / Packager (2026-03-15).
+- [[How This 250K SaaS Got Its First 100 Users]] — Joseph / Super Demo (2026-03-11).
+- [[I Built a 10K SaaS Using Other Peoples Customers]] — Ivan / Lancer (2026-03-08).
+- [[Zero to 40K With One Marketing Channel]] — Mickey / Late (2026-03-04).
+- [[I Make 15K a Month From One Website]] — Maddox / Duckmath (2026-03-01).
+- [[I Built a Niche App to 9K MRR]] — Jonathan / Chartbrew (2026-02-25).
+- [[I Sold My Company]] — Pat Walls / Starter Story sale documentary (2026-02-23).
+- [[How I Built a 12K Month Micro-SaaS]] — Vikash / Bulk Mockup (2026-02-11).
+- [[I Make 150K a Month From 20 Tiny Apps]] — Katie / Barn2 (2026-02-08).
+- [[I Make 16K a Month Even in a Tiny Niche]] — Nick / Block to Pin (2026-02-05).
 
-(Updated cumulatively as more episodes are ingested.)
+(Updated cumulatively as more episodes are ingested. 23 sources total post-wave 4.)
 
 ## Related
 

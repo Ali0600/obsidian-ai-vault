@@ -22,6 +22,8 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[Connector Strategy]] — partner with one layer above your ICP (coaches, MVPs) as high-commission affiliates. (2 sources)
 - [[Google Search Stack]] — unified organic + paid Google playbook on one keyword set. Mickey / Late. (1 source)
 - [[Boring Niche Thesis]] — counter-positioning thesis: find unsexy categories with real demand + low founder competition + concrete value. 5-step playbook composite from Bo / Thomas + Joseph's adjacent "find pain points" framing. (3 sources)
+- [[Content Flywheel]] — turn customer pain into compounding YouTube content via 4 explicit pain-harvesting touchpoints. Vikash / Bulk Mockup. (1 source)
+- [[Multi-Product Cross-Promotion]] — build a portfolio of related products for the same customer; bundles + post-purchase emails + segmented campaigns + settings-page banners. Horizontal counterpart to Tentpole Strategy. Katie / Barn2. (1 source)
 
 ## Sources
 
@@ -42,10 +44,16 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[How This 250K SaaS Got Its First 100 Users]] — Joseph / Super Demo: AI interactive demos, $3M ARR, 3-step "first 100 customers" playbook (1 source)
 - [[I Built a 10K SaaS Using Other Peoples Customers]] — Ivan / Lancer: AI agent for Upwork, $10K MRR via Connector Strategy (one layer above ICP as affiliates) (1 source)
 - [[Zero to 40K With One Marketing Channel]] — Mickey / Late: developer-friendly social-media API, $40K MRR in 7 months, unified Google Search Stack (organic + paid) (1 source)
+- [[I Make 15K a Month From One Website]] — Maddox / Duckmath: unblocked-games AdSense site, $15K/month, sold for $120K via TikTok organic volume + auto-cross-posting (1 source)
+- [[I Built a Niche App to 9K MRR]] — Jonathan / Chartbrew: open-source DB visualization for developers, $9K MRR via Hacker News Show HN + freemium-to-paid cloud (1 source)
+- [[I Sold My Company]] — Pat Walls / Starter Story sale documentary: the channel itself was acquired by HubSpot in Feb 2026 (1 source)
+- [[How I Built a 12K Month Micro-SaaS]] — Vikash / Bulk Mockup: Photoshop plugin at $12K MRR via the Content Flywheel (1 source)
+- [[I Make 150K a Month From 20 Tiny Apps]] — Katie / Barn2: 19 WordPress plugins, $1.7M ARR, Multi-Product Cross-Promotion over 10 years (1 source)
+- [[I Make 16K a Month Even in a Tiny Niche]] — Nick / Block to Pin: Pinterest pin automation, $16K MRR, 7-step micro-SaaS playbook with 1:1 ICP obsession (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (17 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (23 sources)
 
 ---
 

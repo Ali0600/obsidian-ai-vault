@@ -164,3 +164,35 @@ Lint findings (no action taken, flagged):
 Footer of synthesis page updated to reflect post-review state. apps/index.md updated with the new Boring Niche Thesis entry.
 
 Wave 4 ingest can now proceed cleanly. Synthesis page should hold structure through the next ~6 sources without urgent restructuring.
+
+## [2026-05-23] ingest | batch wave 4: 6 Starter Story sources + 2 concept pages
+
+Processed wave 4: the next-newest 6 unprocessed transcripts from `apps/raw/transcripts/`. Wave 3 cumulative was 17; total now 23.
+
+Sources processed:
+- [[I Make 15K a Month From One Website]] — Maddox / Duckmath: unblocked-games AdSense site, $15K/month, sold for $120K. TikTok organic volume strategy.
+- [[I Built a Niche App to 9K MRR]] — Jonathan / Chartbrew: open-source DB visualization for developers, Hacker News Show HN launch.
+- [[I Sold My Company]] — Pat Walls: META video. Starter Story was acquired by HubSpot in Feb 2026. Updated [[Starter Story]] entity page to reflect ownership change + Pat's origin story.
+- [[How I Built a 12K Month Micro-SaaS]] — Vikash / Bulk Mockup: $12K MRR Photoshop plugin via the Content Flywheel.
+- [[I Make 150K a Month From 20 Tiny Apps]] — Katie / Barn2: 19 WordPress plugins, $1.7M ARR over 10 years via Multi-Product Cross-Promotion.
+- [[I Make 16K a Month Even in a Tiny Niche]] — Nick / Block to Pin: Pinterest pin automation SaaS, $16K MRR, 7-step micro-SaaS playbook.
+
+Concept pages created (2):
+- [[Content Flywheel]] — Vikash's named framework: customer pain → 4 harvesting touchpoints → SEO-optimized YouTube content → compound asset.
+- [[Multi-Product Cross-Promotion]] — Katie's playbook: build portfolio for the same customer over time; bundles + post-purchase emails + segmented campaigns. Horizontal counterpart to Tentpole Strategy.
+
+Entity page updates:
+- [[Starter Story]] — added "Ownership" section noting HubSpot acquisition (Feb 2026) and Pat Walls's origin chronology (NYC startup → Starbucks deep-work mornings → quit with $12K savings → first hire was his sister). Cumulative Sources list updated to all 23 ingested episodes.
+
+Synthesis page `Indie App Founders.md` updated incrementally across all 8 sections + Sources list + footer. Now at ~165 bullets. Origin stories (~22) and Failed pivots (~19) are now past the ~15-entry threshold and will want h3 sub-grouping at the next synthesis-review.
+
+**Deferred concept candidates for synthesis-review wave 4:**
+- **Open-Source Developer Tools Playbook** — Jonathan's framework (Hacker News Show HN + GitHub stars + freemium-to-paid cloud) is distinct enough to warrant a concept page, but currently only 1 source explicitly. Revisit if a 2nd source lands.
+- **Micro-SaaS Niche Playbook** — Nick's 7-step framework. Overlaps with [[First 100 SaaS Customers Playbook]] and [[Commitment Metric]] but distinct framing (1:1 ICP obsession + 1%-per-day improvement + asymmetric marketing curve). Could spin off later.
+
+**Cross-source patterns flagged for next synthesis-review:**
+- "Ego business vs. real business" framing (Pat Walls, surfaced in Maddox interview) — applies across many sources. Could be a meta-concept page or stay as a synthesis observation.
+- "1:1 ICP obsession" pattern — Vikash, Nick, Joseph all converge on talking to customers obsessively as the path to product-market fit.
+- Ukrainian-displaced founders now at 2/23 (Bo + Nick) — coincidence at this scale, but if more land it becomes a notable pattern.
+
+7 unprocessed Starter Story transcripts remain in `apps/raw/transcripts/` after wave 4. Recommended next: run `synthesis-review` on the now-23-source synthesis before wave 5; Origin stories + Failed pivots need sub-grouping.

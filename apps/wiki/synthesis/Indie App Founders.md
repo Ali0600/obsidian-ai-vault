@@ -24,6 +24,10 @@ _Pricing models, revenue tiers, freemium vs. paid-only, B2B vs. B2C, ARR/MRR mil
 - **Usage-tier subscription** calibrated to consumption. Lancer: $79/30 proposals → $300/250 proposals → $500 unlimited. Customer self-selects volume tier — [[I Built a 10K SaaS Using Other Peoples Customers]].
 - **Connector commission economics:** 20-30% lifetime commission to partners who refer/sign customers. Optionally paired with an upfront "paid intro meeting" fee (Ivan paid $1,000 just to get on a call with a key Upwork coach). See [[Connector Strategy]] — [[I Built a 10K SaaS Using Other Peoples Customers]].
 - **Bottom-of-funnel commercial-intent search as a revenue engine.** Mickey's Late hit $40K MRR with paid CPA target of $120 and CAC kept under 30% of first-year revenue. Discipline beats creativity for B2B-SaaS pricing math — [[Zero to 40K With One Marketing Channel]].
+- **AdSense monetization for high-volume / low-intent audiences.** Maddox's Duckmath made $15K/month on ~1.5M monthly users at ~1¢ per user-month. Suited to consumer-traffic sites where subscription isn't viable — [[I Make 15K a Month From One Website]].
+- **Open-source freemium with paid cloud hosting** as the developer-tools monetization shape. Self-hosted free → paid cloud once teams need collaboration features — [[I Built a Niche App to 9K MRR]].
+- **Per-site / per-seat pricing tiers** for plugin / extension products. Katie's WordPress plugin portfolio uses 1 site / 5 sites / 20 sites tiers + annual OR lifetime option (LTDs ~15% of revenue) — [[I Make 150K a Month From 20 Tiny Apps]].
+- **Three-tier subscription with usage anchor** (Starter / Agency / Enterprise) for niche micro-SaaS — Nick's Block to Pin starter at $39/month — [[I Make 16K a Month Even in a Tiny Niche]].
 
 ## Build stacks & tools
 
@@ -42,6 +46,10 @@ _Frameworks (Next.js, Rails, etc.), backends, payments, auth, hosting. What's ch
 - **Reuse your agency stack for the SaaS pivot.** Ivan built Lancer in the same TypeScript + Next.js + Node.js + GCP / Firestore stack his dev agency was already using — minimizes learning curve, maximizes shipping speed — [[I Built a 10K SaaS Using Other Peoples Customers]].
 - **AI-tool rotation rather than single-tool commitment.** Joseph (Super Demo) rotates between Claude Code / Cursor / Codex depending on which is most performant for the current task. Tool monogamy isn't required — [[How This 250K SaaS Got Its First 100 Users]].
 - **Open Router as LLM-API routing layer** for switching providers/models behind a single API — [[I Built a 10K SaaS Using Other Peoples Customers]].
+- **Cloudflare + Supabase + PostHog (startup credits)** — the cheap consumer-traffic stack. Maddox's Duckmath uses ~$20/month operating cost while serving 1.5M users — [[I Make 15K a Month From One Website]].
+- **WordPress + Easy Digital Downloads** ($300/yr) as the e-commerce + licensing layer for plugin businesses. Powers Barn2's $1.7M ARR plugin portfolio — [[I Make 150K a Month From 20 Tiny Apps]].
+- **React + Vite + Node.js + Tailwind + React Flow** for open-source developer-tool products — [[I Built a Niche App to 9K MRR]].
+- **Repurpose.io for cross-platform video auto-distribution** — write once on TikTok, auto-post to YouTube Shorts / Instagram Reels / Snapchat. Maddox's volume strategy depended on this automation — [[I Make 15K a Month From One Website]].
 
 ## AI-as-builder posture
 
@@ -88,6 +96,9 @@ Looser channel observations and patterns that haven't (yet) spun off into focuse
 - **Comparison-page SEO ("X vs. Y").** Joseph's bottom-of-funnel tactic: write comparison pages against every competitor; piggyback on their brand traffic. Track which competitor pages LLMs (ChatGPT, Perplexity) cite — those are the ones to target — [[How This 250K SaaS Got Its First 100 Users]].
 - **Daily YouTube as platform-disruption insurance.** Jackie's 2-3 years of daily uploads paid off when AI Overviews wiped his content sites. Build the channel before you need it; 80% of one product's $20K MRR launch came from a video with only 1.8K views — [[I Make 250K a Month From 13 Businesses]].
 - **Single-channel obsession vs. distribution density** — recurring tension. Mickey hit $40K MRR on one channel (Google search). Ben hit $20K MRR on one channel (YouTube search). Joseph at scale runs 4-5 channels each at 15-30%. The pattern: "pick one channel and master it" is the default at $0-50K stage; "layer 4-5 channels" is the default once at scale. Both work; the stage determines which — [[Zero to 40K With One Marketing Channel]], [[I Make 17K a Month With One Strategy]], [[How This 250K SaaS Got Its First 100 Users]].
+- **TikTok organic volume strategy.** Multiple founders use the same playbook at different scales: 3 accounts × 3 videos/day × 5 days/week, cross-posted via Repurpose.io to YT Shorts / IG Reels / Snapchat. Iterate based on engagement; mentor others to scale output. Maddox's Duckmath grew to 150K daily users this way — [[I Make 15K a Month From One Website]].
+- **Hacker News "Show HN" launch as the developer-tool unlock.** Chartbrew hit front page of HN → thousands of developers landing same day → flywheel of GitHub stars + open-source adoption — [[I Built a Niche App to 9K MRR]].
+- **YouTube videos as dual-search inventory.** 22% of Vikash's YouTube channel traffic comes from Google search — Google ranks YouTube videos high for tutorial-intent queries. One video serves two search engines — [[How I Built a 12K Month Micro-SaaS]].
 
 ## Marketing tools
 
@@ -108,6 +119,11 @@ _Specific tools founders use to run those channels — newsletter platforms, sch
 - **Postmark** — transactional email at scale — [[How This 250K SaaS Got Its First 100 Users]].
 - **Intercom** — marketing email + onboarding + customer support unified — [[How This 250K SaaS Got Its First 100 Users]].
 - **Clay** — GTM enrichment / sales prospecting data — [[How This 250K SaaS Got Its First 100 Users]].
+- **Google AdSense** — auto-ads for high-volume consumer sites. Snippet of code, no sales calls, scales — [[I Make 15K a Month From One Website]].
+- **Repurpose.io** — automated TikTok video cross-posting to YT Shorts, IG Reels, Snapchat — [[I Make 15K a Month From One Website]].
+- **ClickUp** — all-in-one project management + time tracking + company chat for small founder teams — [[I Make 150K a Month From 20 Tiny Apps]].
+- **Loops** — transactional email + churn-prevention email flows for SaaS — [[I Make 16K a Month Even in a Tiny Niche]].
+- **Komodo** ($19 lifetime via AppSumo) — Loom alternative for tutorial recording on a tight budget — [[How I Built a 12K Month Micro-SaaS]].
 
 ## Growth tactics
 
@@ -128,6 +144,8 @@ These are the focused playbooks that have spun off into their own concept pages.
 - **[[Connector Strategy]]** — partner with the one layer above your ICP (coaches, domain experts, Microsoft MVPs). High-commission (20-30% lifetime) affiliates with deep trust transfer. Convincing one connector becomes a high-ticket sales call — [[I Built a 10K SaaS Using Other Peoples Customers]], [[I Make 60K a Month From the Most Boring SaaS]].
 - **[[Google Search Stack]]** — unified organic + paid Google playbook on one keyword set. Same content serves both halves; same optimization loop — [[Zero to 40K With One Marketing Channel]].
 - **[[Boring Niche Thesis]]** — find unsexy categories with real demand, low founder competition, and concrete quantifiable value. Build where you have credibility, look for pain points (not ideas), productize one workflow, charge early. Bo / Thomas / Joseph all articulate variants — [[I Make 1.7M a Year in a Boring Niche]], [[I Make 60K a Month From the Most Boring SaaS]], [[How This 250K SaaS Got Its First 100 Users]].
+- **[[Content Flywheel]]** — turn customer pain into compounding YouTube content via 4 explicit pain-harvesting touchpoints (communities, onboarding emails, customer support as education, competitor-video comments). Each video targets a long-tail pain → SEO-optimized for YouTube + Google → compounds as an asset. Even 370-view videos generate $300+ MRR — [[How I Built a 12K Month Micro-SaaS]].
+- **[[Multi-Product Cross-Promotion]]** — build a portfolio of related products for the *same customer* over time (not the same product for different customers). Bundles + post-purchase emails + Black Friday segmented campaigns + settings-page banners + list segmentation by plugin ownership. Distinct from [[Tentpole Strategy]] — horizontal, not hierarchical. Powers Katie's 19-plugin $1.7M ARR portfolio — [[I Make 150K a Month From 20 Tiny Apps]].
 
 ### Other tactics
 
@@ -147,6 +165,11 @@ Standalone tactics, observations, and meta-patterns that haven't (yet) spun off 
 - **Things that don't scale: do the work publicly for free.** Joseph created free Super Demos for founders posting on Reddit/Indie Hackers; the public artifact (a comment with an interactive demo) drove secondary signups from observers — [[How This 250K SaaS Got Its First 100 Users]].
 - **AI agents on top of existing platforms** as a recurring app category. Ivan's Lancer (Upwork) + adjacent opportunities on Fiverr, Pinterest, Poshmark, Photoshop. *"Every platform with a huge user base is something you can automate and build on top of"* — [[I Built a 10K SaaS Using Other Peoples Customers]].
 - **Revenue diversification as platform-disruption insurance.** Jackie's content sites died from AI Overviews; his daily-YouTube + agency saved him. Counter to focus-on-one-product orthodoxy — [[I Make 250K a Month From 13 Businesses]].
+- **"Ego business vs. real business."** Pat Walls's framing: the business you think you should build (B2B SaaS, "serious" categories) is often the ego business; the business that's actually making money — even if it sounds unserious (unblocked-games site, Photoshop plugin, niche Pinterest tool) — is the real one. Maddox tried B2B before going all-in on unblocked games — [[I Make 15K a Month From One Website]].
+- **Treat your first customer like your employer.** Nick's framing once you find an ICP who fits: review everything they do, ask for feedback constantly, implement suggestions the same day, target 100% satisfaction. Then repeat for dozens — [[I Make 16K a Month Even in a Tiny Niche]].
+- **Improve 1% per day.** Nick's math: 1 paying customer per day at 10% monthly churn × $50 ARPU = ~200 customers / $10K MRR by year-end. "Feasible for almost any niche." Compounds quietly — [[I Make 16K a Month Even in a Tiny Niche]].
+- **Asymmetric marketing curve.** Heavy grind upfront (articles, outreach, partnerships, back-links, support calls) → minimal traction for months → eventually compound kicks in → customers arrive on autopilot. Pattern observed across Nick (Block to Pin), Vikash (Bulk Mockup), and Maddox (Duckmath) — [[I Make 16K a Month Even in a Tiny Niche]], [[How I Built a 12K Month Micro-SaaS]], [[I Make 15K a Month From One Website]].
+- **Open-source as a distribution wedge for developer tools.** Free self-hosted version gets discovery via GitHub + Hacker News + Reddit; paid cloud version monetizes once customers need team collaboration. Distinct dynamics from B2B or consumer playbooks — [[I Built a Niche App to 9K MRR]].
 
 ## Origin stories
 
@@ -170,6 +193,10 @@ _How founders got started — prior career, side projects, what triggered the le
 - **Serial-builder since teens.** Joseph started businesses at 14-15 (Craigslist arbitrage, candles, clothing, agency, seafood marketplace) before Super Demo. Pattern recognition from many ventures beats expertise in any one — [[How This 250K SaaS Got Its First 100 Users]].
 - **Lost-content-sites-to-AI-Overviews pivot.** Jackie's foodie blog and other content sites were obliterated by Google's late-2023 algo update. The pivot wasn't "different product" — it was "different distribution model" (productized SaaS + daily YouTube) — [[I Make 250K a Month From 13 Businesses]].
 - **VC-experience → bootstrap pivot.** Mickey co-founded a 100-employee VC-backed Spanish startup before going bootstrap with Late. Same shape as Brian (Once) and Umberto (Flogga) — VC experience teaches the systems, bootstrap product applies them at human scale — [[Zero to 40K With One Marketing Channel]].
+- **Built-in-dorm-room while in college pattern.** Maddox (Duckmath) built and sold a $120K business while still in college — [[I Make 15K a Month From One Website]]. Joins Ethan ([[My App Makes 20K a Month]]) and Evan ([[Im 14 and I Built a 14K Month App]]) — the school-skipping origin shape is now well-represented.
+- **Freelancer-to-product pattern.** Vikash hacked a Photoshop script for a single Upwork client → became a $12K MRR plugin business. Adjacent to but distinct from agency-to-product — a single freelance gig is the source of the product idea, not a sustained agency operation — [[How I Built a 12K Month Micro-SaaS]].
+- **Open-source contributor → SaaS founder.** Jonathan built Chartbrew as an open-source product first, then monetized via cloud hosting. Distinct from typical SaaS launch because the open-source phase is its own validation channel — [[I Built a Niche App to 9K MRR]].
+- **Decade-of-domain-expertise origin.** Katie spent years building WordPress sites for clients before launching her first plugin. The 10-year arc of building the 19-plugin portfolio relies on that foundational expertise — [[I Make 150K a Month From 20 Tiny Apps]].
 
 ## Failed pivots before traction
 
@@ -190,6 +217,9 @@ _Most founders describe an earlier failed attempt. Track what didn't work, what 
 - **Agency-stayed-too-long regret.** Ivan: *"I delayed jumping into the arena to optimize for income and financial security... probably the wrong approach."* High-paying job security as anti-pattern for would-be founders — [[I Built a 10K SaaS Using Other Peoples Customers]].
 - **Multiple early ventures before pattern-recognition kicks in.** Joseph's Craigslist arbitrage + candles + clothing + agency + seafood marketplace — each contributed pattern-recognition but none was the breakthrough — [[How This 250K SaaS Got Its First 100 Users]].
 - **"Try to offer everything to everyone" agency learning.** Ben's early marketing agency tried to serve any client; "horrible way to run a business." Quickly corrected to a focused SaaS niche — [[I Make 17K a Month With One Strategy]].
+- **Multiple failed AI apps before finding the right niche.** Nick built several AI apps in 2022-2023 that all went to zero revenue. The unlock came from running a cocktails blog → discovering Pinterest worked → building the Pinterest tool. Side-pivots reveal the right product — [[I Make 16K a Month Even in a Tiny Niche]].
+- **Wrong pivot direction (too complex).** Chartbrew started as a "SQL + AI database client" — required credentials, install, trust. Adoption stalled. Pivoted to "paste a query, get a visual" — simpler, no install, immediate wow effect. The lesson: reducing friction beats adding features for product-market fit — [[I Built a Niche App to 9K MRR]].
+- **Hacked solo build → had to be rewritten.** Vikash's first Photoshop script was sold as one-time LTD for years because he didn't know license validation. Eventually hired an Upwork dev to polish into a true SaaS once revenue justified it — [[How I Built a 12K Month Micro-SaaS]].
 
 ## Lessons / what they'd do differently
 
@@ -232,6 +262,10 @@ _The "if I started over" reflections that close most founder interviews. Often w
 - **"Follow your own advice."** Ethan — the high-schooler trap of decision-by-others — [[My App Makes 20K a Month]].
 - **"Worry less about school, more about building."** Evan — [[Im 14 and I Built a 14K Month App]].
 - **"Start building software products earlier; don't optimize for income security."** Ivan — high-paying job income is a real ceiling on learning velocity — [[I Built a 10K SaaS Using Other Peoples Customers]].
+- **"Just do it. Get to work and launch a product. If you do nothing, nothing happens."** Katie's distilled version of the founder gospel — [[I Make 150K a Month From 20 Tiny Apps]].
+- **Don't ignore your health.** Vikash had spine surgery after 14-16 hour days; cautionary signal for the hustle-obsessed — [[How I Built a 12K Month Micro-SaaS]].
+- **"Pick one core value and defend it aggressively."** Jonathan — niche down to one obvious wedge; ignore everything else until that's working — [[I Built a Niche App to 9K MRR]].
+- **Consistency over years compounds.** Maddox's 2 years of daily TikTok posting yielded one breakout day that he turned into a $120K exit. Even when nothing's moving, keep shipping — [[I Make 15K a Month From One Website]].
 
 ## Sources
 
@@ -252,6 +286,12 @@ _The "if I started over" reflections that close most founder interviews. Often w
 - [[How This 250K SaaS Got Its First 100 Users]] — Joseph, Super Demo: AI-powered interactive demos, $3M ARR, **First 100 Customers Playbook** (low-hanging-fruit SEO + things that don't scale + distribution density).
 - [[I Built a 10K SaaS Using Other Peoples Customers]] — Ivan, Lancer: AI agent automating Upwork bidding, $10K MRR in 3-4 months via the **Connector Strategy** (one layer above ICP as high-commission affiliates).
 - [[Zero to 40K With One Marketing Channel]] — Mickey, Late: developer-friendly social-media API, $0 → $40K MRR in 7 months on one channel using the **Google Search Stack** (unified organic + paid).
+- [[I Make 15K a Month From One Website]] — Maddox, Duckmath: unblocked-games AdSense site, college-built, sold for $120K. TikTok organic volume strategy with auto-cross-posting.
+- [[I Built a Niche App to 9K MRR]] — Jonathan, Chartbrew/ChartDB: open-source database visualization tool for developers, $9K MRR via Hacker News Show HN launch + freemium-to-paid cloud.
+- [[I Sold My Company]] — Pat Walls / Starter Story sale documentary: the channel itself was acquired by HubSpot in Feb 2026. Meta-context, not a founder playbook.
+- [[How I Built a 12K Month Micro-SaaS]] — Vikash, Bulk Mockup: Photoshop plugin at $12K MRR via the **Content Flywheel** — customer pain harvested through 4 touchpoints, turned into compounding YouTube tutorials.
+- [[I Make 150K a Month From 20 Tiny Apps]] — Katie, Barn2: 19 WordPress plugins, $1.7M ARR built over 10 years using **Multi-Product Cross-Promotion** (bundles, post-purchase emails, settings-page banners, segmented campaigns).
+- [[I Make 16K a Month Even in a Tiny Niche]] — Nick, Block to Pin: Pinterest pin automation SaaS, $16K MRR. 7-step micro-SaaS playbook emphasizing 1:1 ICP obsession + 1%-per-day improvement.
 
 ## Related
 
@@ -261,4 +301,4 @@ _The "if I started over" reflections that close most founder interviews. Often w
 
 ---
 
-_Last reviewed: 2026-05-23 (synthesis-review wave 3, 17 sources). Three structural moves executed: (1) **New concept page** [[Boring Niche Thesis]] — Bo + Thomas + Joseph all articulate variants; replaces the scattered "find pain points" + "boring niche" bullets. (2) **h3 sub-groupings** added within Growth tactics ("Named frameworks" with 11 wikilinks; "Other tactics" with the loose bullets), Marketing channels ("Named channels / playbooks" with 4 wikilinks; "Other channel tactics"), and Lessons (clustered into 6 themes including "Ship faster" with three sources merged). (3) **Three "ship faster" Lessons bullets** (Brian / Umberto / Thomas) merged into one with combined citations. Watch list for next review: Origin stories (~18) and Failed pivots (~15) could benefit from similar h3 sub-grouping if they grow further. "Single-channel obsession vs. distribution density" is now inline in Marketing channels and Lessons — could become a meta-concept page if it recurs in wave 4+. Tool entity pages still on backlog (Stripe, Cursor, Claude Code, RevenueCat, etc. recur but exist only as plain text)._
+_Last reviewed: 2026-05-23 (synthesis-review wave 3, 17 sources). **Wave 4 (2026-05-23)** added 6 sources + 2 new concept pages ([[Content Flywheel]], [[Multi-Product Cross-Promotion]]) without a fresh synthesis review. Wave 4 also confirmed the **HubSpot acquisition of Starter Story** (the channel itself) — context tracked in [[Starter Story]] entity page. Now at **23 sources, ~165 bullets**. Sections are holding structure well thanks to the wave-3 h3 sub-groupings, though Origin stories (~22) and Failed pivots (~19) are now past threshold. Watch list for next synthesis-review: (1) sub-group Origin stories by founder shape (school-skipping / engineer-leaving-bigco / agency-to-product / freelancer-to-product / Ukrainian-displaced / etc.); (2) sub-group Failed pivots by failure type (product-pivot / distribution-wipeout / agency-stayed-too-long / multiple-failed-apps / etc.); (3) candidate "Open-Source Developer Tools Playbook" concept page (Jonathan-only currently; revisit if a 2nd source lands); (4) candidate "Micro-SaaS Niche Playbook" concept page (Nick's 7-step framework — overlaps with First 100 + Commitment Metric but distinct enough). Tool entity pages still on backlog._
