@@ -59,7 +59,20 @@ _How founders relate to AI coding tools and what changes when "building" is no l
 
 _Where founders find their first 100 / first 1k users. Twitter, Reddit, SEO, YouTube, cold outreach, communities, Product Hunt, paid. Note which channels work for which kinds of products._
 
-- **Influencer marketing spans three distinct playbooks at indie scale** — see [[Influencer Marketing for Indie Apps]] for the full comparison. UGC at industrial scale (Nicole, 200+ creators, 400-500M monthly views); single-creator profit-share (Flo, $300 → $35K MRR via one Colombian partner); CPM-disciplined many-creator contracts (Evan, RPM-vs-CPM gate). Founders also frequently repurpose successful influencer creative into Meta Ads as a force multiplier — [[My Two Apps Make 150K a Month Each]], [[How This App Makes 35K a Month]], [[Im 14 and I Built a 14K Month App]], [[My App Makes 20K a Month]].
+### Named channels / playbooks
+
+These are the focused channel-and-tactic combinations that have spun off into their own concept pages.
+
+- **[[Influencer Marketing for Indie Apps]]** — meta-concept comparing the three influencer playbooks at indie scale. UGC at industrial scale (Nicole, 200+ creators, 400-500M monthly views); single-creator profit-share (Flo, $300 → $35K MRR via one Colombian partner); CPM-disciplined many-creator contracts (Evan, RPM-vs-CPM gate). Founders frequently repurpose successful influencer creative into Meta Ads as a force multiplier — [[My Two Apps Make 150K a Month Each]], [[How This App Makes 35K a Month]], [[Im 14 and I Built a 14K Month App]], [[My App Makes 20K a Month]].
+- **[[YouTube Search Playbook]]** — emerging as a major B2B + indie-app channel. Treat YouTube as a search engine, not broadcast. Two sources articulate it (Ben's full search-SEO playbook + Jackie's daily-upload "insurance policy"); Steve regretted not starting earlier — [[I Make 17K a Month With One Strategy]], [[I Make 250K a Month From 13 Businesses]].
+- **[[Google Search Stack]]** — Mickey's unified organic + paid Google playbook on one keyword set. $0 → $40K MRR in 7 months on one channel — [[Zero to 40K With One Marketing Channel]].
+- **[[Connector Strategy]]** — find one layer above your ICP (coaches, domain experts, Microsoft MVPs) and turn them into high-commission affiliates. Ivan's Upwork coaches and Thomas's Microsoft MVPs are both instances — [[I Built a 10K SaaS Using Other Peoples Customers]], [[I Make 60K a Month From the Most Boring SaaS]].
+- *Also see [[Google Play Ads Playbook]] under Growth tactics — the mobile-app analog of Google Search Stack.*
+
+### Other channel tactics
+
+Looser channel observations and patterns that haven't (yet) spun off into focused concept pages.
+
 - **Google Ads with Android targeting** can power $100K/month at ad break-even when the funnel is disciplined — [[I Built a 100K Month Android App]].
 - **Cold IG/X/LinkedIn DMs with hashtag targeting** — Brian sent 250-300 cold messages via `#wedding` and `#birthdayparty`, booked 12 events — [[I Built a 20K App in 83 Days]].
 - **Personal network sweep before going wider.** Three social tabs side-by-side, walk the friend list, "exhaust your personal network" — [[I Built a 20K App in 83 Days]].
@@ -71,13 +84,10 @@ _Where founders find their first 100 / first 1k users. Twitter, Reddit, SEO, You
 - **"If you haven't been banned 2x you haven't tried enough"** — cold-outreach intensity heuristic — [[I Built a 20K App in 83 Days]].
 - **Closed-ecosystem advantage:** when target customers can't Google or click ads, lateral peer recommendation spreads faster — [[I Made 1.5M from an App Youve Never Heard Of]].
 - **Target non-US markets.** Latin America, France, South America have huge App Store audiences with less creator-deal competition — [[How This App Makes 35K a Month]], [[I Built a 100K Month Android App]].
-- **[[YouTube Search Playbook]]** — emerging as a major B2B + indie-app channel. Two sources in wave 3 (Ben's full search-SEO playbook + Jackie's daily-upload "insurance policy") plus Steve's regret in wave 2 about not starting earlier. Treat YouTube as a search engine, not broadcast — [[I Make 17K a Month With One Strategy]], [[I Make 250K a Month From 13 Businesses]].
-- **[[Google Search Stack]]** — Mickey's unified organic + paid Google playbook ($0 → $40K MRR in 7 months on one channel). Distinct from [[Google Play Ads Playbook]] (mobile-app campaigns) — [[Zero to 40K With One Marketing Channel]].
-- **[[Connector Strategy]]** — find one layer above your ICP (coaches, domain experts, Microsoft MVPs) and turn them into high-commission affiliates. Ivan's Upwork coaches and Thomas's Microsoft MVPs are both instances of the pattern — [[I Built a 10K SaaS Using Other Peoples Customers]], [[I Make 60K a Month From the Most Boring SaaS]].
 - **Reddit + Indie Hackers for B2B launch traction.** Thomas launched Packager free on Reddit for first traction; Joseph used Reddit/Indie Hackers for hand-to-hand combat. Indie communities are where B2B SaaS founders find each other — [[I Make 60K a Month From the Most Boring SaaS]], [[How This 250K SaaS Got Its First 100 Users]].
 - **Comparison-page SEO ("X vs. Y").** Joseph's bottom-of-funnel tactic: write comparison pages against every competitor; piggyback on their brand traffic. Track which competitor pages LLMs (ChatGPT, Perplexity) cite — those are the ones to target — [[How This 250K SaaS Got Its First 100 Users]].
 - **Daily YouTube as platform-disruption insurance.** Jackie's 2-3 years of daily uploads paid off when AI Overviews wiped his content sites. Build the channel before you need it; 80% of one product's $20K MRR launch came from a video with only 1.8K views — [[I Make 250K a Month From 13 Businesses]].
-- **Single-channel obsession vs. distribution density** — recurring tension. Mickey hit $40K MRR on one channel (Google search). Ben hit $20K MRR on one channel (YouTube search). Joseph at scale runs 4-5 channels each at 15-30%. The pattern: "pick one channel and master it" is the default for $0-50K stage; "layer 4-5 channels" is the default once at scale. Both work; the stage determines which — [[Zero to 40K With One Marketing Channel]], [[I Make 17K a Month With One Strategy]], [[How This 250K SaaS Got Its First 100 Users]].
+- **Single-channel obsession vs. distribution density** — recurring tension. Mickey hit $40K MRR on one channel (Google search). Ben hit $20K MRR on one channel (YouTube search). Joseph at scale runs 4-5 channels each at 15-30%. The pattern: "pick one channel and master it" is the default at $0-50K stage; "layer 4-5 channels" is the default once at scale. Both work; the stage determines which — [[Zero to 40K With One Marketing Channel]], [[I Make 17K a Month With One Strategy]], [[How This 250K SaaS Got Its First 100 Users]].
 
 ## Marketing tools
 
@@ -103,12 +113,26 @@ _Specific tools founders use to run those channels — newsletter platforms, sch
 
 _Specific moves that produced measurable growth: launches, hooks, viral mechanics, partnerships, refer-a-friend, content compounding. Distinct from "channels" — channels are **where**, tactics are **how**._
 
+### Named frameworks
+
+These are the focused playbooks that have spun off into their own concept pages. Each is a self-contained framework with mechanics, when-to-use, and worked examples.
+
 - **[[Commitment Metric]]** — pre-build validation framework: set a date + a number of users *committed to real usage* before writing production code. Brian's threshold for Once was 10 event hosts agreeing to use it at a real upcoming event — [[I Built a 20K App in 83 Days]].
 - **[[Tentpole Strategy]]** — build an ecosystem of small, SEO-specific spoke products that funnel users to a core tentpole. Each spoke earns its own keyword traffic. Jeremy's Mail Lead and LeadQuest.ai feed Task Magic — [[I Spent 24 Hours With a SaaS Millionaire]].
 - **[[Influencer-for-Equity]]** — single creator, profit-share, ~3 high-quality story-driven videos per month. Trust transfer over volume — [[How This App Makes 35K a Month]].
 - **[[CPM-Disciplined Influencer Playbook]]** — RPM-vs-CPM math + four deal structures (flat, CPM-capped, minimum-view-clause, bonus). Margin-aware paid influencer marketing — [[Im 14 and I Built a 14K Month App]].
 - **[[Lifetime Deal Launch]]** — 1-month pre-launch warm-up + 3-tier pricing + time/spot limits + no refunds + Telegram group for feedback flywheel — [[My App Made 120K in 24 Hours]].
 - **[[Google Play Ads Playbook]]** — 6-step framework: attribution → install campaigns → asset optimization → TCPA → scale → conversion-rate flywheel. Budget 10× your CPI to feed Google's algorithm — [[I Built a 100K Month Android App]].
+- **[[First 100 SaaS Customers Playbook]]** — Joseph's 3-step framework: capture low-hanging-fruit via SEO (comparison pages, free tools with ungated access, programmatic SEO with product embedded) → things that don't scale publicly (build for free for individual prospects in Reddit/Indie Hackers threads) → distribution density across 4-5 channels — [[How This 250K SaaS Got Its First 100 Users]].
+- **[[YouTube Search Playbook]]** — combine search-SEO mechanics (Ben's awareness-ladder + keyword + optimization framework) with daily-upload inventory building (Jackie's 7-step playbook). YouTube as search engine, not broadcast platform — [[I Make 17K a Month With One Strategy]], [[I Make 250K a Month From 13 Businesses]].
+- **[[Connector Strategy]]** — partner with the one layer above your ICP (coaches, domain experts, Microsoft MVPs). High-commission (20-30% lifetime) affiliates with deep trust transfer. Convincing one connector becomes a high-ticket sales call — [[I Built a 10K SaaS Using Other Peoples Customers]], [[I Make 60K a Month From the Most Boring SaaS]].
+- **[[Google Search Stack]]** — unified organic + paid Google playbook on one keyword set. Same content serves both halves; same optimization loop — [[Zero to 40K With One Marketing Channel]].
+- **[[Boring Niche Thesis]]** — find unsexy categories with real demand, low founder competition, and concrete quantifiable value. Build where you have credibility, look for pain points (not ideas), productize one workflow, charge early. Bo / Thomas / Joseph all articulate variants — [[I Make 1.7M a Year in a Boring Niche]], [[I Make 60K a Month From the Most Boring SaaS]], [[How This 250K SaaS Got Its First 100 Users]].
+
+### Other tactics
+
+Standalone tactics, observations, and meta-patterns that haven't (yet) spun off into focused concept pages.
+
 - **Build a creator training course; ~50% of trained creators go viral within 2 weeks** — Nicole's UGC system — [[My Two Apps Make 150K a Month Each]].
 - **2-3 week sprint tests per content format.** Try one, milk it with variants, find winner, double down — [[My Two Apps Make 150K a Month Each]].
 - **Roll the dice more often.** Marc Lou's 35-startup portfolio runs on a 5% hit rate — [[How I Work 77K Month Solopreneur]].
@@ -118,16 +142,11 @@ _Specific moves that produced measurable growth: launches, hooks, viral mechanic
 - **Innate shareability is a design constraint, not a marketing add-on** — Nicole — [[My Two Apps Make 150K a Month Each]].
 - **The Mom Test as anti-validation guard.** Don't accept signal from people who love you. Referenced by Brian and Umberto — [[I Built a 20K App in 83 Days]], [[My App Made 120K in 24 Hours]].
 - **Defended deep-work blocks** — Marc Lou — [[How I Work 77K Month Solopreneur]].
-- **Solve a problem within your own hobby.** Recurring origin shape: founder builds for a community they already belong to. Ethan (wrestling), Steve (post-100lb-weight-loss), Bo (tax expat), etc. — [[My App Makes 20K a Month]], [[I Built a 100K Month Android App]], [[I Make 1.7M a Year in a Boring Niche]].
+- **Solve a problem within your own hobby.** Recurring origin shape: founder builds for a community they already belong to. Ethan (wrestling), Steve (post-100lb-weight-loss), Bo (tax expat) — [[My App Makes 20K a Month]], [[I Built a 100K Month Android App]], [[I Make 1.7M a Year in a Boring Niche]].
 - **"Standing on shoulders of giants" UI copying** — find a successful adjacent app, take their onboarding/UI layout patterns, adapt rather than reinvent. Cheap leverage on years of their A/B testing — [[My App Makes 20K a Month]].
-- **[[First 100 SaaS Customers Playbook]]** — Joseph's 3-step framework: capture low-hanging-fruit via SEO (comparison pages, free tools with ungated access, programmatic SEO with product embedded) → things that don't scale publicly (build for free for individual prospects in Reddit/Indie Hackers threads) → distribution density across 4-5 channels — [[How This 250K SaaS Got Its First 100 Users]].
-- **[[YouTube Search Playbook]]** — combine search-SEO mechanics (Ben's awareness-ladder + keyword + optimization framework) with daily-upload inventory building (Jackie's 7-step playbook). YouTube as search engine, not broadcast platform — [[I Make 17K a Month With One Strategy]], [[I Make 250K a Month From 13 Businesses]].
-- **[[Connector Strategy]]** — partner with the one layer above your ICP (coaches, domain experts, Microsoft MVPs). High-commission (20-30% lifetime) affiliates with deep trust transfer. Convincing one connector becomes a high-ticket sales call — [[I Built a 10K SaaS Using Other Peoples Customers]], [[I Make 60K a Month From the Most Boring SaaS]].
-- **[[Google Search Stack]]** — unified organic + paid Google playbook on one keyword set. Same content serves both halves; same optimization loop — [[Zero to 40K With One Marketing Channel]].
 - **Things that don't scale: do the work publicly for free.** Joseph created free Super Demos for founders posting on Reddit/Indie Hackers; the public artifact (a comment with an interactive demo) drove secondary signups from observers — [[How This 250K SaaS Got Its First 100 Users]].
 - **AI agents on top of existing platforms** as a recurring app category. Ivan's Lancer (Upwork) + adjacent opportunities on Fiverr, Pinterest, Poshmark, Photoshop. *"Every platform with a huge user base is something you can automate and build on top of"* — [[I Built a 10K SaaS Using Other Peoples Customers]].
 - **Revenue diversification as platform-disruption insurance.** Jackie's content sites died from AI Overviews; his daily-YouTube + agency saved him. Counter to focus-on-one-product orthodoxy — [[I Make 250K a Month From 13 Businesses]].
-- **"Find pain points, not ideas."** Listen for what people at your workplace complain about. Pain points have built-in demand; "ideas" don't — Thomas's framing — [[I Make 60K a Month From the Most Boring SaaS]].
 
 ## Origin stories
 
@@ -174,30 +193,45 @@ _Most founders describe an earlier failed attempt. Track what didn't work, what 
 
 ## Lessons / what they'd do differently
 
-_The "if I started over" reflections that close most founder interviews. Often where the most actionable insight lives — concrete enough to act on, generic enough to apply across products._
+_The "if I started over" reflections that close most founder interviews. Often where the most actionable insight lives — concrete enough to act on, generic enough to apply across products. Clustered by theme._
+
+### Ship faster / stop perfectionism
+
+- **"Just launch."** Recurring across multiple founders: Brian's "Stop overthinking and just launch"; Umberto's "Perfection is fear disguised as preparation"; Thomas's "Just start. Speed is the key — someone else could build your idea while you're still sitting there planning." In the AI-coding era, the build cost has collapsed but the cost of being wrong hasn't — getting in front of real users fast is the durable edge — [[I Built a 20K App in 83 Days]], [[My App Made 120K in 24 Hours]], [[I Make 60K a Month From the Most Boring SaaS]].
+- **"The number of things you ship is the only KPI that matters."** Marc Lou — [[How I Work 77K Month Solopreneur]].
+- **"Everything you think about business is wrong" until you've done it.** Start a stupid idea now — [[I Made 1.5M from an App Youve Never Heard Of]].
+
+### On the audience / distribution objection
+
+- **"The 'I don't have an audience' objection is a limiting belief."** Ben grew his audience doing exactly what he teaches — less competition than people assume — [[I Make 17K a Month With One Strategy]].
+- **"Distribution is the bottleneck, not the product."** Flo's $300-MRR-for-1.5-years stretch — [[How This App Makes 35K a Month]].
+- **"Document the journey earlier."** Steve — content / audience-build is the skill he wishes he'd started earlier — [[I Built a 100K Month Android App]].
+- **"Single-channel obsession beats multi-channel mediocrity."** Mickey — at $0-50K MRR stage, get really good at one channel before diversifying. Held in tension with Joseph's "distribution density at scale" — [[Zero to 40K With One Marketing Channel]].
+- **"Follow the data, not Twitter."** Steve's Android decision came from reading RevenueCat's State of Subscription Apps Report 2025 — [[I Built a 100K Month Android App]].
+
+### On validation, competition, and what actually kills startups
+
+- **"Validation is a willingness, not a strategy."** Jordan — the choice to be open to your idea dying matters more than which framework you pick — [[I Made 1.5M from an App Youve Never Heard Of]].
+- **"No overnight success exists."** Jordan — apparent overnight wins are 10-year arcs you're only seeing the final mile of — [[I Made 1.5M from an App Youve Never Heard Of]].
+- **"Most companies die by suicide / internal combustion, not by competition."** Joseph — stop obsessing over competitors; focus on internal velocity — [[How This 250K SaaS Got Its First 100 Users]].
+- **"Most founder content is toxically positive."** Jeremy — dark stretches (debt, near-death moments) are systematically under-shared. Have your bad day, share it — [[I Spent 24 Hours With a SaaS Millionaire]].
+
+### On focus vs. diversification (held in tension)
+
+- **"Don't listen to focus-on-one-thing advice; diversification is the insurance policy."** Jackie — direct counter to the consolidation orthodoxy. Particularly applicable in the AI-Overviews era when platform changes can destroy a business overnight — [[I Make 250K a Month From 13 Businesses]].
+- **Don't get emotionally attached to a single product for years.** Marc Lou — easier to roll the dice again than fight a 3-year uphill battle on something the market doesn't want — [[How I Work 77K Month Solopreneur]].
+
+### On routine and sustainability
+
+- **Sleep is underrated.** Marc Lou — same bedtime every night, 30-60 min wind-down. Locked-in focus the next day — [[How I Work 77K Month Solopreneur]].
+
+### On personal posture
 
 - **"Try one more time."** The winner is the loser who tried once more — [[I Make 1.7M a Year in a Boring Niche]].
-- **"Enjoy the journey, not the results."** Nicole — [[My Two Apps Make 150K a Month Each]].
-- **"Stop overthinking and just launch."** Brian — [[I Built a 20K App in 83 Days]].
-- **"The number of things you ship is the only KPI that matters."** Marc Lou — [[How I Work 77K Month Solopreneur]].
-- **"Everything you think about business is wrong"** until you've done it. Start a stupid idea now — [[I Made 1.5M from an App Youve Never Heard Of]].
-- **"Validation is a willingness, not a strategy."** Jordan — [[I Made 1.5M from an App Youve Never Heard Of]].
-- **"No overnight success exists."** Jordan — [[I Made 1.5M from an App Youve Never Heard Of]].
-- **"Stop waiting for perfect. Perfection is fear disguised as preparation."** Umberto — [[My App Made 120K in 24 Hours]].
+- **"Enjoy the journey, not the results."** Nicole — there's always a bigger number to chase — [[My Two Apps Make 150K a Month Each]].
 - **"Follow your own advice."** Ethan — the high-schooler trap of decision-by-others — [[My App Makes 20K a Month]].
 - **"Worry less about school, more about building."** Evan — [[Im 14 and I Built a 14K Month App]].
-- **"Document the journey earlier."** Steve — content/audience-build is the skill he wishes he'd started earlier — [[I Built a 100K Month Android App]].
-- **"Most founder content is toxically positive."** Jeremy explicitly called out that dark stretches (debt, near-death moments) are systematically under-shared. Have your bad day, share it — [[I Spent 24 Hours With a SaaS Millionaire]].
-- **"Distribution is the bottleneck, not the product."** Flo's $300-MRR-for-1.5-years stretch — [[How This App Makes 35K a Month]].
-- **"Follow the data, not Twitter."** Steve's Android decision came from reading RevenueCat's State of Subscription Apps Report 2025 — [[I Built a 100K Month Android App]].
-- **Sleep is underrated.** Marc Lou — same bedtime every night, 30-60 min wind-down — [[How I Work 77K Month Solopreneur]].
-- **Don't get emotionally attached to a single product for years.** Marc Lou — [[How I Work 77K Month Solopreneur]].
-- **"Don't listen to focus-on-one-thing advice; diversification is the insurance policy."** Jackie — direct counter to the consolidation orthodoxy. Particularly applicable in the AI-Overviews era when platform changes can destroy a business overnight — [[I Make 250K a Month From 13 Businesses]].
-- **"The 'I don't have an audience' objection is a limiting belief."** Ben grew his audience doing exactly what he teaches — less competition than people assume — [[I Make 17K a Month With One Strategy]].
-- **"Just start. Speed is the key."** Thomas — *"someone else could build your idea while you're still sitting there planning"* — [[I Make 60K a Month From the Most Boring SaaS]].
-- **"Most companies die by suicide / internal combustion, not by competition."** Joseph — stop obsessing over competitors; focus on internal velocity — [[How This 250K SaaS Got Its First 100 Users]].
 - **"Start building software products earlier; don't optimize for income security."** Ivan — high-paying job income is a real ceiling on learning velocity — [[I Built a 10K SaaS Using Other Peoples Customers]].
-- **"Single-channel obsession beats multi-channel mediocrity"** — at $0-50K MRR stage, get really good at one channel before diversifying. Mickey's explicit thesis; held in tension with Joseph's "distribution density at scale" — [[Zero to 40K With One Marketing Channel]].
 
 ## Sources
 
@@ -227,4 +261,4 @@ _The "if I started over" reflections that close most founder interviews. Often w
 
 ---
 
-_Last reviewed: 2026-05-23 (synthesis-review wave 2, 11 sources). Wave 3 (2026-05-23) added 6 sources + 4 new concept pages ([[YouTube Search Playbook]], [[First 100 SaaS Customers Playbook]], [[Connector Strategy]], [[Google Search Stack]]) without a fresh synthesis review. Now at **17 sources, ~140 bullets**. Multiple sections past the ~15-entry spin-off threshold: Growth tactics (~25), Marketing channels (~19), Lessons (~22), Origin stories (~18). Strong candidates for next synthesis-review: (1) spin off "Named frameworks" sub-grouping in Growth tactics — 10+ of the bullets are now wikilinks to focused concept pages and could live in a sub-section or directory; (2) consider a meta-concept page tying together the "single-channel obsession vs. distribution density" tension; (3) consider a "Boring Niche Thesis" concept page since 2+ sources now articulate it explicitly (Bo + Thomas); (4) consider "Daily Content Habit as Insurance" or similar concept for Jackie's pattern. Wave 4 should run synthesis-review BEFORE ingesting more — synthesis page is approaching unwieldy._
+_Last reviewed: 2026-05-23 (synthesis-review wave 3, 17 sources). Three structural moves executed: (1) **New concept page** [[Boring Niche Thesis]] — Bo + Thomas + Joseph all articulate variants; replaces the scattered "find pain points" + "boring niche" bullets. (2) **h3 sub-groupings** added within Growth tactics ("Named frameworks" with 11 wikilinks; "Other tactics" with the loose bullets), Marketing channels ("Named channels / playbooks" with 4 wikilinks; "Other channel tactics"), and Lessons (clustered into 6 themes including "Ship faster" with three sources merged). (3) **Three "ship faster" Lessons bullets** (Brian / Umberto / Thomas) merged into one with combined citations. Watch list for next review: Origin stories (~18) and Failed pivots (~15) could benefit from similar h3 sub-grouping if they grow further. "Single-channel obsession vs. distribution density" is now inline in Marketing channels and Lessons — could become a meta-concept page if it recurs in wave 4+. Tool entity pages still on backlog (Stripe, Cursor, Claude Code, RevenueCat, etc. recur but exist only as plain text)._

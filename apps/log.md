@@ -141,3 +141,26 @@ Synthesis page `Indie App Founders.md` updated incrementally across all 8 sectio
 - Agency-owner-pivots-to-product pattern (Ivan + Ben + others) — distinct origin-story shape from the engineer-leaving-bigco pattern.
 
 13 unprocessed Starter Story transcripts remain in `apps/raw/transcripts/` after wave 3. Recommended next: run `synthesis-review` to address section size + emerging themes before wave 4.
+
+## [2026-05-23] lint | synthesis review wave 3: Indie App Founders
+
+Ran `synthesis-review` on `apps/wiki/synthesis/Indie App Founders.md` after wave 3 (17 sources, ~150 bullets). Three structural moves approved and executed:
+
+1. **New concept page: [[Boring Niche Thesis]]** — Bo + Thomas both articulate the thesis explicitly; Joseph's "find pain points, not ideas" is the adjacent variant. The concept page consolidates the 5-step playbook (start where you have credibility / look for pain points / evaluate competition relative to opportunity / productize one workflow / charge early), Bo's three illustrative ideas (productized immigration, jurisdiction entry-exit, cross-border banking), and when-it-applies / anti-patterns guidance. Replaces the scattered "find pain points" + boring-niche bullets in the synthesis with one wikilink + summary.
+
+2. **h3 sub-groupings within three sections.** Made the directory structure visible without spinning off content:
+   - **Growth tactics:** split into "Named frameworks" (11 wikilinks to focused concept pages) + "Other tactics" (loose bullets).
+   - **Marketing channels:** split into "Named channels / playbooks" (4 wikilinks) + "Other channel tactics" (loose bullets).
+   - **Lessons:** clustered into 6 themes — "Ship faster / stop perfectionism," "On the audience / distribution objection," "On validation, competition, and what actually kills startups," "On focus vs. diversification (held in tension)," "On routine and sustainability," "On personal posture."
+
+3. **Merged three "ship faster" Lessons bullets** (Brian's "Stop overthinking and just launch," Umberto's "Perfection is fear disguised as preparation," Thomas's "Just start. Speed is the key") into one bullet with combined citations. Same advice, three sources.
+
+Lint findings (no action taken, flagged):
+- No new contradictions, redundancies, or stale claims.
+- Tool entity pages still on backlog (Stripe / Cursor / Claude Code / RevenueCat etc. recur often but exist only as plain text). Defer until on-demand.
+- "AI agents on platforms" remains a 1-source observation (Ivan); revisit if wave 4 reinforces.
+- "Single-channel obsession vs. distribution density" tension is now inline in two sections; could become a meta-concept page if it recurs.
+
+Footer of synthesis page updated to reflect post-review state. apps/index.md updated with the new Boring Niche Thesis entry.
+
+Wave 4 ingest can now proceed cleanly. Synthesis page should hold structure through the next ~6 sources without urgent restructuring.

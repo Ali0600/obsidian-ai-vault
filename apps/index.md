@@ -21,6 +21,7 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[First 100 SaaS Customers Playbook]] — Joseph's 3-step framework: low-hanging-fruit SEO → things that don't scale → distribution density. (1 source)
 - [[Connector Strategy]] — partner with one layer above your ICP (coaches, MVPs) as high-commission affiliates. (2 sources)
 - [[Google Search Stack]] — unified organic + paid Google playbook on one keyword set. Mickey / Late. (1 source)
+- [[Boring Niche Thesis]] — counter-positioning thesis: find unsexy categories with real demand + low founder competition + concrete value. 5-step playbook composite from Bo / Thomas + Joseph's adjacent "find pain points" framing. (3 sources)
 
 ## Sources
 
