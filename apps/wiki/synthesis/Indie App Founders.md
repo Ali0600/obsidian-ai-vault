@@ -61,7 +61,7 @@ _Specific tools founders use to run those channels — newsletter platforms, sch
 
 _Specific moves that produced measurable growth: launches, hooks, viral mechanics, partnerships, refer-a-friend, content compounding. Distinct from "channels" — channels are **where**, tactics are **how**._
 
-- **The Commitment Metric (pre-build validation).** Set a specific date + number of users committed to *actual usage* before writing production code. Brian set "10 event hosts agreeing to use it at a real upcoming event" before building Once — [[I Built a 20K App in 83 Days]].
+- **[[Commitment Metric]]** — pre-build validation framework: set a date + a number of users *committed to real usage* before writing production code. Brian's threshold for Once was 10 event hosts agreeing to use it at a real upcoming event — [[I Built a 20K App in 83 Days]].
 - **Build a creator training course; ~50% of trained creators go viral within 2 weeks** when the course is tailored per app (Typeform intake + video modules + quizzes) — [[My Two Apps Make 150K a Month Each]].
 - **2-3 week sprint tests per content format.** Try one (Reddit / faceless TikTok / face UGC / paid ads), "milk the hell out of it" with internal variants, find the winner, double down — [[My Two Apps Make 150K a Month Each]].
 - **Roll the dice more often.** Marc Lou's 35-startup portfolio runs on a 5% hit rate and the explicit refusal to get emotionally attached to one product for years — [[How I Work 77K Month Solopreneur]].
@@ -122,4 +122,4 @@ _The "if I started over" reflections that close most founder interviews. Often w
 
 ---
 
-_Last reviewed: 2026-05-21 (wave 1: 5 sources). Run `synthesis-review` before the next wave — Marketing channels and Growth tactics are filling out fastest._
+_Last reviewed: 2026-05-23 (synthesis-review after wave 1, 5 sources). No structural restructuring needed at this scale. New pages spun out: [[Commitment Metric]], [[Starter Story]]. Watch list for wave 2: AI-as-builder posture (3/5 sources) may want its own section if it keeps recurring._

@@ -48,3 +48,22 @@ User decided not to track YouTube comments. Actions:
 - Updated `.claude/skills/batch-ingest/SKILL.md` — removed pair-handling logic, "read both files" instructions, and the audience-signal recap field.
 
 The user's downloader script may still produce comments files; they'll need to update it on their end to stop fetching comments going forward. Going forward, one raw file = one source.
+
+## [2026-05-23] lint | synthesis review: Indie App Founders (wave 1)
+
+Ran `synthesis-review` on `apps/wiki/synthesis/Indie App Founders.md` after wave 1 (5 sources, 64 bullets across 8 sections). Findings:
+
+- **No structural restructuring needed.** All sections within scaffolding tolerance (largest = Build stacks & tools at 11 bullets; spin-off threshold is ~15). 8-section scaffold from 2026-05-21 is holding up.
+- **Watch list for next wave:** "AI-as-builder posture" appears across 3/5 sources (Jordan, Marc Lou, Brian). Currently scattered between Build stacks & tools and Lessons. Promote to its own section if 6+ sources still treat it as a primary feature.
+- **No contradictions, redundancies, or stale claims.**
+
+Pages created:
+
+- `apps/wiki/concepts/Commitment Metric.md` — Brian Shin's pre-build validation framework as a focused reference page.
+- `apps/wiki/entities/Starter Story.md` — meta-entity for the channel. Tracks host (Pat Walls), recurring editorial framings, what's emphasized vs. glossed over, channel monetization, and a "reading critically" section for using channel claims responsibly.
+
+The Marc Lou entity page was proposed but rejected. Schema rule added to `CLAUDE.md` §7: for founder-interview content, entity pages should focus on tools, websites, companies, and concepts — not the individual founders. For research-style content (mathematicians, scientists, public intellectuals), individuals do deserve pages. The rule of thumb: would the page still be useful in 5 years if the person disappeared from public view?
+
+Synthesis page updated: the Commitment Metric bullet under Growth tactics shortened to a wikilink + one-line summary. Footer updated to reflect the review pass.
+
+apps/index.md updated: Entities and Concepts sections now have their first entries.

@@ -6,11 +6,11 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 
 ## Entities
 
-_(no pages yet — added on first ingest)_
+- [[Starter Story]] — YouTube channel hosted by Pat Walls; primary feed for [[Indie App Founders]]. Tracks channel framings, what's emphasized vs. glossed over, monetization (5 sources)
 
 ## Concepts
 
-_(no pages yet)_
+- [[Commitment Metric]] — pre-build validation framework: define date + user-commitment threshold before writing production code. Brian Shin (Once) (1 source)
 
 ## Sources
 
