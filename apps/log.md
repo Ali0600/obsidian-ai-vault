@@ -316,3 +316,36 @@ Wave 5 watch list for next synthesis-review (drained the prior wave-4 list):
 - **LTD as pricing primitive across founder stages** — 4+ sources now (Umberto, Aayush, Lara, Katie). Could justify a meta-concept on LTD economics distinct from [[Lifetime Deal Launch]] (which is launch-day-specific).
 
 Commit: wave 5 ingest + synthesis-review wave 5 as a single revertible unit (7 source pages + 6 concept pages + synthesis update + index + this log entry).
+
+## [2026-05-23] ingest | batch wave 6: 7 sources + 4 concept pages
+
+Processed the next 7 unprocessed Starter Story transcripts (2025-12-11 → 2026-01-07 uploads). After this wave 13 transcripts remain in the backlog (older 2025-10-30 → 2025-12-09 range). Synthesis-review structural restructuring **deferred** — only light integration into the synthesis page (added new concept pages to Named frameworks/channels, updated AI-as-builder count, appended wave 6 sources to Sources list, extended Portfolio of Income Streams with Max as 6th source).
+
+Sources added (7):
+
+- [[How I Grew My App to 13K Month Even Though I Hate Marketing]] — Bhanu / SiteGPT: AI chatbot for websites, $13K MRR, $500K lifetime. **~50 free tools = ~90% of Google traffic**. Engineering as marketing.
+- [[How I Built My First SaaS Without an Audience 25K Month]] — Hassam / Launch Fast: AI Amazon product research, $0 → $21.8K MRR in 90 days via 50/50 partnership with Legacy X coaching company.
+- [[How I Used Twitter to Hit 10K Month]] — Rob Hallum / SuperX: X growth tool, $13K MRR + 34K followers in just over a year, 95% of traffic from X. 5 prior products made $0 — viral failure post was the breakthrough.
+- [[How We Grew Our App to 30K Month]] — Alejandro + Mario / Push School: doom-scroll blocker requiring push-ups, $30K MRR. Validated with fake-footage TikTok at 80K views BEFORE writing code.
+- [[My Mobile App Made 800K in 365 Days]] — Louis / Glow Up: AI makeup try-on app, #1 App Store Lifestyle, $800K in 365 days. TikTok hashtag + comment mining; multi-account scaling at 7 accounts × 8-12 videos/day.
+- [[How I Grew My Mobile App to 17K Per Month]] — George Lampropolis / Wrestle AI: AI wrestling coach, $17K MRR, **18yo college student vibe-coded with Rork + ChatGPT debug advisor + $250 Fiverr dev** for payments/auth.
+- [[I Make 10K Month From 28 Apps]] — Max: **28 mobile apps in 8 months, $10K MRR**, full-time iOS dev shipping in off-hours. 2-hour-from-idea-to-App-Store build floor via Flutter template reuse + ASO keyword research.
+
+Concept pages spun off (4):
+
+- [[Free Tools Marketing Playbook]] — Bhanu primary. 7-step "engineering as marketing" framework: Ahrefs blank-seed keyword exploration → KD<10 + volume>1K filter → CTA design first → prioritization table → ship via Cursor template reuse in 5 min each. **For builders who hate marketing.**
+- [[Distribution Partnership Playbook]] — Hassam primary. 6-step playbook for SaaS without an audience: identify domain knowledge → find validated market → deep-dive pain points → 48-hour MVP → trade equity to audience-owner → ship daily on real feedback. *"50% of 20K MR is better than 100% of zero MR."* Distinct from [[Connector Strategy]] (commission, not equity).
+- [[Build in Public Playbook]] — Rob Hallum primary. 7-step X-native audience-building system featuring the **4-type content loop** (entertaining → educational → convincing → inspirational), data-driven viral analysis, double-down + kill-what-doesn't-work, real-connection-not-spam-reply philosophy. Vulnerability-as-moat thesis.
+- [[Content-First Validation Playbook]] — synthesizes 2 sources (Push School + Glow Up). Two distinct mechanisms: (1) **fake-footage validation video** (Push School: made TikTok with borrowed AI footage, hit 80K views + 500 comments BEFORE building) and (2) **TikTok hashtag + comment mining** (Glow Up: read comment sections to find demand). Particularly powerful for visual consumer apps. The mobile-app counterpart to [[Pre-Launch Waitlist Playbook]].
+
+Other notable observations:
+
+- **Vibe-coding-without-coding-background pattern now at 3 sources** (Sam + George + Hassam). Same shape: pair a vibe-coding platform (Cursor, Rork) with a $250-500 Fiverr dev for the AI-can't-yet-handle layer (payments, auth complexity). Added to watch list — if a 4th source lands, could justify its own concept page.
+- **"Copy then improve" now at 4 sources** (Ethan, Mat, George, Max). Pieter-Levels-style approach as default. Strong cross-source synthesis bullet added under Growth tactics → Other tactics.
+- **Wave 6 is the densest "distribution playbook" wave so far.** 6 of 7 sources are explicitly distribution-channel-focused (Bhanu free tools, Hassam partnership, Rob X build-in-public, Push School + Glow Up content-first, George influencer DM tactics). Only Max is product-velocity-focused.
+- **Audience-as-moat thesis** now articulated across 6+ sources (Lara, Rob, Roman, Nevo, Ben, Pat Walls) — strong candidate for a synthesis-page bullet or even meta-concept on next synthesis-review.
+- **Marketing channels → Other channel tactics is now past the sub-grouping threshold** (~22+ entries with wave 6 additions). Flagged on synthesis-review watch list.
+
+Synthesis-review explicitly **deferred** to a future invocation. The synthesis page has light integration only — no structural h3 sub-groupings or major reorgs in this commit. The wave-6 watch list (recorded in synthesis page footer) will drive that future review.
+
+Commit: wave 6 ingest as a single revertible unit (7 source pages + 4 concept pages + synthesis integration + index + this log entry).
