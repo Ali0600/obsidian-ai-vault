@@ -265,3 +265,54 @@ Before compacting, codified two emerging conventions and refreshed the memory po
 4. **New `/wrap-up` slash command** at `.claude/commands/wrap-up.md` — wiki-aware pre-compact orientation generator. Inspects git state + synthesis-page footers + /status + recent log entries. Looks for conventions used 2+ times that aren't yet codified. Produces a checklist + proposed edits + a post-compact orientation paragraph. Discuss-first; waits for approval before executing edits. Use this before future compacts.
 
 **Out of scope for this turn:** wave 5 ingest + final synthesis-review. The user originally asked for those but redirected to pre-compact updates. Wave 5 (7 remaining unprocessed transcripts in `apps/raw/transcripts/`) and the next synthesis-review can run in a fresh post-compact session — the `/wrap-up` orientation note will tell future Claude exactly where to pick up.
+
+## [2026-05-23] ingest | batch wave 5: 7 sources + 6 concept pages
+
+Processed the oldest 7 unprocessed Starter Story transcripts (Jan-Feb 2026 uploads) as wave 5. All under the "Indie App Founders" lens. Drained the current transcripts backlog to 0 (user noted more will be added later — this isn't the last of the channel's content).
+
+Sources added (7):
+
+- [[How My App Hit 60K Month in 2 Months]] — Lara / Cleo: LinkedIn AI ghostwriter, $60K MRR in 2 months via content / waitlist / webinars launch funnel.
+- [[I Built a 14K Month SaaS Using Discord]] — Sam / Algrow: viral-format research SaaS, $14K MRR, vibe-coded by university student with zero coding background. Discord-community-first distribution.
+- [[I Built a 20K Month Mobile App in 6 Months]] — Mat / Prayer Lock: Christian phone-blocker, $20K MRR in 6 months, TikTok Spark Ads on organic UGC creator videos. 43% download-to-paid conversion.
+- [[How I Built a 13K Month SaaS]] — Aayush / Elephas: native Mac AI assistant, $13K MRR via sequential Reddit → SEO playbook. *"Put more buy buttons on the internet."*
+- [[How I Used Reddit to Build a 34K Month SaaS]] — Roman / Goji Berry AI: LinkedIn outreach SaaS, $30K MRR, 11M Reddit impressions via 8-step account-mechanics system. Prior exit (Coco AI) funded.
+- [[How I Built It 17K Month Open Source SaaS]] — Nevo / Postiz: open-source social-media scheduler supporting 25 platforms, $17K MRR, 80% margins. 5-channel synchronized OSS launch.
+- [[I Made 500K From 8 Different Income Streams]] — Florin Pop: explicit articulation of the portfolio philosophy, $500K+ across 8 income streams serving developers.
+
+Concept pages spun off (6) — the densest concept-page wave so far:
+
+- [[Reddit Distribution Playbook]] — Aayush + Roman primary; Joseph + Thomas + Sam supporting. 8-step account-mechanics + first-10-minutes-momentum system + dictate-to-ChatGPT-voice post writing.
+- [[Discord Distribution Playbook]] — Sam primary. The silent-screen-share validation tactic + 5-step community-first playbook.
+- [[Open Source SaaS Launch Playbook]] — Nevo primary + Jonathan/Chartbrew as 2nd source. **Resolves the wave-4 watch-list item "Open-Source Developer Tools Playbook."** GitHub-repo-as-landing-page + Dockerize-or-die + 5-channel synchronized launch.
+- [[Pre-Launch Waitlist Playbook]] — Lara primary. Content / waitlist / webinars 3-part funnel + 4321 framework + VIP white-glove onboarding.
+- [[Mobile UGC Spark Ads Playbook]] — Mat primary. 6-step framework: Sensor Tower → copy competitor → <2-week build → don't-touch-app → ≥10% download-to-trial gate → TikTok Spark Ads on 10K-view organic creator videos.
+- [[Portfolio of Income Streams]] — Florin Pop primary + Marc Lou + Jackie + Nicole + Katie as cross-source supporters. **First explicit cross-source meta-concept** with 5+ source sub-articulations. Sequencing rule (one at a time, same niche) + 5-step loop + detach-when-stable.
+
+Other notable observations from this wave:
+
+- Wave 5 sources skew heavily distribution-focused. 5 of 7 are explicitly playbook-driven (Lara, Sam, Mat, Aayush, Roman, Nevo); 1 is meta-philosophy (Florin); only Roman is essentially a single-channel deep-dive.
+- The "non-native-English-speaker founder using AI as a writing bridge" emerging meta-pattern surfaced at 2 sources (Roman, Nevo) — added to watch list.
+- "Adult-content-app → ethics crisis → category pivot" (Mat) is a distinctive single-source origin shape; flagged on watch list if a 2nd lands.
+- Mat's "don't touch the app — obsess over distribution" line strongly reinforces the synthesis page's AI-as-builder thesis that building is no longer the bottleneck.
+
+## [2026-05-23] lint | synthesis review: Indie App Founders wave 5 (30 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 5 (30 sources, ~210 bullets). Structural moves executed:
+
+1. **6 new concept pages spun out** (covered above in the wave-5 ingest entry). Notable: [[Open Source SaaS Launch Playbook]] resolves the wave-4 watch-list item; [[Portfolio of Income Streams]] is the first explicit cross-source meta-concept.
+2. **Marketing tools section sub-grouped** into 6 sub-categories: Email/newsletter/transactional · SEO/content/keyword · Analytics/attribution/paywalls · CRM/outreach/automation · Community/creator pipeline · Landing/monetization/payments. Crossed ~35 entries with wave 5 additions; per-category scan is now meaningfully faster than the previous flat list.
+3. **AI-as-builder count updated** to 22+/30 sources. Added Lara, Sam, Mat, Aayush, Nevo to the explicit-AI-coding-tool roster. New bullets: "Bet on scale from the start" prompting heuristic (Sam); "AI as a non-native-English speaker's writing assistant" (Roman + Nevo); "Don't try to one-shot your apps" (Mat).
+4. **Origin stories sub-bullets added** across existing sub-groups: Mat (ethics-crisis pivot) → Crisis-driven; Aayush + Florin → Corporate refugees; Roman + Nevo → Sold-previous + Domain-expertise; Sam → Young-builder; Lara → Domain-expertise (audience-first variant). Plus a new "Non-native-English-speaker founders using AI as bridge" bullet in Recurring shapes.
+5. **Failed pivots additions**: Mat's category pivot (adult → Christian) under Mid-product pivots; Aayush's "building in silence with no buy button" anti-pattern + 30+ combined failed projects under Many-shipped; Florin's explicit portfolio under Many-shipped; "Single-platform dependence as systemic risk" under Strategic mistakes.
+6. **Lessons additions** distributed across existing sub-groups. Notable: Aayush's "put more buy buttons on the internet" under Audience/distribution; Florin's portfolio philosophy under Focus-vs-diversification; the "develop a thick skin" Aayush + Roman pairing under Personal posture; Roman's "advertise the way you would love to be advertised to."
+
+Wave 5 watch list for next synthesis-review (drained the prior wave-4 list):
+
+- **Non-native-English-speaker founder using AI as bridge** — 2 sources (Roman, Nevo). If a 3rd lands, may justify its own concept page.
+- **Ethics-crisis pivot** — 1 source (Mat). Distinctive enough to surface but not yet recurring.
+- **Growth tactics → Other tactics** — at ~17 entries; not yet at the sub-grouping threshold, but the gap is narrowing.
+- **Lessons → Audience/distribution cluster** — dense; could be further sub-grouped (channel-specific vs. audience-build vs. pricing-validation) on the next review.
+- **LTD as pricing primitive across founder stages** — 4+ sources now (Umberto, Aayush, Lara, Katie). Could justify a meta-concept on LTD economics distinct from [[Lifetime Deal Launch]] (which is launch-day-specific).
+
+Commit: wave 5 ingest + synthesis-review wave 5 as a single revertible unit (7 source pages + 6 concept pages + synthesis update + index + this log entry).
