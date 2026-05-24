@@ -1198,4 +1198,57 @@ Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 21 (137 sources)
 
 Commit: wave 21 ingest + synthesis-review wave 21 as a single revertible unit (7 source pages covering 8 transcripts + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
 
+## [2026-05-24] ingest | batch wave 22: 7 sources (multipreneur + productized services + novel cold-outreach + Pinterest + ETA)
+
+Processed 7 transcripts → 7 source pages. Wave 22 lens: **multipreneur + productized services + novel cold-outreach mechanics + Pinterest distribution + ETA path** — heavy emphasis on Pat Walls's 2023 backlog covering holding-company/multipreneur founders.
+
+Source pages written:
+
+- [[The Multipreneur Hes Building A 10M Portfolio of Income Streams]] — Alex Lieberman / Morning Brew → Story Arb (B2B ghostwriting): $1M ARR. Personal holding company articulation. "Start with a tweet → thread → newsletter → video → business" validation ladder. "You are a product" multipreneur-risk framing.
+- [[I Became A Venture Capitalist With Only 1000]] — Alex Pattis / Syndicate: $60M deployed / 270+ portfolio as 30% side-hustle. 5-channel deal-sourcing flywheel + "pay it forward for years."
+- [[They Built A 2M Business To Fund Their Dreams]] — Henry + Dylan / Clip.co animation agency + Smart Nonsense content: $1.8M agency funding 1B+-view content arm. "Squatter marketing" novel cold-outreach mechanic. Visionary/Executor co-founder split.
+- [[He Built A 2-5M Year Business In 2 Years]] — Carl Hughes / Draft.dev: $2.5M ARR developer-content agency. Novel "50-person network maintenance spreadsheet" + ETA path to 2nd business + premium-no-discount positioning.
+- [[Hes Launching A New 1M Business Every Month]] — Hunter Hammonds / Assembly: 4 creator-led B2B productized services in 4 months, each $1M+ ARR (Hey Friends w/ Ali Abdaal, Off Menu, Viral Cuts w/ Sam Parr+Cody Sanchez, Keyframe w/ Dan Co). Novel "product-audience fit" concept + "DAM framework."
+- [[Meet The Kid Who Made 1M with ChatGPT]] — Joe Popolis: 20yo CS student, AI-generated ebook brand. $390K profit, $930K acquisition offer. Pinterest-ads conversion-campaign playbook + "buy competitor books to reverse-engineer structure" mechanic.
+- [[I Made 2-3M Writing Like a 5th Grader]] — Cardinal Mason: 21yo college dropout, $2.3M arc from freelance copywriting → email marketing agency → Copy MBA. "Custom onesie for influencer's daughter" gift-cold-outreach. Recurring-retainer-vs-one-off pricing thesis.
+
+**No new concept pages this wave** — continuing wave-17/18/19/20/21 discipline. However, **three concept-page candidates are now decisively overdue for promotion in next synthesis-review**:
+
+- **[[Personal Holding Company]] / Multipreneur** at **6+ sources** (Greg Eisenberg + Tim Stoddard + Charlie Chang + Paul Millerd + Alex Lieberman + Hunter Hammonds). Definitive threshold crossed.
+- **[[Productized Service Model]]** at **8+ sources** (Brett Williams + Charlie/Paired + Nick Buzz + Andre/ListKit + Carl Hughes + Hunter Hammonds + Alex Lieberman/Story Arb + Henry+Dylan/Clip.co). Definitive threshold crossed.
+- **[[Customer Research Flywheel]]** at **5+ sources** (David Park + Dmytro + David Brusser + Aaron Spivak + Carl Hughes). Threshold crossed.
+
+Existing concept pages reinforced:
+
+- [[Portfolio of Income Streams]] — multipreneur thesis CLEARLY at 6+ sources now.
+- [[Build on Growing Platforms Playbook]] — Pinterest variant added (Joe Popolis). Now 10+ sources.
+- [[Side-Project Marathon Playbook]] — Mason 8-hr writing reps + Joe "learning over earning" + Carl 10-failed-side-projects.
+
+Updated `apps/wiki/synthesis/Indie App Founders.md` AI-as-builder count to **98+/144** (Joe Popolis GPT-3 AI ebook added). Sources list extended with 7 new entries. Wave-22 footer with extensive watch list + 3 overdue concept-page promotions flagged.
+
+Wave 22 watch list for next synthesis-review:
+
+- **3 overdue concept-page promotions** (Personal Holding Company, Productized Service Model, Customer Research Flywheel).
+- **Pinterest as novel distribution channel** (Joe Popolis) — first detailed articulation.
+- **3-source "novel cold-outreach class"** (squatter marketing + custom onesie + free-work-in-public) — possible synthesis bullet or sub-section consolidation.
+- **"Pay-it-forward for years" mechanic** at 3+ sources — possible bullet promotion.
+- **"Recurring retainer > one-off" pricing thesis** at 4+ sources — possible bullet promotion.
+- **ETA-after-first-PMF pattern** (Carl Hughes) — single source so far, watch for 2nd.
+- **"Service business cash-flow → equity-content moat"** (Hunter + Henry+Dylan) — at 2+ sources, watch for 3rd.
+
+Wave 22 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 22 (144 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 22 (144 sources). Structural moves executed:
+
+1. **No new concept pages this wave** — maintaining the wave-17 through wave-21 discipline. However, **3 concept-page candidates are now overdue for promotion** (Personal Holding Company at 6+ sources, Productized Service Model at 8+ sources, Customer Research Flywheel at 5+ sources). Flagged in wave-22 footer + watch list. Recommendation: promote all three in next synthesis-review pass.
+2. **3 existing concept pages reinforced**: [[Portfolio of Income Streams]] (multipreneur 6+ sources), [[Build on Growing Platforms Playbook]] (Pinterest variant — 10+ sources), [[Side-Project Marathon Playbook]] (3 more reinforcing sources).
+3. **AI-as-builder count updated** to 98+/144 sources.
+4. **Sources list extended** with 7 new entries.
+5. **Multiple novel mechanics flagged**, including a coherent **"novel cold-outreach mechanic" class** spanning 3+ sources (squatter marketing + custom-onesie-for-baby + free-work-in-public).
+
+Commit: wave 22 ingest + synthesis-review wave 22 as a single revertible unit (7 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
+
+
 

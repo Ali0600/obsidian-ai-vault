@@ -198,10 +198,17 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[How I Built A 1M Business From This Starbucks]] — Pat Walls / Starter Story origin: deep-work daily ritual + Klaviyo $12K sponsorship as quit-trigger (1 source, paired)
 - [[I Quit My 250K Job To Become an Author]] — Paul Millerd / The Pathless Path: quit $250K consulting → self-published author $125-130K total royalties. "Remove money from the work that matters" (1 source)
 - [[The Underdog He Turned His Last 4000 Into 48M]] — Aaron Spivak / Hush Blankets: $4K → $48M acquisition. "Call every customer who stopped buying" → cooling weighted blanket → $1M Kickstarter in 30 days (1 source)
+- [[The Multipreneur Hes Building A 10M Portfolio of Income Streams]] — Alex Lieberman / Morning Brew → Story Arb: $1M ARR ghostwriting agency under personal holdco. "Start with a tweet" validation ladder (1 source)
+- [[I Became A Venture Capitalist With Only 1000]] — Alex Pattis / Syndicate: $60M deployed / 270+ portfolio while 70/30 day-job/side-hustle. 5-channel deal-sourcing flywheel + pay-it-forward (1 source)
+- [[They Built A 2M Business To Fund Their Dreams]] — Henry + Dylan / Clip.co + Smart Nonsense: $1.8M agency funding 1B+ view content arm. "Squatter marketing" novel cold outreach (1 source)
+- [[He Built A 2-5M Year Business In 2 Years]] — Carl Hughes / Draft.dev: $2.5M ARR developer-content agency. 50-person network spreadsheet + premium-no-discount + ETA path (1 source)
+- [[Hes Launching A New 1M Business Every Month]] — Hunter Hammonds / Assembly: 4 creator-led B2B businesses in 4 months, each $1M+ ARR. Product-audience fit + DAM framework (1 source)
+- [[Meet The Kid Who Made 1M with ChatGPT]] — Joe Popolis: 20yo AI-ebook brand, $390K profit / $930K offer. Pinterest-ads → landing-page funnel (1 source)
+- [[I Made 2-3M Writing Like a 5th Grader]] — Cardinal Mason: 21yo dropout → $2.3M from copywriting + email agency + Copy MBA. Onesie-cold-outreach + recurring-retainer thesis (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (137 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (144 sources)
 
 ---
 
