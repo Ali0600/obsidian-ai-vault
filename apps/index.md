@@ -179,10 +179,16 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[I Built A 1M SaaS In 87 Days]] — Andre Heckle Jr / ListKit: $0 → $1M ARR in 87 days → $200K MRR. Productized-service-first model. 4 co-founders + Ukraine/Lebanon team (1 source)
 - [[He Quit His Job And Makes 10M Year Writing Online]] — Dicky Bush: BlackRock quit → $10M/year writing portfolio. "Writing as meta-skill" thesis. Naval-retweet inflection (1 source)
 - [[They Make 1-4M Year With AI]] — Blaine + Ramon + Justin / Cast Magic: $120K MRR in 9 months. AppSumo $350K LTD as brand-launch springboard (1 source)
+- [[I Make 1M Year As An Introvert]] — Marcos / Birdhouse: Twitter ghostwriting agency, $0 → $65K MRR in 1 year. Cold-warm-hot DM framework (1 source)
+- [[The Multipreneur He Makes 10M Year With 6 Businesses]] — Greg Eisenberg / Late Checkout: $10M+/year holding company. The novel ACP funnel framework (Audience → Community → Product) (1 source)
+- [[I Hacked Reddit To Build A 1M Business]] — Pat Walls / Starter Story (paired with wave 17). Reddit-virality-hack mechanic explained (1 source)
+- [[I Make 1M Month From Bed]] — Colin Macintosh / Sheets & Giggles (paired with wave 16). $1M+/month bedsheet brand. 11K-email pre-launch → $284K crowdfund (1 source)
+- [[I Turned One Website Into 1M Year]] — Matt / Swim University: $1M+/year pool-care content business. 225K YouTube subs + 100K newsletter. Boring niche thesis case (1 source)
+- [[I Make 5M Year With 3 Businesses]] — Tim Stoddard / Stazzy + Recovery Local + Copyblogger: $5M+/year multipreneur. Recovery-philosophy-as-founder-philosophy (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (118 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (124 sources)
 
 ---
 

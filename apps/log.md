@@ -1050,3 +1050,60 @@ Wave 18 watch list for next synthesis-review:
 - **"Borrow someone else's audience"** mechanic (Dicky Bush) at 2+ sources (adjacent Mark/design agency, Lane Wagner). Watch for 3rd.
 
 Commit: wave 18 ingest + synthesis-review wave 18 as a single revertible unit (7 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 19: 6 sources + 3 concept pages reinforced
+
+Processed wave 19 — the next 6 unprocessed transcripts (2024-04-27 → 2024-06-15). Slightly smaller wave at 6 sources instead of 7. After wave 19: **124 sources ingested, ~31 unprocessed remaining**.
+
+Sources added (6):
+
+- [[I Make 1M Year As An Introvert]] — Marcos / Birdhouse: Twitter ghostwriting agency, **$0 → $65K MRR in 1 year**. Cold-warm-hot DM framework.
+- [[The Multipreneur He Makes 10M Year With 6 Businesses]] — Greg Eisenberg / Late Checkout: **$10M+/year holding company**. Novel ACP funnel framework (Audience → Community → Product).
+- [[I Hacked Reddit To Build A 1M Business]] — Pat Walls / Starter Story (paired with wave 17). Reddit-virality-hack mechanic explained.
+- [[I Make 1M Month From Bed]] — Colin Macintosh / Sheets & Giggles (paired with wave 16). **$1M+/month bedsheet brand**. 11K-email pre-launch → $284K crowdfund.
+- [[I Turned One Website Into 1M Year]] — Matt / Swim University: **$1M+/year pool-care content business**. Boring niche thesis case.
+- [[I Make 5M Year With 3 Businesses]] — Tim Stoddard / Stazzy + Recovery Local + Copyblogger: **$5M+/year multipreneur**. Recovery-philosophy-as-founder-philosophy.
+
+No new concept pages — continuing wave-17/18 discipline.
+
+3 existing concept pages reinforced:
+
+- [[Reddit Distribution Playbook]] reinforced with Pat Walls's "put value in post body + small bottom link" mechanic — **now 3 sources** for this specific tactic.
+- [[Portfolio of Income Streams]] reinforced with **multipreneur variant at 2+ sources** (Greg Eisenberg + Tim Stoddard).
+- [[Boring Niche Thesis]] reinforced with Matt / Swim University at $1M+/year.
+
+AI-as-builder count updated to **95+/124 sources**.
+
+Other notable observations:
+
+- **Multipreneur thesis** at 2+ sources (Greg, Tim). Possible concept page promotion at 3rd source.
+- **ACP funnel framework** (Greg) — novel single-source framework. Concept-page candidate.
+- **"Borrow someone else's audience"** at 3+ sources (Marcos, Dicky, Mark/design, Lane). Possible synthesis bullet promotion.
+- **"Put value in Reddit post + small bottom link"** now 3 sources within Reddit Distribution Playbook.
+- **Cold-warm-hot DM framework** (Marcos) — novel structured lead-gen system.
+- **4-rule brand-name framework** (Colin) — novel tactical artifact.
+- **3-point investment filter** (Tim) — founder + cash flow + evergreen.
+- **"Pick niche you're least interested in"** (Matt) — contrarian niche-selection framing.
+- **"Course-pricing-iteration downward"** ($50→$24, Matt) — counter to multiple "raise prices" insights.
+
+Wave 19 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 19 (124 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 19 (124 sources). Structural moves executed:
+
+1. **No new concept pages this wave** — maintaining the wave-17/18 discipline.
+2. **3 existing concept pages reinforced**: [[Reddit Distribution Playbook]] (Pat Walls mechanic now 3 sources), [[Portfolio of Income Streams]] (multipreneur variant 2 sources), [[Boring Niche Thesis]] (Matt's Swim University).
+3. **AI-as-builder count updated** to 95+/124 sources.
+4. **Sources list extended** with 6 new entries.
+
+Wave 19 watch list for next synthesis-review:
+
+- **Multipreneur thesis** at 2+ sources (Greg + Tim). Watch for 3rd → concept page promotion.
+- **ACP funnel framework** at 1 source. Watch for adjacent.
+- **"Borrow someone else's audience"** at 3+ sources. Possible synthesis bullet promotion.
+- **"Put value in Reddit post body + small bottom link"** mechanic — now 3 sources within Reddit Playbook.
+- **Recovery-philosophy-as-founder-philosophy** novel framing (Tim).
+- **"Course-pricing-iteration downward"** (Matt) — context-dependent counter-data.
+
+Commit: wave 19 ingest + synthesis-review wave 19 as a single revertible unit (6 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
