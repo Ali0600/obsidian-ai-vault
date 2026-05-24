@@ -91,6 +91,48 @@ The 9-step Acquire.com-discovery sub-playbook:
 
 This variant differs from David's 1:1 clone (Variant 1) because the source SaaS is **already up-for-sale, so its founder is signaling exit** — they're not actively defending the market. Lower competitive risk.
 
+### Variant 7: "Find the gap" — clone with feature gaps + price undercut (Abhishek / Yuform, Samuel Rondo)
+
+The cleanest articulated cloning workflow on the channel. Two founders independently arrived at the same 4-step playbook with subtle variations.
+
+#### Abhishek's 4-step "Find the gap" framework
+
+1. **Search social platforms** (Twitter, Reddit, incumbent's own forum) with `"X alternative"` keywords. The volume of people searching = the gap.
+2. **Find the pain points/gaps competitors aren't solving** — pricing (if too high), missing features users vocally request, UX problems.
+3. **Reach out to those users** with a basic landing page. Messaging is the key here.
+4. **Bonus: Build a one-click migration tool** — Yuform has a "paste your Typeform URL and we'll generate a Yuform" feature. Removes switching friction entirely. **Highest-conversion cloning sub-tactic.**
+
+- **Source app:** Typeform (raised prices, left a gap).
+- **Abhishek's clone:** Yuform — $11K MRR, 35K users, 500 paying customers, 4M form submissions, ~$1,200/mo total costs.
+- **Key validation:** Abhishek noticed his previous SaaS (Botflow, no-code chatbot builder) users were actually using it as a Typeform alternative. **Existing users tell you what to clone next.**
+
+> *"As an indie hacker, as a bootstrapper, you can't create the next Uber. You can't create the next Facebook. You should approach the market which is already validated, and then just find the gap."* — Abhishek
+
+#### Samuel Rondo's 4-key filter for cloning
+
+Samuel runs 3 cloned apps simultaneously ($35K combined MRR). His filter for which app to clone next:
+
+1. **I will use it myself.**
+2. **I can see that it already works.** (Founder shares MRR/Stripe screenshots on Twitter is "the ultimate proof.")
+3. **They are not spending thousands on marketing** (means there's true organic demand, not paid-acquisition propped).
+4. **The product is simple enough to maintain.**
+
+Plus his deeper investigation tactic:
+
+> *"I use Ahrefs to check their traffic sources. Are they getting customers only from ads or are they also ranking on SEO? If they are growing with both ads and SEO, that's a very good sign because it shows a strong demand and it's usually easier to replicate their success. If they rely mostly on SEO, it can be harder because SEO takes time."*
+
+The **traffic-source-as-replicability-signal** insight: a competitor whose traffic comes from paid ads is fastest to clone (you can replicate the ad strategy within a week); SEO-dependent competitors take much longer.
+
+#### The "no competitors = no market" rule (Thomas, Abhishek)
+
+Both founders explicitly stated the inverse-Steve-Jobs rule:
+
+> *"Not having competitors means that there's no market. So you won't be able to sell anything to anyone. You're not Steve Jobs. Creating a new market is nearly impossible."* — Thomas
+
+> *"You shouldn't invent things. As an indie hacker, as a bootstrapper, you can't create the next Uber."* — Abhishek
+
+Validated competitors are a *feature*, not a bug.
+
 ### Variant 6: Clone the use-case when the giant exits (Dennis / Yaphone)
 
 When a category-dominant product **announces it's shutting down**, the market suddenly has billions in latent demand looking for an alternative.
@@ -187,6 +229,9 @@ This is the same pattern as Anton's "validated but better" thesis ([[How He Make
 - [[I Vibe Coded a 20K Month Mobile App in 14 Days]] — Connor / Payout: copy onboarding patterns + redesign with own aesthetic variant.
 - [[I Found a Business for Sale and Rebuilt It Into 20K Month]] — Adrian / Scrape Creators: clone from an Acquire.com listing variant.
 - [[I Rebuilt a 1B App and Now Make 14K Month]] — Dennis / Yaphone: clone the use-case when the giant exits variant + SEO backfill via existing articles.
+- [[I Copied a 100M SaaS Undercut Their Prices and Hit 10K Month]] — Abhishek / Yuform: "Find the gap" 4-step playbook + one-click migration tool variant.
+- [[I Cloned 3 Apps and Now Make 35K Month]] — Samuel Rondo / Utmis + Story Short + Capacity: 4-key cloning filter + traffic-source-as-replicability-signal.
+- [[How I Finally Built a 10K Month SaaS After 30 Failures]] — Thomas / UNeed: "no competitors = no market" rule.
 
 ## Related
 

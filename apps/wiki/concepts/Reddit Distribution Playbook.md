@@ -1,4 +1,4 @@
-*Synthesized Reddit growth playbook for early-stage SaaS / indie products. Two cross-corroborating sources: Aayush (Elephas, 0→$3K MRR on Reddit) and Roman (Goji Berry AI, 11M Reddit impressions, $0→$30K MRR in 4 months). Reddit is the highest-feedback / lowest-cost early-traction channel for founders willing to develop thick skin and operate inside Reddit's specific subculture.*
+*Synthesized Reddit growth playbook for early-stage SaaS / indie products. Three cross-corroborating sources now: Aayush (Elephas, 0→$3K MRR on Reddit), Roman (Goji Berry AI, 11M Reddit impressions, $0→$30K MRR in 4 months), and Anish (Save Wise, $0→$25K MRR in 15 months via Reddit + Facebook groups). Reddit is the highest-feedback / lowest-cost early-traction channel for founders willing to develop thick skin and operate inside Reddit's specific subculture. The Anish source adds **Facebook groups as a parallel mechanic** + the **"users not builders" subreddit-targeting insight** + the **F5bot keyword-alerts mechanic**.*
 
 # Reddit Distribution Playbook
 
@@ -102,6 +102,52 @@ Roman: *"Block all the people insulting you. Stick with it and believe in what y
 - **Posting in all 15 subreddits on day one.** Audience overlap, you look manufactured.
 - **Treating Reddit as a sales channel before it's an audience-feedback channel.** Most useful as the first 10-100 customers + product feedback engine, not a $100K/month growth engine.
 
+## Target subreddits of *users*, not *builders* (Anish's insight)
+
+Critical distribution insight from Anish (Save Wise):
+
+> *"Focus on subreddits that were more related to using products rather than building products — unlike the indie hackers and the SAS subreddits. Focus on the Facebook groups where people organized around travel and credit card points and things like that."*
+
+The trap: r/SaaS, r/Entrepreneur, r/IndieHackers, IndieHackers.com, Product Hunt, Hacker News — these are **builder communities**, not user communities. Even when you get traffic from them, **the bounce rate is 95%+** (Anish's measured number) because builders are curious about how you built it, not whether they need it.
+
+The fix: search subreddits where your actual *users* hang out. For Anish: r/CreditCardChurning, r/AwardTravel, etc. — not r/SaaS.
+
+## The 5-step Anish playbook (Reddit + Facebook groups)
+
+A complementary playbook to Roman's:
+
+### Step 1: Brainstorm 5-15 keywords/interests/demographics
+
+Tool: **Map of Reddit** — enter a single subreddit (e.g. credit cards), visually map all related subreddit communities. Traverse the network of adjacent communities to find ones you wouldn't search for.
+
+### Step 2: Lurk before posting (most important step)
+
+> *"Do not initially post in those groups. Pay attention to what the kinds of things people were talking about. How were they talking about them?"*
+
+Same discipline as Roman's account-warming, applied to content discipline.
+
+### Step 3: Identify the goal for each community
+
+What do you want from *this specific community*? Could be feedback, could be users, could be understanding the use case. Goal shapes the post.
+
+### Step 4: Start in the comments before top-level posts
+
+For Reddit: many subreddits have **weekly Q&A threads** where you can drop a link in the comments. Anish did this for 3.5 months, gathered feedback, built features people asked for, then messaged the moderator to ask permission for a top-level post. The moderator-approved top-level post **blew up**.
+
+### Step 5: Set up F5bot keyword alerts
+
+For when people mention your product or topic areas in real-time. Email alerts → respond fast → gather feedback or offer help.
+
+## Facebook groups as parallel channel (Anish)
+
+Facebook groups operate similarly to subreddits but with different group dynamics. Anish's breakout: found a Facebook group called "Rakuten Stacks: How to Double-Dip with Rakuten" with thousands of people **manually compiling these offers in spreadsheets**.
+
+He wrote a SQL query that pulled the entire list automatically from his product's database, exported to a Google Sheet, and posted it in the group with a link to his website at the bottom.
+
+> *"I had over 1,500 people visit the website just from posting this spreadsheet in this Facebook group."*
+
+The mechanic: **manually doing the thing the group is gathering to do** (then giving away the result for free + linking your product as the source) is the cleanest distribution play possible. Solves their pain immediately AND demos the product.
+
 ## Where Reddit fits in a broader playbook
 
 - **Reddit → SEO** is the sequential pattern (Aayush). Reddit gets you first traction + product-market validation; SEO scales beyond.
@@ -115,6 +161,7 @@ Roman: *"Block all the people insulting you. Stick with it and believe in what y
 - [[How This 250K SaaS Got Its First 100 Users]] — Joseph: "things that don't scale on Reddit/Indie Hackers" as part of First 100 Customers playbook.
 - [[I Make 60K a Month From the Most Boring SaaS]] — Thomas / Packager: Reddit as initial launch channel for B2B.
 - [[I Built a 14K Month SaaS Using Discord]] — Sam: adjacent community-first philosophy on Discord (similar rapport-before-pitch logic).
+- [[How I Used Reddit To Build a 25K Month Business]] — Anish / Save Wise: 5-step playbook + Facebook-groups variant + users-not-builders subreddit-targeting insight.
 
 ## Related
 

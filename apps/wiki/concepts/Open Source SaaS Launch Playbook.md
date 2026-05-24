@@ -127,7 +127,26 @@ This playbook applies even at smaller scale. Jonathan's Chartbrew ([[I Built a N
 - Hacker News Show HN launch → front page → thousands of devs in a day.
 - Freemium-to-paid cloud → $9K MRR.
 
-Two sources now confirm the open-source-to-cloud freemium model as a durable B2B-developer monetization shape (resolving the wave-4 "Open-Source Developer Tools Playbook" watch-list item).
+## Cross-source connection: Mark + Julia / Papermark
+
+The third confirmation, at much larger scale. Mark + Julia's Papermark ([[How We Built It 900K Open Source SaaS]]):
+
+- Open-source DocSend alternative — document sharing + analytics.
+- Origin: a single tweet ("I'm going to build an open-source alternative to DocSend") got 40K views → weekend MVP → launch tweet got 100K views → first paying customers in days.
+- Open-core monetization: self-hosted free + paid cloud + enterprise license.
+- $0 → **$75K MRR (~$900K ARR) in 1.5 years**. 7K GitHub stars, 60 contributors, 30K users, ~1K paying customers.
+
+Mark's 4-pronged justification for open source: **highly defensible (give away the core), scalable (zero barrier to entry), community-driven R&D velocity, and auditable / high-trust**. Reinforces every claim in Nevo's playbook.
+
+Three sources now confirm the open-source-to-cloud freemium model as a durable B2B-developer monetization shape (resolving the wave-4 "Open-Source Developer Tools Playbook" watch-list item).
+
+## Where the next opportunities are (Papermark's view)
+
+Mark + Julia's specific recommendation:
+
+> *"With the era of AI, founders can target much smaller niches and like smaller markets. CRMs have become so large that the software itself is very complex. Why not build a very targeted CRM for veterinarians or office building managers that have a very specific use case?"*
+
+The vertical-incumbent-rebuild pattern: pick a generalist incumbent (Salesforce, Mailchimp, Asana, etc.) → pick a vertical they don't serve well → build the open-source vertical-specific version. Also reinforces [[Simplicity As Moat Thesis]].
 
 ## Stack notes (Postiz)
 
@@ -156,6 +175,7 @@ Two sources now confirm the open-source-to-cloud freemium model as a durable B2B
 
 - [[How I Built It 17K Month Open Source SaaS]] — Nevo / Postiz: the full 5-channel playbook + open-source thesis.
 - [[I Built a Niche App to 9K MRR]] — Jonathan / Chartbrew: open-source-to-paid-cloud freemium at smaller scale, HN Show HN launch.
+- [[How We Built It 900K Open Source SaaS]] — Mark + Julia / Papermark: tweet-to-MVP launch + open-core monetization at near-$1M ARR scale.
 
 ## Related
 

@@ -597,3 +597,67 @@ Wave 11 watch list for next synthesis-review:
 - Joseph + Teemo's "have a job" thesis for B2B-idea-discovery — contrarian and worth tracking.
 
 Commit: wave 11 ingest + synthesis-review wave 11 as a single revertible unit (7 source pages + 3 new concept pages + 2 existing concept pages extended + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 12: 7 sources + 3 concept pages
+
+Processed wave 12 — the next 7 unprocessed transcripts (2025-07-26 → 2025-08-23). All 7 had transcripts. After wave 12: 76 sources ingested, ~79 unprocessed remaining.
+
+Sources added (7):
+
+- [[How I Finally Built a 10K Month SaaS After 30 Failures]] — Thomas / UNeed: Product Hunt alternative at $8-10K MRR. **30+ failed projects before this one clicked.** Pivoted from front-end-tools directory ($200/mo best month) → launch platform. The cleanest articulation of "marathon-not-sprint" + 5 failure-mode taxonomy on this channel.
+- [[How We Built It 900K Open Source SaaS]] — Mark + Julia / Papermark: husband-and-wife duo, **open-source DocSend alternative, $75K MRR / ~$900K ARR in 1.5 years**. Started literally as a tweet (40K views → weekend MVP → 100K-view launch tweet → first paying customers in days). Open-core monetization at near-$1M ARR scale.
+- [[How I Built It 23K Month Micro-SaaS]] — Andy Cloak / Data Fetcher: solo founder in London, **Airtable extension at $23K MRR / 600 customers / 85% margins over 5 years**. 6-step framework for finding $20K/mo opportunities on growing platforms. Novel "Claude as business coach" focus-discipline mechanic.
+- [[How I Used Reddit To Build a 25K Month Business]] — Anish / Save Wise: tech veteran (Microsoft, Instagram, Foursquare, Dropbox) built credit card points platform to **$25K MRR in 15 months** via 5-step Reddit + Facebook groups playbook. **97% of revenue from lifetime plans**.
+- [[I Copied a 100M SaaS Undercut Their Prices and Hit 10K Month]] — Abhishek / Yuform: Typeform alternative at **$11K MRR / 35K users / 4M form submissions over 2 years**. 4-step "find the gap" playbook + one-click-migration tool variant.
+- [[My AI App Makes 100K Month]] — Nico / Neural Frames: ex-physicist PhD, **AI music video generator at $100K/month over 2.5 years**. Niching-down from "text-to-video for everyone" was the unlock. $45K/mo on GPUs.
+- [[I Cloned 3 Apps and Now Make 35K Month]] — Samuel Rondo: ex-optician self-taught code via 15-hour YouTube course, runs **3 cloned SaaS apps at $35K combined MRR**. The cleanest 4-key cloning filter on the channel.
+
+Concept pages spun off (3):
+
+- [[Build on Growing Platforms Playbook]] — Andy Cloak primary. 6-step framework for finding $20K/mo micro-SaaS opportunities on growing platforms (Notion, Figma, Airtable). Cross-references Pontus / Cursor Directory + Eyal+Yali / Prop GPT + Steve / Joinable as reinforcing variants. 4 sources total.
+- [[Side-Project Marathon Playbook]] — meta-thesis across **8+ founders**. Was on watch list since wave 5; finally crossed threshold with Thomas's 30+-failures articulation. Distinct from [[Build-to-Flip Playbook]] (intentional short cycles vs. accidental marathon). Codifies the 5 failure modes + personal-sustainability principle.
+- [[Simplicity As Moat Thesis]] — meta-thesis across **8+ sources**. Was on watch list since wave 8. Now confirmed across Mark+Julia/Papermark, Abhishek/Yuform, Nico/niche-down, Samuel/maintain-filter, Andy/sweet-spot + existing Lots, Steven, Joe, Praneeth. Distinct from [[App Cloning Playbook]] (copy features) and [[Validated But Better Thesis]] (add features) — simplicity-as-moat *removes* features.
+
+Concept pages extended (3):
+
+- [[Open Source SaaS Launch Playbook]] now **3 sources** with Mark + Julia / Papermark. Vertical-incumbent-rebuild pattern + tweet-to-MVP launch + open-core monetization.
+- [[App Cloning Playbook]] now **12+ sources** with two new sub-variants: **Variant 7 "Find the gap"** (Abhishek's 4-step + Samuel's 4-key filter), and the **"no competitors = no market" rule** (Thomas + Abhishek both articulate).
+- [[Reddit Distribution Playbook]] now **3 sources** with Anish's 5-step playbook + users-not-builders subreddit-targeting + Facebook-groups variant + F5bot keyword-alerts mechanic.
+
+Other notable observations from wave 12:
+
+- **"Solve a problem you have in your own life"** promoted to first-class synthesis bullet under Origin stories at **10+ sources**. Was on watch list since wave 7.
+- **AI-as-builder count** updated to **60+/76 sources**.
+- **Novel meta-pattern: Claude/LLM-as-business-coach for focus discipline** (Andy Cloak's quote: "I literally go to Claude and I say, 'Be my business coach and make me focus on the thing that's working.'"). Worth watching for adjacent uses.
+- **"Consumers hate subscriptions / lifetime plans win"** now at 2 sources (Praneeth + Anish). Anish's 97%-choose-lifetime is the most concrete data point. Concept-page candidate at 3+ sources.
+- **"Niching down was the unlock"** explicitly articulated by Nico (text-to-video → music videos), Anish (target-customer-as-channel-compass), Mark+Julia (vertical CRMs example). Possible synthesis bullet on next review.
+- **Hacker News breakout** for technical/nerdy products (Nico + Jonathan + Nevo) — 3+ sources. Possible Marketing channels bullet promotion.
+- **Tweet-as-launch** (Mark+Julia, Mark/design agency, Loic, Rob Hallum, Marc Lou) — 5+ sources. Strong Marketing channels candidate.
+- **Husband-and-wife co-founder team** (Mark + Julia / Papermark) — first instance on the channel. Watch for adjacent.
+
+Wave 12 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 12 (76 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 12 (76 sources). Structural moves executed:
+
+1. **3 new concept pages added to Named frameworks**: [[Build on Growing Platforms Playbook]], [[Side-Project Marathon Playbook]] (cross-source promotion from watch list since wave 5), [[Simplicity As Moat Thesis]] (cross-source promotion from watch list since wave 8).
+2. **3 existing concept pages extended**: [[Open Source SaaS Launch Playbook]] now 3 sources; [[App Cloning Playbook]] now 12+ sources with 2 new sub-variants; [[Reddit Distribution Playbook]] now 3 sources with Facebook-groups variant.
+3. **AI-as-builder count updated** to 60+/76 sources.
+4. **First-class synthesis bullet promotion**: "Solve a problem you have in your own life" at 10+ sources — added under Origin stories as standalone bullet.
+5. **Sources list extended** with 7 new entries.
+
+Wave 12 watch list for next synthesis-review:
+
+- **"Consumers hate subscriptions / lifetime plans win"** at 2 sources (Praneeth + Anish). Watch for 3rd.
+- **"Niching down was the unlock"** at 3+ sources (Nico + Anish + Mark+Julia). Possible synthesis bullet.
+- **Hacker News breakout for technical products** at 3+ sources (Nico + Jonathan + Nevo). Possible Marketing channels bullet.
+- **Bootstrap-as-freedom thesis** at 5+ sources (Nico + Lots + Dominico + Pieter Levels + Marc Lou + Florin Pop). Concept-page candidate.
+- **Indie-hacker / no-VC persona positioning** as differentiator (Nico, Pieter Levels, Marc Lou, Florin Pop) — recurring framing. Worth synthesis bullet.
+- **Tweet-as-launch** at 5+ sources (Mark+Julia, Mark/design agency, Loic, Rob Hallum, Marc Lou). Strong Marketing channels candidate.
+- **Husband-and-wife co-founder team** at 1 source (Mark + Julia). Watch for adjacent.
+- **Claude/LLM-as-business-coach for focus discipline** (Andy Cloak) — novel mechanic. Watch for adjacent.
+
+New tools surfaced in wave 12 (add to [[Build Stacks and Tools]] next pass): V0.dev (Anish — "biggest unlock in last 6 months"), Outrank.so (Samuel — SEO content automation), F5bot (Anish — Reddit keyword alerts), Map of Reddit (Anish — subreddit discovery), Bentop (Thomas — email + marketing automation), Coolify (Thomas — VPS deployment manager), Ferno (Thomas — customer support), RunPod (Nico — GPU rentals), Fal.ai (Nico — text-to-video API), Trigger.dev (Papermark — background jobs), PlanetScale (Papermark — Postgres hosting), Laravel (Abhishek — PHP framework).
+
+Commit: wave 12 ingest + synthesis-review wave 12 as a single revertible unit (7 source pages + 3 new concept pages + 3 existing concept pages extended + synthesis structural pass + index + this log entry).
