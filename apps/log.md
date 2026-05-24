@@ -1107,3 +1107,47 @@ Wave 19 watch list for next synthesis-review:
 - **"Course-pricing-iteration downward"** (Matt) — context-dependent counter-data.
 
 Commit: wave 19 ingest + synthesis-review wave 19 as a single revertible unit (6 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 20: 6 sources (digital-product + portfolio + boring-niche + faceless variants)
+
+Processed 6 sources from `apps/raw/transcripts/` (Starter Story backlog). Wave 20 lens: **boring-niche / digital-product / portfolio / niche-faceless variants** — Thomas Frank (Notion templates), Dawson (nfy/hackathon-airdrop tool), Alex (Finn vs Finn affiliate portfolio), Jeremy Van Man (van-based toothpaste + balms), Kevin Espiritu (Epic Gardening), Casey Hollow (Qalo silicone wedding rings).
+
+Source pages written:
+
+- [[I Made 2-5M Selling A Digital Product]] — Thomas Frank / Notion templates ($2.5M+, [[Build on Growing Platforms Playbook]] reinforcement, niche-channel insight)
+- [[I Built A 1M App In 5 Hours]] — Dawson / nfy ($1M ARR Ethereum airdrop checker, hackathon origin, 5-hour MVP)
+- [[I Make 1M Year With One Website]] — Alex / Finn vs Finn ($1M+ affiliate, 6-site portfolio)
+- [[I Built This 5M Year Business From A Van]] — Jeremy Van Man ($5M+ toothpaste/balms from a van, boring-niche)
+- [[I Made 30M With My Side Project]] — Kevin Espiritu / Epic Gardening ($30M+ gardening media + e-commerce)
+- [[The Underdog From Dead Broke to 30M]] — Casey Hollow / Qalo ($30M silicone wedding rings)
+
+**No new concept pages this wave** — continuing wave-17/18/19 discipline. Existing concept pages reinforced:
+
+- [[Build on Growing Platforms Playbook]] — Notion ecosystem (Thomas Frank). Now 9 sources.
+- [[Side-Project Marathon Playbook]] — multiple wave-20 founders reinforce. Now 35+ sources.
+- [[Boring Niche Thesis]] — Jeremy (toothpaste), Casey (silicone rings), Kevin (gardening). Strong wave reinforcement.
+
+Updated `apps/wiki/synthesis/Indie App Founders.md` AI-as-builder count to 96+/130 sources. Sources list extended with 6 new entries. Wave-20 footer appended.
+
+Wave 20 watch list for next synthesis-review:
+
+- **Boring-niche thesis** strongly reinforced (Jeremy, Casey, Kevin in single wave). Already a concept page — watch for whether it deserves promotion to a synthesis section.
+- **Digital-product / template marketplaces** (Thomas Frank — Notion) as a distinct distribution channel. Watch for adjacents.
+- **Hackathon-as-launch origin** (Dawson's 5-hour nfy MVP). Single-source novel.
+- **Portfolio-of-niche-sites affiliate model** (Alex's 6-site portfolio). Adjacent to multipreneur but distinct mechanism (one founder, many SEO-niche sites).
+- **Van-life / location-independent founder posture** (Jeremy). Novel framing.
+- **Media-property + product flywheel** (Kevin Espiritu / Epic Gardening). YouTube/SEO content engine feeding e-commerce.
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 20 (130 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 20 (130 sources). Structural moves executed:
+
+1. **No new concept pages this wave** — maintaining the wave-17/18/19 discipline.
+2. **3 existing concept pages reinforced**: [[Build on Growing Platforms Playbook]] (Notion variant — 9 sources), [[Side-Project Marathon Playbook]] (35+ sources), [[Boring Niche Thesis]] (3 wave-20 sources).
+3. **AI-as-builder count updated** to 96+/130 sources.
+4. **Sources list extended** with 6 new entries.
+
+Wave 20 watch list flagged above. Synthesis page sections holding within capacity for now; next synthesis-review should evaluate whether the Boring Niche cluster deserves promotion from concept-page to synthesis-section.
+
+Commit: wave 20 ingest + synthesis-review wave 20 as a single revertible unit (6 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
+

@@ -185,10 +185,16 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[I Make 1M Month From Bed]] — Colin Macintosh / Sheets & Giggles (paired with wave 16). $1M+/month bedsheet brand. 11K-email pre-launch → $284K crowdfund (1 source)
 - [[I Turned One Website Into 1M Year]] — Matt / Swim University: $1M+/year pool-care content business. 225K YouTube subs + 100K newsletter. Boring niche thesis case (1 source)
 - [[I Make 5M Year With 3 Businesses]] — Tim Stoddard / Stazzy + Recovery Local + Copyblogger: $5M+/year multipreneur. Recovery-philosophy-as-founder-philosophy (1 source)
+- [[I Made 2-5M Selling A Digital Product]] — Thomas Frank / Notion templates: $2.5M+ template sales. Niche-channel-revenue-per-subscriber insight (1 source)
+- [[I Built A 1M App In 5 Hours]] — Dawson / nfy: $1M+ ARR Ethereum airdrop checker, built in 4-5 hrs at hackathon, sold to Bankless. Anti-email-strategy (1 source)
+- [[I Make 1M Year With One Website]] — Alex / Finn vs Finn: $1M+/year affiliate, 6-site portfolio. Direct brand partnerships > Amazon affiliate (1 source)
+- [[I Built This 5M Year Business From A Van]] — Jeremy / Van Man: $5M+/year natural toothpaste. Twitter-community-as-product-foundation + meme-marketing (1 source)
+- [[I Made 30M With My Side Project]] — Kevin Espiritu / Epic Gardening: tens of millions/year. 6-year 3×/yearly compounding. Creator → product-line pivot (1 source)
+- [[The Underdog From Dead Broke to 30M]] — Casey Hollow / Qalo: $30M revenue / $100M lifetime silicone wedding rings. Hand-trimmed 50K rings + Andy Dalton Hard Knocks inflection (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (124 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (130 sources)
 
 ---
 
