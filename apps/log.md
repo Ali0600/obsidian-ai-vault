@@ -443,3 +443,40 @@ Light synthesis integration: AI-as-builder count → 37+/49; "Validated but bett
 **Apps domain is now at 49/50 ingested** (1 unprocessable empty transcript). Future ingestion will be incremental as new Starter Story transcripts land. Next structural synthesis-review can be invoked any time — wave 8 watch list (recorded in synthesis page footer) will drive it.
 
 Commit: wave 8 ingest as a single revertible unit (6 source pages + 3 new concept pages + synthesis light integration + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 9: 6 sources + 2 concept pages — fresh deep-backlog wave
+
+Big backlog drop between wave 8 and wave 9 — user added **106 new transcripts** spanning 2023-03 → 2025-12. Wave 9 processed the **newest 7 unprocessed** (2025-10-16 → 2025-12-07). The 2025-12-07 file (xeUhKuJbeWQ) is still empty so 6 sources actually ingested. **100 transcripts remain in the backlog** for future waves.
+
+Sources added (6):
+
+- [[My 2 Apps Made 1.5M]] — Kletchi / Social Wizard + Clean Eats: 22yo Nigerian founder, **$1.5M revenue across 2 apps in 12 months**. Moved to US with $100. Streamer-collab distribution — paid micro-streamers in **adjacent niches** (gaming, reaction, degen content) ~$120/video to demo the app in their reactor-format content. **One $120 collab → 2M views → tens of thousands in revenue (16,000× ROI)**.
+- [[I Vibe Coded a 20K Month Mobile App in 14 Days]] — Connor / Payout: 23yo with 6 apps doing $1M+ combined. Built Payout (class-action lawsuit discovery) in 14 days as part of **RevenueCat Shipathon** (55K entrants) → **won the $65K Build-and-Grow grand prize**, scaled to $20K MRR in 2 months. "Design onboarding before product" playbook + JSON-data-structures-before-vibe-coding insight.
+- [[How I Built a 30K Month Mobile App]] — John Makavoy / Mumigo: solo Scottish founder, bus/train tracking app for 160+ cities. **5.2M downloads + $30K MRR at $0 marketing spend via deep ASO**. 3-step ASO playbook (location-specific keywords + local terminology + golden-moment ratings) + localization keyword multiplier + reverse-trial paywall (0.5% → 8% = 16× conversion lift).
+- [[I Made 1M Flipping Apps]] — Dominico: Italian founder, **6 micro-SaaS flipped while working corporate 9-5** via 30-day build-validate-sell challenges + then **SubGen.ai exit (~$1.5M at 3× ARR)**. Pomodoro-routine 9-5-plus-side-projects model.
+- [[I Found a Business for Sale and Rebuilt It Into 20K Month]] — Adrian / Scrape Creators: **found a $30K MRR scraping API on Acquire.com → instead of buying it, copied it** → $20K MRR + 80% margins. The "marketplace-of-businesses-for-sale-as-idea-discovery" mechanism.
+- [[I Rebuilt a 1B App and Now Make 14K Month]] — Dennis / Yaphone: built Skype replacement in a weekend after Microsoft announced Skype shutdown. **First sales arrived MINUTES after first Reddit post**. **"Dinosaur exits → backfill SEO via existing high-authority articles"** mechanism — email article authors who mention the dying competitor, ask them to add/replace with you.
+
+Concept pages spun off (2):
+
+- [[Streamer Collab Playbook]] — Kletchi primary. **Show-don't-tell native integration into degen-reactor content for young-male audiences**. 100+ creator reach-outs → find the 1 hit → leverage that win to recruit more creators with the proven format. Adjacent-niche creators (gaming, reactions) with audience overlap beat direct-niche creators on per-collab cost + ROI. Distinct from every existing influencer playbook on the channel.
+- [[ASO Playbook]] — John Makavoy primary. 3-step ASO playbook + localization keyword multiplier (Mexican Spanish keywords index for the US App Store) + reverse-trial paywall (close button → automatic free trial = 16× conversion lift). The $0-CPI distribution wedge for utility apps. Adjacent to [[Free Tools Marketing Playbook]] (Bhanu's Google web SEO variant) — both leverage organic search as the entire distribution wedge.
+
+Concept pages extended:
+
+- [[App Cloning Playbook]] now at **9+ sources** with 2 new sub-variants: **clone from an Acquire.com listing** (Adrian) and **clone the use-case when the giant exits** (Dennis). Plus Connor added to the "copy onboarding patterns" sub-variant (his 20-competitors-via-Figma-collage methodology).
+- [[Build-to-Flip Playbook]] now at **2 sources with distinct motivational variants** (Lots = stack cash + financial freedom / Dominico = escape the 9-5). Same mechanic, different "why." Plus Dom's specific 30-day build-validate-sell challenge sub-playbook.
+
+Other notable observations from wave 9:
+
+- **xeUhKuJbeWQ is still empty.** Still skipping; the file in `raw/transcripts/` still shows "no transcript available." Not ingested.
+- **"Validated but better" anti-novelty thesis now at 8+ sources** with the wave 9 additions (Dennis's "it's not an idea, it's a validated market"). Concept-page candidate carrying over from the prior watch list.
+- **Full-time-day-job + nights-and-weekends pattern** now at 3+ sources (Lewis Pereira + Max + Dominico). The Pomodoro-routine sub-pattern within it is novel from Dominico.
+- **"Build for the audience overlap, not the creator's stated topic"** — Kletchi's adjacent-niche-streamer insight + Loic's broader creator-vetting framework converge on a non-trivial cross-source principle.
+- **Reverse-trial paywall** (close-button → free trial) is novel single-source from John but immediately actionable.
+- **Hackathon-as-distribution** (Connor / RevenueCat Shipathon, 55K entrants, $65K prize) — novel single-source angle. Major-platform hackathons as audience amplifiers.
+- **"Dinosaur exits → backfill SEO"** (Dennis) — also novel single-source but immediately actionable when a major incumbent in any category announces shutdown.
+
+Synthesis-review **deferred** — structural pass last happened in wave 7. With ~100 backlog transcripts remaining and several cross-source patterns crystallizing (validated-but-better, vibe-coding-without-coding, simplicity-as-moat all approaching strong concept-page candidacy), the next synthesis-review will likely land 1-2 waves from now.
+
+Commit: wave 9 ingest as a single revertible unit (6 source pages + 2 new concept pages + 2 existing concept pages extended + synthesis light integration + index + this log entry).

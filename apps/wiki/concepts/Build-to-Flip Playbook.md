@@ -1,4 +1,4 @@
-*Lots's 7-step playbook for treating apps like real estate: **build apps to $10-20K MRR, then flip them for all-cash deals on MicroAcquire or Twitter**. Since 2022: **4 successful flips totaling $500K+ cumulative**. The philosophy: stack cash + financial freedom instead of grinding for a decade on one product. **"I'd rather take two to three years of profit up front than grind for a decade."** Distinct from [[Portfolio of Income Streams]] (keep + compound the portfolio) and from VC growth (chase the 0.0001% billionaire outcome). The crucial moat: a 1.2M-Christian-email-list that warm-starts every new app via Meta lookalike audiences.*
+*The build-to-flip philosophy: **build apps to $10-20K MRR, then flip them for all-cash deals on MicroAcquire/Acquire.com or Twitter**. Now corroborated by 2+ sources with distinct motivational variants: **Lots** (London) builds for cash + financial freedom — 4 flips totaling $500K+ since 2022; **Dominico** (Italy) builds to escape his 9-5 — 6 micro-flips + the SubGen breakout for ~$1.5M total. The unifying mechanism: identify the asking-price-to-MRR multiple in the market (2-4× EBITDA typically), package operations cleanly for handoff, and **sell to fast-close buyers, not highest bidders**. Distinct from [[Portfolio of Income Streams]] (keep + compound the portfolio) and from VC growth (chase the 0.0001% billionaire outcome).*
 
 # Build-to-Flip Playbook
 
@@ -176,13 +176,46 @@ Translated: don't try to flip in categories where you lack a moat. If you have n
 - **Confirms Mat's Prayer Lock origin** — Mat ([[I Built a 20K Month Mobile App in 6 Months]]) explicitly copied Pray Screen as his template. Pray Screen (built by Lots, $10-20K MRR, then flipped) → Prayer Lock (built by Mat, $20K MRR). Same mechanic, two viable winners.
 - **Audience-as-moat thesis** — 1.2M-email-list is the multi-product-launch variant of the same thesis articulated by Rob Hallum (X), Lara (LinkedIn), Loic (YouTube creator network).
 
+## The two motivational variants
+
+The mechanism is identical across founders, but the *why* differs:
+
+### Lots variant: stack cash + financial freedom
+
+- *"I'd rather take two to three years of profit up front than grind for a decade."*
+- Failed VC-backed startup in London left him broke despite the raise.
+- Treats apps as cash-flow assets in a portfolio rotation.
+- Specializes in one niche (Christian) → 1.2M-email-list as durable infrastructure across multiple flips.
+
+### Dominico variant: escape the 9-5
+
+- *"I've always used these side projects to escape from the 9-to-5."*
+- Worked as a corporate analyst while building 6 micro-SaaS in 30-day build-validate-sell challenges.
+- Sequential flips taught him the packaging-for-sale mechanics → applied them at higher stakes when SubGen.ai broke out from $20K → $500K MRR in 3 months → sold for ~3× ARR (~$1.5M).
+- Builds in public on X — each project's audience-build feeds the next.
+
+Both variants converge on the same mechanic. The motivational frame matters because it shapes *which trade-offs you're willing to make* — Lots accepts equity dilution for cash; Dominico accepts grind-during-9-5 for sequential portfolio compounding.
+
+### Dominico's specific 30-day build-validate-sell loop
+
+Worth documenting as a sub-playbook within the broader build-to-flip approach:
+
+- **Set the sale-date target up front** (3 months / 6 months) — defines product roadmap urgency.
+- **Validate via yep.so single-page landing** — distribute on X via build-in-public posts. **15% landing-page conversion** = validation benchmark.
+- **Build via feedback loop** — one key feature → send to first batch of email signups → iterate on feedback → relaunch.
+- **Grow via build-in-public** on X — this is the recurring organic-growth wedge across all 6 of Dom's micro-flips.
+- **Package as sellable asset** — buyers want ARR, gross margins, ARPU, LTV, CAC, churn. Work on each of these in advance.
+
 ## Closing principle
 
-> *"My philosophy is to stack cash and achieve financial freedom. I'd rather take two to three years of profit up front than grind for a decade."*
+> *"My philosophy is to stack cash and achieve financial freedom. I'd rather take two to three years of profit up front than grind for a decade."* — Lots
+
+> *"Adapt yourself to different situations and even change perspective if necessary. From a negative event, change your perspective."* — Dominico
 
 ## Sources
 
 - [[I Flipped 4 Apps and Made 500000]] — Lots: the full 7-step playbook + the 1.2M-Christian-email-list moat + 4 case studies (Bible Buddy / Magic Music / Toxic Traits / Pray Screen).
+- [[I Made 1M Flipping Apps]] — Dominico: the 5-step build-validate-sell framework + 30-day build-validate-sell challenges + 6 micro-SaaS flips + the SubGen breakout (~$1.5M exit at 3× ARR).
 
 ## Related
 

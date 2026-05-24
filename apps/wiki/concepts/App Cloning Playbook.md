@@ -1,4 +1,4 @@
-*A consolidated playbook for **building a successful app by cloning an already-successful one** — with multiple distinct variants observed across **7+ sources** on this channel. The unifying principle: **don't invent the demand; relocate it.** Sub-variants: **1:1 clone + niche/geography switch** (David/Stoppr — cloned Quitter), **clone UI/UX + improve engine** (Julian/Gravl — cloned Fitbot UI but built better workouts; Mat/Prayer Lock — copied Praycreen mechanic), **copy onboarding patterns** (Ethan/Cut Coach, George/Wrestle AI from Opel/Cali, Max for every new app, Hassam for Launch Fast), **inspired-by-but-different** (Maddox/Duckmath). The shared foundation: validate via existing-app revenue + adopt proven UI patterns + ship faster than competitors could.*
+*A consolidated playbook for **building a successful app by cloning an already-successful one** — with multiple distinct variants observed across **9+ sources** on this channel. The unifying principle: **don't invent the demand; relocate it.** Sub-variants: **1:1 clone + niche/geography switch** (David/Stoppr — cloned Quitter), **clone UI/UX + improve engine** (Julian/Gravl — cloned Fitbot UI but built better workouts; Mat/Prayer Lock — copied Praycreen mechanic), **copy onboarding patterns** (Ethan/Cut Coach, George/Wrestle AI from Opel/Cali, Max for every new app, Hassam for Launch Fast, Connor for Payout), **inspired-by-but-different** (Maddox/Duckmath), **clone from an Acquire.com listing** (Adrian/Scrape Creators — found a $30K MRR scraping API for sale, rebuilt it instead of buying), **clone the use-case when the giant exits** (Dennis/Yaphone — Microsoft killed Skype, Dennis built the replacement in a weekend). The shared foundation: validate via existing-app revenue + adopt proven UI patterns + ship faster than competitors could.*
 
 # App Cloning Playbook
 
@@ -66,6 +66,42 @@ The lightest variant.
 - **Pri:** Saw the consumer-app health space → built 3 wellness apps using his domain expertise to differentiate from generic competitors.
 
 Distinction from cloning proper: the source app provides the *category proof* but not the specific UI/onboarding patterns to copy.
+
+### Variant 5: Clone from an Acquire.com listing (Adrian / Scrape Creators)
+
+The novel discovery-mechanism variant. **Acquire.com (formerly MicroAcquire) is a marketplace of SaaS businesses for sale — each listing publishes actual revenue, customer count, and history.** Adrian treated it not as a buying mechanism but as an **idea-discovery mechanism**.
+
+- **Source SaaS:** a scraping API doing $30K MRR / 3 years old / fewer than 100 customers / acquired through SEO only.
+- **Adrian didn't buy the listing.** He rebuilt the model.
+- **Result:** Scrape Creators → $20K MRR, 600 paying users, 80% margins.
+
+The 9-step Acquire.com-discovery sub-playbook:
+
+1. Visit the Acquire.com marketplace.
+2. Filter by SaaS.
+3. Filter by asking price ≥$300K (pre-validated revenue).
+4. Pick a niche you'd be good at / know about.
+5. **Reverse-engineer to find the actual website** — Google parts of the listing's title/description; mentions of competitors → Google "[competitor] alternative" to find the site in comparison articles.
+6. **Reverse-engineer how they acquired customers** — read the site, look up the founder on Twitter/LinkedIn, find podcasts/YouTube about the product. This is the most important step.
+7. Build the damn thing.
+8. Don't copy word-for-word.
+9. Daily focus — execute every day on building + marketing.
+
+> *"If something is working, you have a moral obligation to copy it."* — Adrian
+
+This variant differs from David's 1:1 clone (Variant 1) because the source SaaS is **already up-for-sale, so its founder is signaling exit** — they're not actively defending the market. Lower competitive risk.
+
+### Variant 6: Clone the use-case when the giant exits (Dennis / Yaphone)
+
+When a category-dominant product **announces it's shutting down**, the market suddenly has billions in latent demand looking for an alternative.
+
+- **Source giant:** Skype (Microsoft announced shutdown in March 2025).
+- **Dennis's clone:** Yaphone — browser-based international VoIP calling. Built in a weekend.
+- **Result:** First sales arrived *minutes* after his first Reddit post. 7 months: $0 → $14K MRR + 10K registered users + 20 enterprise clients.
+
+This variant has a **novel SEO mechanic** baked in: when a giant exits, their **name continues to be mentioned in high-domain-authority articles**. The founder can email those article authors and **ask them to replace mentions of the giant with the clone**. Dennis got Yaphone added to (or replacing Skype in) several existing high-authority "Skype alternative" articles — instantly inheriting the SEO of articles that had taken the source app years to earn.
+
+The mechanism applies whenever a known incumbent in any category announces exit, sunset, or major pricing changes.
 
 ## The unifying playbook
 
@@ -148,6 +184,9 @@ This is the same pattern as Anton's "validated but better" thesis ([[How He Make
 - [[How I Grew My Mobile App to 17K Per Month]] — George / Wrestle AI: copy onboarding from Opel/Cali variant.
 - [[I Make 10K Month From 28 Apps]] — Max: study 2-3 competitors per new app variant (portfolio-velocity scale).
 - [[I Make 15K a Month From One Website]] — Maddox / Duckmath: inspired-by-but-different variant.
+- [[I Vibe Coded a 20K Month Mobile App in 14 Days]] — Connor / Payout: copy onboarding patterns + redesign with own aesthetic variant.
+- [[I Found a Business for Sale and Rebuilt It Into 20K Month]] — Adrian / Scrape Creators: clone from an Acquire.com listing variant.
+- [[I Rebuilt a 1B App and Now Make 14K Month]] — Dennis / Yaphone: clone the use-case when the giant exits variant + SEO backfill via existing articles.
 
 ## Related
 
