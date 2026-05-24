@@ -62,9 +62,9 @@ _Frameworks (Next.js, Rails, etc.), backends, payments, auth, hosting. What's ch
 
 ## AI-as-builder posture
 
-_How founders relate to AI coding tools and what changes when "building" is no longer the bottleneck. Strong cross-source thread: 83+ of 104 sources treat AI coding tools as the primary build mechanism, with build times collapsing to weeks and the durable competitive advantages shifting downstream toward distribution / validation / marketing._
+_How founders relate to AI coding tools and what changes when "building" is no longer the bottleneck. Strong cross-source thread: 88+ of 111 sources treat AI coding tools as the primary build mechanism, with build times collapsing to weeks and the durable competitive advantages shifting downstream toward distribution / validation / marketing._
 
-- **AI is the new tech stack.** 83+ of 104 sources explicitly use AI coding tools (Cursor, Claude Code, Cloud Code, GitHub Copilot, ChatGPT, Codex, Rork, Lovable, Bolt, Replit, FlutterFlow, Bubble, Xano, Coolify) as primary dev mechanism. The pattern is now near-universal among recent founders. Jordan claims he hasn't opened a code editor in 3-6 months; Marc Lou runs single-threaded AI chat as his "boring" primary dev loop; Brian "lives on Cloud Code"; Vikash uses Claude Code Max; Joseph rotates between Claude Code / Cursor / Codex depending on which is most performant for the task; Aayush calls Claude Code "the #1 AI tool everyone should be using right now" at $100/mo Max plan; Lara built Cleo on Claude + Claude Code in 2 months; Mat built Prayer Lock in 3 days on Cursor + Codex CLI + ChatGPT; Sam vibe-coded Algrow from voice-mode-ChatGPT-into-Notepad → VS Code → Cursor with zero prior coding background. Ethan, Flo, Evan, Steve, Mickey, Maddox, Jonathan, Ivan, Nick, Nevo all on Cursor / Cloud Code variants. Wave 6 additions: George (Wrestle AI) vibe-coded with **Rork + ChatGPT advisor for debugging Expo logs** with zero prior programming background; Bhanu uses Claude Code as primary AI tool; Hassam built Launch Fast in 48 hours on Cursor Max; Rob runs Claude Code Max for SuperX; Push School uses Claude Code Max; Max ships apps in 2 hours from Cursor + Flutter template reuse. Pre-AI-tool exceptions: Katie's 10-year-old plugin business pre-dates the shift; Thomas built Packager before AI tools existed (notes "great that they exist now"); Florin Pop is the older-school exception — primarily ChatGPT, no Cursor — [[I Built a 20K App in 83 Days]], [[How I Work 77K Month Solopreneur]], [[I Made 1.5M from an App Youve Never Heard Of]], [[My App Makes 20K a Month]], [[How This App Makes 35K a Month]], [[Im 14 and I Built a 14K Month App]], [[I Built a 100K Month Android App]], [[How I Built a 12K Month Micro-SaaS]], [[How This 250K SaaS Got Its First 100 Users]], [[I Built a 10K SaaS Using Other Peoples Customers]], [[Zero to 40K With One Marketing Channel]], [[I Make 15K a Month From One Website]], [[I Built a Niche App to 9K MRR]], [[I Make 16K a Month Even in a Tiny Niche]], [[How My App Hit 60K Month in 2 Months]], [[I Built a 14K Month SaaS Using Discord]], [[I Built a 20K Month Mobile App in 6 Months]], [[How I Built a 13K Month SaaS]], [[How I Built It 17K Month Open Source SaaS]], [[How I Grew My App to 13K Month Even Though I Hate Marketing]], [[How I Built My First SaaS Without an Audience 25K Month]], [[How I Used Twitter to Hit 10K Month]], [[How We Grew Our App to 30K Month]], [[How I Grew My Mobile App to 17K Per Month]], [[I Make 10K Month From 28 Apps]].
+- **AI is the new tech stack.** 88+ of 111 sources explicitly use AI coding tools (Cursor, Claude Code, Cloud Code, GitHub Copilot, ChatGPT, Codex, Rork, Lovable, Bolt, Replit, FlutterFlow, Bubble, Xano, Coolify) as primary dev mechanism. The pattern is now near-universal among recent founders. Jordan claims he hasn't opened a code editor in 3-6 months; Marc Lou runs single-threaded AI chat as his "boring" primary dev loop; Brian "lives on Cloud Code"; Vikash uses Claude Code Max; Joseph rotates between Claude Code / Cursor / Codex depending on which is most performant for the task; Aayush calls Claude Code "the #1 AI tool everyone should be using right now" at $100/mo Max plan; Lara built Cleo on Claude + Claude Code in 2 months; Mat built Prayer Lock in 3 days on Cursor + Codex CLI + ChatGPT; Sam vibe-coded Algrow from voice-mode-ChatGPT-into-Notepad → VS Code → Cursor with zero prior coding background. Ethan, Flo, Evan, Steve, Mickey, Maddox, Jonathan, Ivan, Nick, Nevo all on Cursor / Cloud Code variants. Wave 6 additions: George (Wrestle AI) vibe-coded with **Rork + ChatGPT advisor for debugging Expo logs** with zero prior programming background; Bhanu uses Claude Code as primary AI tool; Hassam built Launch Fast in 48 hours on Cursor Max; Rob runs Claude Code Max for SuperX; Push School uses Claude Code Max; Max ships apps in 2 hours from Cursor + Flutter template reuse. Pre-AI-tool exceptions: Katie's 10-year-old plugin business pre-dates the shift; Thomas built Packager before AI tools existed (notes "great that they exist now"); Florin Pop is the older-school exception — primarily ChatGPT, no Cursor — [[I Built a 20K App in 83 Days]], [[How I Work 77K Month Solopreneur]], [[I Made 1.5M from an App Youve Never Heard Of]], [[My App Makes 20K a Month]], [[How This App Makes 35K a Month]], [[Im 14 and I Built a 14K Month App]], [[I Built a 100K Month Android App]], [[How I Built a 12K Month Micro-SaaS]], [[How This 250K SaaS Got Its First 100 Users]], [[I Built a 10K SaaS Using Other Peoples Customers]], [[Zero to 40K With One Marketing Channel]], [[I Make 15K a Month From One Website]], [[I Built a Niche App to 9K MRR]], [[I Make 16K a Month Even in a Tiny Niche]], [[How My App Hit 60K Month in 2 Months]], [[I Built a 14K Month SaaS Using Discord]], [[I Built a 20K Month Mobile App in 6 Months]], [[How I Built a 13K Month SaaS]], [[How I Built It 17K Month Open Source SaaS]], [[How I Grew My App to 13K Month Even Though I Hate Marketing]], [[How I Built My First SaaS Without an Audience 25K Month]], [[How I Used Twitter to Hit 10K Month]], [[How We Grew Our App to 30K Month]], [[How I Grew My Mobile App to 17K Per Month]], [[I Make 10K Month From 28 Apps]].
 - **Build time has collapsed to weeks.** 1-1.5 month idea-to-App-Store is now common — Ethan, Evan, Flo all report this range. **3-day build → 1-week App Store approval** is the new floor (Mat, Prayer Lock) — [[My App Makes 20K a Month]], [[Im 14 and I Built a 14K Month App]], [[How This App Makes 35K a Month]], [[I Built a 20K Month Mobile App in 6 Months]].
 - **Vibe-coding-without-coding-background is now viable.** Three sources now: Sam (Algrow, no prior coding, ChatGPT voice → Notepad → VS Code → Cursor); George (Wrestle AI, 18yo no prior coding, Rork as vibe platform + ChatGPT as debug advisor + $250 Fiverr dev for payments/auth); Hassam (Launch Fast, non-technical Amazon seller, Cursor + 48 hours to functional MVP). The pattern: pair a vibe-coding platform with a single low-cost developer hire for the things AI can't yet handle (payment integration, auth complexity) — [[I Built a 14K Month SaaS Using Discord]], [[How I Grew My Mobile App to 17K Per Month]], [[How I Built My First SaaS Without an Audience 25K Month]].
 - **"Bet on scale from the start" prompting heuristic.** Sam: *"Tell Cursor to think for 100,000 users."* Even at zero users, prompting AI to architect for scale prevents costly rewrites. The way you frame the prompt changes the code structure — [[I Built a 14K Month SaaS Using Discord]].
@@ -638,6 +638,13 @@ Sub-grouped in wave 10 as the cluster crossed ~10+ entries with the new wave-10 
 - [[How I Built It 20K Month AI App as Non-Technical Founder]] — Colin Macintosh, SheetsResume.com: **$20K/mo in second month / nearly 100% margins**. 6 years of 20K+ Reddit resume answers = audience-as-moat foundation. **"Subscriptions are predatory" pricing philosophy** — $99 lifetime + $29 weekly only.
 - [[He Made 10M with 3 iPhone Apps]] — Blake Anderson: ~**$20M/year across Riz GPT + Umax + Cal AI in 18 months**. **$100 in creator spend → $80K MRR overnight**. "Find physical-product-validated niches and build software for them" idea-discovery method. Sense-of-urgency as productivity catalyst.
 - [[The Underdog He Turned His Last 1000 Into 150M]] — Guillaume Moubeche, lemlist: 10 years of failures → $1,000 left → **$30M ARR / $10M EBITDA / 100 people / $150M valuation in 4 years**. The cleanest "S-curve growth not exponential" thesis + the **"magnet persona"** concept + "red ocean is better than blue ocean for indie founders" thesis.
+- [[I Make 15K Month With 2 AI Apps]] — Fernando, Resume Maker Online + carrd.ai: **$15K MRR / 90% margins / 4-hour-day**. The cleanest "0.1% of the market is enough" niche-down articulation + 10-day build-in-public challenge.
+- [[How I Built It 12K Month Micro SaaS Screenshot One]] — Dmytro, Screenshot.one: **$12K MRR / 280 customers** API tool. Novel "post-churn yes/no email" tactic (11%→7% churn). Zapier + Make.com as unobvious distribution channels.
+- [[How I Built It 37K Month Notion App]] — Julien Nom, NotionForms: **$37K MRR / 100K registered users**. 6-day MVP at Notion API launch. "Form-as-viral-distribution" via embedded backlinks. 7th platform-extension case study.
+- [[The Day I Hit Reset On My Life]] — Pat Walls / Starter Story founding story. 365-day deliberate-marathon from hung-over-airport moment to $3,500/mo. Manifesto on notecard + Starbucks deep-work routine + Reddit virality → email list → first sponsorship.
+- [[9 Things That Make Me 1-8M Year]] — Pat Walls / Starter Story tool roundup at $1.8M/year. **Klaviyo 250-300K list → $4K/mo → $80-120K/mo attributable revenue**. **Loom 5-min-video → $20K-in-one-day Pieter Levels sale**.
+- [[How I Built It 10K Month AI Image Generator]] — Pauline, AICarea + Next Directory: **$10K MRR / 8K users**. Subscription AND one-time payment offered both (lifetime-pricing-thesis case). Different channels per product (Facebook for real estate agents, Twitter for indie devs).
+- [[How I Built It 40K Month iPhone App]] — Steven Krohn, PuffCount (earlier 2024-09 interview, paired with wave-11 source). **Non-coder build stack: 99designs + Upwork Eastern European devs + ThemeForest**. Hard paywall + extensive onboarding = 20-25% conversion lift.
 
 ## Related
 
@@ -648,7 +655,47 @@ Sub-grouped in wave 10 as the cluster crossed ~10+ entries with the new wave-10 
 
 ---
 
-_Last reviewed: 2026-05-24 (synthesis-review wave 16, 104 sources — 7 added in wave 16 batch ingest). Wave 16 structural moves executed:
+_Last reviewed: 2026-05-24 (synthesis-review wave 17, 111 sources — 7 added in wave 17 batch ingest). Wave 17 structural moves executed:
+
+1. **No new concept pages this wave** — the new mechanics that surfaced are all single-source or already covered by existing pages. Adding them as watch-list items instead of premature concept pages.
+
+2. **3 existing concept pages reinforced**:
+   - [[Build on Growing Platforms Playbook]] now **7 sources** with Julien Nom / NotionForms (Notion API + 6-day MVP). Plus Dmytro reinforces with Zapier + Make.com workflow-platform-listing variant.
+   - [[Lifetime Pricing Thesis]] now **7+ sources** with Pauline (subscription + one-time both offered) + Steven Krohn earlier interview's pricing model.
+   - [[Side-Project Marathon Playbook]] now **28+ sources** with Pat Walls's 365-day deliberate-marathon variant. Reinforced as the most-replicated pattern on the channel.
+
+3. **AI-as-builder count updated** to **88+/111 sources**.
+
+4. **Sources list extended** with 7 new entries.
+
+5. **[[Starter Story]] entity page significantly extended** with founder backstory + tool stack + revenue data from the 2 Pat Walls source pages (Day I Hit Reset + 9 Things).
+
+6. **Multiple novel mechanics flagged**:
+   - **"Form-as-viral-distribution"** (Julien Nom) — product-as-channel-via-user-artifact-embedding. Same insight as Lucas Herman's logo-on-shared-link. Worth a synthesis bullet.
+   - **"Post-churn yes/no email"** (Dmytro) — 100% response-rate customer-research mechanic. Reduced churn 11%→7%.
+   - **"0.1% of the market is enough"** (Fernando) — niche-down extreme-articulation.
+   - **"Stack mastery > stack chasing"** — recurring pattern across Julien (PHP/Laravel 10 years), Lane Wagner (Go 10+ years), Angus Chang (Kotlin), Lucas Herman (Vue.js 10+ years).
+   - **"99designs + Upwork Eastern European devs + ThemeForest"** (Steven Krohn) — non-coder build stack worth flagging.
+   - **"Klaviyo 250-300K list → $80-120K/mo"** (Pat Walls) — email marketing economics data point.
+   - **"Loom 5-min-video → $20K-in-one-day sale"** (Pat Walls/Pieter Levels) — expertise-as-pre-order-product pattern.
+   - **"Change your environment to change yourself"** (Pat Walls) — deliberate environment design as identity work.
+   - **"Different channels for different products / same founder"** (Pauline) — channel-selection-by-customer-behavior heuristic.
+   - **Loom-as-async-communication-tool** at multiple sources now (Pat Walls, multiple others).
+
+Wave 17 watch list for next synthesis-review:
+
+- **"Form-as-viral-distribution / product-as-channel"** — Julien + Lucas now 2 sources. Watch for 3rd.
+- **"Stack mastery > stack chasing"** — Julien + Lane + Angus + Lucas = 4 sources. Possible synthesis bullet.
+- **"Post-churn yes/no email" research tactic** — single source but novel and broadly applicable.
+- **"0.1% niche-down" extreme variant** — Fernando articulates it best. Possible Synthesis Lessons bullet on indie-specific scale advantage.
+- **"Klaviyo email marketing infrastructure"** — Pat's data point. Possible synthesis bullet on email-marketing as under-priced infrastructure.
+- **"Loom-video-as-pre-order-product"** — Pat's $20K Pieter Levels story. Novel artifact-as-product pattern.
+- **"Change your environment to change yourself"** — Pat's framing. Watch for adjacent.
+- **"Different channels for different products"** — Pauline. Watch for adjacent.
+- **"Female-founder visibility gap"** — Pauline raises this. Watch for more female-founder sources to surface.
+- **"Sense of urgency / fired-from-9-5 as forcing function"** — Fernando, Ben Boz, Ian Meyer. 3+ sources now. Possible Origin stories bullet.
+
+_Earlier reviewed: 2026-05-24 (synthesis-review wave 16, 104 sources — 7 added in wave 16 batch ingest). Wave 16 structural moves executed:
 
 1. **1 new concept page added to Named frameworks**:
    - [[Lifetime Pricing Thesis]] — cross-source meta-thesis across **6+ founders** (Praneeth, Anish, Mike, Yuri, Colin, Aayush, adjacent Lots). Subscription pricing is the wrong default for many B2C/prosumer categories. Was on watch list since wave 13. Distinct from [[Build-to-Flip Playbook]], [[Marketplace Reviews Flywheel Playbook]], and [[Lifetime Deal Launch]].

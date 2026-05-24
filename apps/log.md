@@ -926,3 +926,66 @@ Wave 16 watch list for next synthesis-review:
 - **"5-minute response = customer-experience leverage"** (Ian) — could promote to synthesis bullet.
 
 Commit: wave 16 ingest + synthesis-review wave 16 as a single revertible unit (7 source pages + 1 new concept page + 2 existing concept pages extended + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 17: 7 sources + 3 concept pages extended (no new concept pages)
+
+Processed wave 17 — the next 7 unprocessed transcripts (2024-09-24 → 2024-12-02). After wave 17: **111 sources ingested, ~44 unprocessed remaining**.
+
+Sources added (7):
+
+- [[I Make 15K Month With 2 AI Apps]] — Fernando / Resume Maker + carrd.ai: **$15K MRR / 90% margins / 4-hour-day**. "0.1% of the market is enough" niche-down articulation.
+- [[How I Built It 12K Month Micro SaaS Screenshot One]] — Dmytro / Screenshot.one: **$12K MRR / 280 customers** API tool. Novel post-churn yes/no email tactic (11%→7%). Zapier + Make.com as unobvious distribution.
+- [[How I Built It 37K Month Notion App]] — Julien Nom / NotionForms: **$37K MRR / 100K users** built in 6-day MVP at Notion API launch. Form-as-viral-distribution mechanic.
+- [[The Day I Hit Reset On My Life]] — Pat Walls / Starter Story founding story. 365-day deliberate-marathon. Manifesto on notecard + Starbucks deep-work.
+- [[9 Things That Make Me 1-8M Year]] — Pat Walls / Starter Story tool roundup at $1.8M/year. Klaviyo $4K→$80-120K/mo + Loom-to-$20K Pieter Levels story.
+- [[How I Built It 10K Month AI Image Generator]] — Pauline / AICarea + Next Directory: **$10K MRR / 8K users**. Subscription AND one-time payment offered both. Different channels per product.
+- [[How I Built It 40K Month iPhone App]] — Steven Krohn / PuffCount (Sept 2024 — paired with wave-11 [[The 1M Mobile App Playbook]]). Non-coder build stack: 99designs + Upwork EE devs + ThemeForest. Hard paywall lift to 20-25%.
+
+No new concept pages this wave — the new mechanics that surfaced are mostly single-source novel insights flagged for watch list, or already covered by existing concept pages.
+
+Concept pages reinforced (3):
+
+- [[Build on Growing Platforms Playbook]] now **7 sources** with Julien Nom / NotionForms (Notion API) + Dmytro's Zapier/Make.com workflow-platform-listing variant.
+- [[Lifetime Pricing Thesis]] now **7+ sources** with Pauline (offer-both pricing model variant) + Steven Krohn's pricing structure.
+- [[Side-Project Marathon Playbook]] now **28+ sources** with Pat Walls's 365-day deliberate-marathon variant.
+
+Other notable observations from wave 17:
+
+- **AI-as-builder count** updated to **88+/111 sources**.
+- **Multiple novel mechanics flagged for next synthesis-review**:
+  - **Form-as-viral-distribution / product-as-channel** (Julien Nom + Lucas Herman = 2 sources). Watch for 3rd.
+  - **Stack mastery > stack chasing** at **4 sources** (Julien/Laravel, Lane Wagner/Go, Angus/Kotlin, Lucas/Vue). Possible synthesis bullet.
+  - **Post-churn yes/no email research tactic** (Dmytro) — 100% response-rate novel mechanic.
+  - **0.1% niche-down extreme variant** (Fernando).
+  - **Klaviyo email marketing infrastructure economics** (Pat Walls).
+  - **Loom-video-as-pre-order-product** (Pat Walls/Pieter Levels $20K story).
+  - **Change-your-environment-to-change-yourself** (Pat Walls).
+  - **Different channels for different products** (Pauline).
+  - **Female-founder visibility gap** (Pauline raises explicitly).
+  - **Sense-of-urgency / fired-from-9-5 as forcing function** at **3+ sources** (Fernando, Ben Boz, Ian Meyer).
+
+Wave 17 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 17 (111 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 17 (111 sources). Structural moves executed:
+
+1. **No new concept pages this wave** — novel mechanics deliberately not promoted; flagged on watch list instead. The discipline: 1-source mechanics don't get concept pages until they cross 3+ sources.
+2. **3 existing concept pages reinforced**: [[Build on Growing Platforms Playbook]] now 7 sources; [[Lifetime Pricing Thesis]] now 7+ sources; [[Side-Project Marathon Playbook]] now 28+ sources.
+3. **AI-as-builder count updated** to 88+/111 sources.
+4. **Sources list extended** with 7 new entries.
+5. **Multiple novel mechanics flagged** for future concept-page promotion as they cross 3+ source threshold.
+
+Wave 17 watch list for next synthesis-review:
+
+- **Form-as-viral-distribution / product-as-channel** at 2 sources (Julien, Lucas). Watch for 3rd.
+- **Stack mastery > stack chasing** at 4 sources (Julien, Lane, Angus, Lucas). Possible synthesis bullet.
+- **Post-churn yes/no email** research tactic (Dmytro) — novel, broadly applicable. Watch for adjacent.
+- **0.1% niche-down extreme variant** (Fernando). Could promote to synthesis bullet on indie scale advantage.
+- **Klaviyo email marketing infrastructure economics** (Pat Walls). Possible synthesis bullet.
+- **Loom-video-as-pre-order-product** (Pat Walls/Pieter Levels $20K story). Novel artifact-as-product pattern.
+- **Change-your-environment-to-change-yourself** (Pat Walls). Watch for adjacent.
+- **Different channels for different products** (Pauline). Watch for adjacent.
+- **Sense-of-urgency / fired-from-9-5 forcing function** at 3+ sources. Possible Origin stories bullet.
+
+Commit: wave 17 ingest + synthesis-review wave 17 as a single revertible unit (7 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).

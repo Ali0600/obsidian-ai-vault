@@ -165,10 +165,17 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[How I Built It 20K Month AI App as Non-Technical Founder]] — Colin Macintosh / SheetsResume.com: $20K/mo in second month / nearly 100% margins. 6 years of Reddit resume answers = audience-as-moat foundation. "Subscriptions are predatory" pricing philosophy (1 source)
 - [[He Made 10M with 3 iPhone Apps]] — Blake Anderson: ~$20M/year across Riz GPT + Umax + Cal AI in 18 months. $100 in creator spend → $80K MRR overnight. Sense-of-urgency as productivity catalyst (1 source)
 - [[The Underdog He Turned His Last 1000 Into 150M]] — Guillaume Moubeche / lemlist: 10 years of failures → $1,000 left → $150M valuation in 4 years. "S-curve growth not exponential" + "magnet persona" + "red ocean > blue ocean" theses (1 source)
+- [[I Make 15K Month With 2 AI Apps]] — Fernando / Resume Maker + carrd.ai: $15K MRR / 90% margins / 4-hour day. "0.1% of the market is enough" niche-down (1 source)
+- [[How I Built It 12K Month Micro SaaS Screenshot One]] — Dmytro / Screenshot.one: $12K MRR / 280 customers. Novel post-churn yes/no email tactic + Zapier/Make.com unobvious distribution (1 source)
+- [[How I Built It 37K Month Notion App]] — Julien Nom / NotionForms: $37K MRR / 100K users, 6-day MVP at Notion API launch. Form-as-viral-distribution (1 source)
+- [[The Day I Hit Reset On My Life]] — Pat Walls / Starter Story founding story. 365-day deliberate-marathon from hung-over-airport moment (1 source)
+- [[9 Things That Make Me 1-8M Year]] — Pat Walls / Starter Story tool roundup. Klaviyo $4K→$80-120K/mo + Loom-to-$20K Pieter Levels story (1 source)
+- [[How I Built It 10K Month AI Image Generator]] — Pauline / AICarea + Next Directory: $10K MRR. Subscription + one-time both offered. Different channels per product (1 source)
+- [[How I Built It 40K Month iPhone App]] — Steven Krohn / PuffCount (Sept 2024, paired with wave-11). Non-coder build stack: 99designs + Upwork EE devs + ThemeForest (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (104 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (111 sources)
 
 ---
 
