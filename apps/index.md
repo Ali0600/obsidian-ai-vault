@@ -172,10 +172,17 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[9 Things That Make Me 1-8M Year]] — Pat Walls / Starter Story tool roundup. Klaviyo $4K→$80-120K/mo + Loom-to-$20K Pieter Levels story (1 source)
 - [[How I Built It 10K Month AI Image Generator]] — Pauline / AICarea + Next Directory: $10K MRR. Subscription + one-time both offered. Different channels per product (1 source)
 - [[How I Built It 40K Month iPhone App]] — Steven Krohn / PuffCount (Sept 2024, paired with wave-11). Non-coder build stack: 99designs + Upwork EE devs + ThemeForest (1 source)
+- [[Faceless From Immigrant to 1M Year]] — Nick Buzz / Baked.design: anonymous Indian-immigrant designer, $1.2M/year design subscription. Faceless founder positioning (1 source)
+- [[How I Built It 20K Month Chrome Extension]] — Sayah / Superpower ChatGPT: $20-30K MRR / 270K downloads. Built 2-3 days at ChatGPT launch. 8th platform-extension case study (1 source)
+- [[The Underdog From 10 Hr to 1-5M Year]] — Marc Lou Underdog (paired with wave 1). 5 years + 30 startups → ShipFast PMF moment (1 source)
+- [[I Turned 150 Into 2M Year]] — Joseph / StealthGPT: $190K MRR, AI-undetectable text. $150 domain + reverse-engineered AI detectors. CFTC $400K settlement resilience-arc (1 source)
+- [[I Built A 1M SaaS In 87 Days]] — Andre Heckle Jr / ListKit: $0 → $1M ARR in 87 days → $200K MRR. Productized-service-first model. 4 co-founders + Ukraine/Lebanon team (1 source)
+- [[He Quit His Job And Makes 10M Year Writing Online]] — Dicky Bush: BlackRock quit → $10M/year writing portfolio. "Writing as meta-skill" thesis. Naval-retweet inflection (1 source)
+- [[They Make 1-4M Year With AI]] — Blaine + Ramon + Justin / Cast Magic: $120K MRR in 9 months. AppSumo $350K LTD as brand-launch springboard (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (111 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (118 sources)
 
 ---
 

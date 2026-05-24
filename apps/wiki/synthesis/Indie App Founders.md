@@ -62,9 +62,9 @@ _Frameworks (Next.js, Rails, etc.), backends, payments, auth, hosting. What's ch
 
 ## AI-as-builder posture
 
-_How founders relate to AI coding tools and what changes when "building" is no longer the bottleneck. Strong cross-source thread: 88+ of 111 sources treat AI coding tools as the primary build mechanism, with build times collapsing to weeks and the durable competitive advantages shifting downstream toward distribution / validation / marketing._
+_How founders relate to AI coding tools and what changes when "building" is no longer the bottleneck. Strong cross-source thread: 93+ of 118 sources treat AI coding tools as the primary build mechanism, with build times collapsing to weeks and the durable competitive advantages shifting downstream toward distribution / validation / marketing._
 
-- **AI is the new tech stack.** 88+ of 111 sources explicitly use AI coding tools (Cursor, Claude Code, Cloud Code, GitHub Copilot, ChatGPT, Codex, Rork, Lovable, Bolt, Replit, FlutterFlow, Bubble, Xano, Coolify) as primary dev mechanism. The pattern is now near-universal among recent founders. Jordan claims he hasn't opened a code editor in 3-6 months; Marc Lou runs single-threaded AI chat as his "boring" primary dev loop; Brian "lives on Cloud Code"; Vikash uses Claude Code Max; Joseph rotates between Claude Code / Cursor / Codex depending on which is most performant for the task; Aayush calls Claude Code "the #1 AI tool everyone should be using right now" at $100/mo Max plan; Lara built Cleo on Claude + Claude Code in 2 months; Mat built Prayer Lock in 3 days on Cursor + Codex CLI + ChatGPT; Sam vibe-coded Algrow from voice-mode-ChatGPT-into-Notepad → VS Code → Cursor with zero prior coding background. Ethan, Flo, Evan, Steve, Mickey, Maddox, Jonathan, Ivan, Nick, Nevo all on Cursor / Cloud Code variants. Wave 6 additions: George (Wrestle AI) vibe-coded with **Rork + ChatGPT advisor for debugging Expo logs** with zero prior programming background; Bhanu uses Claude Code as primary AI tool; Hassam built Launch Fast in 48 hours on Cursor Max; Rob runs Claude Code Max for SuperX; Push School uses Claude Code Max; Max ships apps in 2 hours from Cursor + Flutter template reuse. Pre-AI-tool exceptions: Katie's 10-year-old plugin business pre-dates the shift; Thomas built Packager before AI tools existed (notes "great that they exist now"); Florin Pop is the older-school exception — primarily ChatGPT, no Cursor — [[I Built a 20K App in 83 Days]], [[How I Work 77K Month Solopreneur]], [[I Made 1.5M from an App Youve Never Heard Of]], [[My App Makes 20K a Month]], [[How This App Makes 35K a Month]], [[Im 14 and I Built a 14K Month App]], [[I Built a 100K Month Android App]], [[How I Built a 12K Month Micro-SaaS]], [[How This 250K SaaS Got Its First 100 Users]], [[I Built a 10K SaaS Using Other Peoples Customers]], [[Zero to 40K With One Marketing Channel]], [[I Make 15K a Month From One Website]], [[I Built a Niche App to 9K MRR]], [[I Make 16K a Month Even in a Tiny Niche]], [[How My App Hit 60K Month in 2 Months]], [[I Built a 14K Month SaaS Using Discord]], [[I Built a 20K Month Mobile App in 6 Months]], [[How I Built a 13K Month SaaS]], [[How I Built It 17K Month Open Source SaaS]], [[How I Grew My App to 13K Month Even Though I Hate Marketing]], [[How I Built My First SaaS Without an Audience 25K Month]], [[How I Used Twitter to Hit 10K Month]], [[How We Grew Our App to 30K Month]], [[How I Grew My Mobile App to 17K Per Month]], [[I Make 10K Month From 28 Apps]].
+- **AI is the new tech stack.** 93+ of 118 sources explicitly use AI coding tools (Cursor, Claude Code, Cloud Code, GitHub Copilot, ChatGPT, Codex, Rork, Lovable, Bolt, Replit, FlutterFlow, Bubble, Xano, Coolify) as primary dev mechanism. The pattern is now near-universal among recent founders. Jordan claims he hasn't opened a code editor in 3-6 months; Marc Lou runs single-threaded AI chat as his "boring" primary dev loop; Brian "lives on Cloud Code"; Vikash uses Claude Code Max; Joseph rotates between Claude Code / Cursor / Codex depending on which is most performant for the task; Aayush calls Claude Code "the #1 AI tool everyone should be using right now" at $100/mo Max plan; Lara built Cleo on Claude + Claude Code in 2 months; Mat built Prayer Lock in 3 days on Cursor + Codex CLI + ChatGPT; Sam vibe-coded Algrow from voice-mode-ChatGPT-into-Notepad → VS Code → Cursor with zero prior coding background. Ethan, Flo, Evan, Steve, Mickey, Maddox, Jonathan, Ivan, Nick, Nevo all on Cursor / Cloud Code variants. Wave 6 additions: George (Wrestle AI) vibe-coded with **Rork + ChatGPT advisor for debugging Expo logs** with zero prior programming background; Bhanu uses Claude Code as primary AI tool; Hassam built Launch Fast in 48 hours on Cursor Max; Rob runs Claude Code Max for SuperX; Push School uses Claude Code Max; Max ships apps in 2 hours from Cursor + Flutter template reuse. Pre-AI-tool exceptions: Katie's 10-year-old plugin business pre-dates the shift; Thomas built Packager before AI tools existed (notes "great that they exist now"); Florin Pop is the older-school exception — primarily ChatGPT, no Cursor — [[I Built a 20K App in 83 Days]], [[How I Work 77K Month Solopreneur]], [[I Made 1.5M from an App Youve Never Heard Of]], [[My App Makes 20K a Month]], [[How This App Makes 35K a Month]], [[Im 14 and I Built a 14K Month App]], [[I Built a 100K Month Android App]], [[How I Built a 12K Month Micro-SaaS]], [[How This 250K SaaS Got Its First 100 Users]], [[I Built a 10K SaaS Using Other Peoples Customers]], [[Zero to 40K With One Marketing Channel]], [[I Make 15K a Month From One Website]], [[I Built a Niche App to 9K MRR]], [[I Make 16K a Month Even in a Tiny Niche]], [[How My App Hit 60K Month in 2 Months]], [[I Built a 14K Month SaaS Using Discord]], [[I Built a 20K Month Mobile App in 6 Months]], [[How I Built a 13K Month SaaS]], [[How I Built It 17K Month Open Source SaaS]], [[How I Grew My App to 13K Month Even Though I Hate Marketing]], [[How I Built My First SaaS Without an Audience 25K Month]], [[How I Used Twitter to Hit 10K Month]], [[How We Grew Our App to 30K Month]], [[How I Grew My Mobile App to 17K Per Month]], [[I Make 10K Month From 28 Apps]].
 - **Build time has collapsed to weeks.** 1-1.5 month idea-to-App-Store is now common — Ethan, Evan, Flo all report this range. **3-day build → 1-week App Store approval** is the new floor (Mat, Prayer Lock) — [[My App Makes 20K a Month]], [[Im 14 and I Built a 14K Month App]], [[How This App Makes 35K a Month]], [[I Built a 20K Month Mobile App in 6 Months]].
 - **Vibe-coding-without-coding-background is now viable.** Three sources now: Sam (Algrow, no prior coding, ChatGPT voice → Notepad → VS Code → Cursor); George (Wrestle AI, 18yo no prior coding, Rork as vibe platform + ChatGPT as debug advisor + $250 Fiverr dev for payments/auth); Hassam (Launch Fast, non-technical Amazon seller, Cursor + 48 hours to functional MVP). The pattern: pair a vibe-coding platform with a single low-cost developer hire for the things AI can't yet handle (payment integration, auth complexity) — [[I Built a 14K Month SaaS Using Discord]], [[How I Grew My Mobile App to 17K Per Month]], [[How I Built My First SaaS Without an Audience 25K Month]].
 - **"Bet on scale from the start" prompting heuristic.** Sam: *"Tell Cursor to think for 100,000 users."* Even at zero users, prompting AI to architect for scale prevents costly rewrites. The way you frame the prompt changes the code structure — [[I Built a 14K Month SaaS Using Discord]].
@@ -645,6 +645,13 @@ Sub-grouped in wave 10 as the cluster crossed ~10+ entries with the new wave-10 
 - [[9 Things That Make Me 1-8M Year]] — Pat Walls / Starter Story tool roundup at $1.8M/year. **Klaviyo 250-300K list → $4K/mo → $80-120K/mo attributable revenue**. **Loom 5-min-video → $20K-in-one-day Pieter Levels sale**.
 - [[How I Built It 10K Month AI Image Generator]] — Pauline, AICarea + Next Directory: **$10K MRR / 8K users**. Subscription AND one-time payment offered both (lifetime-pricing-thesis case). Different channels per product (Facebook for real estate agents, Twitter for indie devs).
 - [[How I Built It 40K Month iPhone App]] — Steven Krohn, PuffCount (earlier 2024-09 interview, paired with wave-11 source). **Non-coder build stack: 99designs + Upwork Eastern European devs + ThemeForest**. Hard paywall + extensive onboarding = 20-25% conversion lift.
+- [[Faceless From Immigrant to 1M Year]] — Nick Buzz / Baked.design: anonymous Indian-immigrant designer, **$1.2M/year design subscription**. The anonymous/faceless-founder positioning + roast-as-content-marketing.
+- [[How I Built It 20K Month Chrome Extension]] — Sayah / Superpower ChatGPT: **$20-30K MRR / 270K downloads / 150K WAU / $0 marketing**. 2-3 day MVP at ChatGPT launch. 8th platform-extension case study.
+- [[The Underdog From 10 Hr to 1-5M Year]] — Marc Lou Underdog (paired with wave-1 source). 5 years + 30 startups + cockroach apartment in Korea → ShipFast PMF: **$500 in 2 hours → $135K/mo → ~$80K/mo steady**.
+- [[I Turned 150 Into 2M Year]] — Joseph / StealthGPT: **$190K MRR** AI-undetectable text. Bought domain for $150 → reverse-engineered AI detectors. CFTC $400K settlement resilience-arc.
+- [[I Built A 1M SaaS In 87 Days]] — Andre Heckle Jr / ListKit: **$0 → $1M ARR in 87 days → $200K MRR**. Productized-service-first model. 4 co-founders + 40-person team mostly Ukraine/Lebanon at $1-2K/mo.
+- [[He Quit His Job And Makes 10M Year Writing Online]] — Dicky Bush: BlackRock quit → **$10M/year portfolio of writing-skill businesses**. The "writing as meta-skill that unlocks every business" thesis. Naval-retweet inflection point.
+- [[They Make 1-4M Year With AI]] — Blaine + Ramon + Justin / Cast Magic: **$120K MRR / $1.4M/year in 9 months**. AppSumo lifetime deal as brand-launch springboard ($350K + 10K users). Anti-VC framing after Ramon's prior $2.5M trend.io seed.
 
 ## Related
 
@@ -655,7 +662,44 @@ Sub-grouped in wave 10 as the cluster crossed ~10+ entries with the new wave-10 
 
 ---
 
-_Last reviewed: 2026-05-24 (synthesis-review wave 17, 111 sources — 7 added in wave 17 batch ingest). Wave 17 structural moves executed:
+_Last reviewed: 2026-05-24 (synthesis-review wave 18, 118 sources — 7 added in wave 18 batch ingest). Wave 18 structural moves executed:
+
+1. **No new concept pages this wave** — maintaining the discipline from wave 17. Novel mechanics flagged for watch list.
+
+2. **3 existing concept pages reinforced**:
+   - [[Build on Growing Platforms Playbook]] now **8 sources** with Sayah/Chrome Web Store + ChatGPT marketplace.
+   - [[Side-Project Marathon Playbook]] now **31+ sources** with Marc Lou Underdog + Joseph + Nick Buzz + Andre + Dicky Bush + Cast Magic 3 co-founders.
+   - [[Lifetime Deal Launch]] reinforced with Cast Magic's $350K AppSumo launch ($350K + 10K users in single launch event).
+
+3. **AI-as-builder count updated** to **93+/118 sources**.
+
+4. **Sources list extended** with 7 new entries.
+
+5. **Multiple novel mechanics flagged**:
+   - **Anonymous/faceless founder positioning** (Nick Buzz) — distinct from indie-hacker-persona variant.
+   - **Roast-as-content-marketing** (Nick Buzz) — quote-tweet-and-improve for skill-based services.
+   - **Productized-service-first model** (Andre/ListKit) — manual service → cash flow → SaaS productization. Possible concept page at 2nd source.
+   - **AppSumo LTD as brand-launch springboard** (Cast Magic) — 3rd source for this variant.
+   - **CFTC-government-settlement as resilience-arc** (Joseph) — novel rock-bottom variant.
+   - **"Marketing spend < 20% of revenue" rule** (Cast Magic) — profitability discipline data point.
+   - **"Writing as meta-skill that unlocks every business"** (Dicky Bush) — thesis worth flagging.
+   - **"Borrow someone else's audience"** (Dicky Bush) — fastest path to $5-10K/mo skill monetization.
+   - **"Stop learning just-in-case, start learning just-in-time"** (Dicky Bush) — anti-productive-procrastination principle.
+   - **International team at $1-2K/mo full-time** at **4+ sources** (Andre/Ukraine+Lebanon, Steven/Eastern Europe, Ian/Sri Lanka, Joseph/no-pedigree-Twitter-hires). Possible synthesis bullet.
+   - **"Anti-VC after raising VC"** at 3+ sources (Ramon trend.io, Ian Meyer's prior VC startup, multiple others). Reinforces [[Bootstrap Freedom Thesis]].
+   - **"Sell-before-you-build" / pre-sale validation** at multiple sources now (Marc Lou's Australian-lady call, John Rush's manual-delivery, Andre's productized service). Possible concept-page candidate.
+
+Wave 18 watch list for next synthesis-review:
+
+- **Productized-service-first model** at 2+ sources (Andre, adjacent John Rush). Possible concept page at 3rd source.
+- **International team at $1-2K/mo** at 4+ sources. Possible synthesis bullet on "international-team as bootstrap leverage."
+- **AppSumo LTD as brand-launch** at 3+ sources (Mike, Cast Magic, Umberto). Possible synthesis bullet.
+- **Anonymous/faceless founder positioning** (Nick Buzz) — novel single-source. Watch for adjacent.
+- **Writing-as-meta-skill** (Dicky Bush) — novel synthesis bullet candidate.
+- **"Stop learning just-in-case, start learning just-in-time"** (Dicky Bush) — novel principle.
+- **"Marketing spend < 20% of revenue"** rule (Cast Magic). Watch for adjacent profitability-discipline rules.
+
+_Earlier reviewed: 2026-05-24 (synthesis-review wave 17, 111 sources — 7 added in wave 17 batch ingest). Wave 17 structural moves executed:
 
 1. **No new concept pages this wave** — the new mechanics that surfaced are all single-source or already covered by existing pages. Adding them as watch-list items instead of premature concept pages.
 

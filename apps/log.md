@@ -989,3 +989,64 @@ Wave 17 watch list for next synthesis-review:
 - **Sense-of-urgency / fired-from-9-5 forcing function** at 3+ sources. Possible Origin stories bullet.
 
 Commit: wave 17 ingest + synthesis-review wave 17 as a single revertible unit (7 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 18: 7 sources + 3 concept pages reinforced
+
+Processed wave 18 — the next 7 unprocessed transcripts (2024-06-22 → 2024-09-01). After wave 18: **118 sources ingested, ~37 unprocessed remaining**.
+
+Sources added (7):
+
+- [[Faceless From Immigrant to 1M Year]] — Nick Buzz / Baked.design: anonymous Indian-immigrant designer, **$1.2M/year design subscription**. Faceless founder positioning + roast-as-content-marketing.
+- [[How I Built It 20K Month Chrome Extension]] — Sayah / Superpower ChatGPT: **$20-30K MRR / $0 marketing**. 2-3 day MVP at ChatGPT launch.
+- [[The Underdog From 10 Hr to 1-5M Year]] — Marc Lou Underdog (paired with wave-1 source). 5 years + 30 startups + Korea cockroach apartment → ShipFast PMF moment.
+- [[I Turned 150 Into 2M Year]] — Joseph / StealthGPT: **$190K MRR** AI-undetectable text. $150 domain + reverse-engineered AI detectors. CFTC $400K settlement resilience-arc.
+- [[I Built A 1M SaaS In 87 Days]] — Andre Heckle Jr / ListKit: **$0 → $1M ARR in 87 days → $200K MRR**. Productized-service-first model. 4 co-founders + Ukraine/Lebanon team.
+- [[He Quit His Job And Makes 10M Year Writing Online]] — Dicky Bush: BlackRock quit → **$10M/year writing portfolio**. Naval-retweet inflection point. "Writing as meta-skill" thesis.
+- [[They Make 1-4M Year With AI]] — Blaine + Ramon + Justin / Cast Magic: **$120K MRR in 9 months**. AppSumo $350K LTD as brand-launch springboard.
+
+No new concept pages this wave — maintaining wave-17's discipline of not promoting 1-source insights to concept pages.
+
+3 existing concept pages reinforced:
+
+- [[Build on Growing Platforms Playbook]] now **8 sources** with Sayah/Chrome Web Store + ChatGPT marketplace.
+- [[Side-Project Marathon Playbook]] now **31+ sources** with Marc Lou Underdog (5 years + 30 startups) + Joseph (CFTC settlement) + Nick Buzz (12 projects) + Andre + Dicky + Cast Magic.
+- [[Lifetime Deal Launch]] reinforced with Cast Magic's $350K AppSumo brand-launch variant.
+
+AI-as-builder count updated to **93+/118 sources**.
+
+Other notable observations:
+
+- **Productized-service-first model** (Andre/ListKit) — novel concept page candidate at 2+ sources (adjacent to John Rush). Watch for 3rd.
+- **International team at $1-2K/mo** at **4+ sources** now (Andre, Steven, Ian Meyer, Joseph). Possible synthesis bullet.
+- **AppSumo LTD as brand-launch** at 3 sources (Mike, Cast Magic, Umberto). Possible synthesis bullet.
+- **Anti-VC after raising VC** at 3+ sources (Ramon trend.io, Ian Meyer, multiple others).
+- **"Writing as meta-skill"** (Dicky Bush) — novel synthesis bullet candidate.
+- **"Stop learning just-in-case, start learning just-in-time"** (Dicky Bush) — novel principle worth flagging.
+- **Anonymous/faceless founder positioning** (Nick Buzz) — novel variant of audience-as-moat.
+- **Roast-as-content-marketing** (Nick Buzz) — novel content-marketing variant.
+- **CFTC-settlement-as-resilience-arc** (Joseph) — novel rock-bottom variant.
+
+Wave 18 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 18 (118 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 18 (118 sources). Structural moves executed:
+
+1. **No new concept pages this wave** — maintaining the wave-17 discipline.
+2. **3 existing concept pages reinforced**: [[Build on Growing Platforms Playbook]] now 8 sources; [[Side-Project Marathon Playbook]] now 31+ sources; [[Lifetime Deal Launch]] reinforced.
+3. **AI-as-builder count updated** to 93+/118 sources.
+4. **Sources list extended** with 7 new entries.
+5. **Multiple novel mechanics flagged** for next synthesis-review.
+
+Wave 18 watch list for next synthesis-review:
+
+- **Productized-service-first model** at 2+ sources. Possible concept page at 3rd source.
+- **International team at $1-2K/mo** at 4+ sources. Possible synthesis bullet.
+- **AppSumo LTD as brand-launch** at 3 sources. Possible synthesis bullet.
+- **"Writing as meta-skill"** (Dicky Bush) — novel synthesis bullet candidate.
+- **Anonymous/faceless founder positioning** (Nick Buzz). Watch for adjacent.
+- **Roast-as-content-marketing** (Nick Buzz). Watch for adjacent.
+- **"Marketing spend < 20% of revenue" rule** (Cast Magic). Watch for adjacent profitability-discipline rules.
+- **"Borrow someone else's audience"** mechanic (Dicky Bush) at 2+ sources (adjacent Mark/design agency, Lane Wagner). Watch for 3rd.
+
+Commit: wave 18 ingest + synthesis-review wave 18 as a single revertible unit (7 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
