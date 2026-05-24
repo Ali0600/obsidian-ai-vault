@@ -32,6 +32,51 @@ _Pricing models, revenue tiers, freemium vs. paid-only, B2B vs. B2C, ARR/MRR mil
 - **Three-tier subscription with usage anchor** (Starter / Agency / Enterprise) for niche micro-SaaS — Nick's Block to Pin starter at $39/month — [[I Make 16K a Month Even in a Tiny Niche]].
 - **Reddit as a paid-impression substitute.** Roman accumulated 11M Reddit impressions in 4 months — equivalent paid-ad spend would be "hundreds of thousands of dollars." Treating Reddit as a free top-of-funnel allows founders without ad budget to compete at impression scale — [[How I Used Reddit to Build a 34K Month SaaS]].
 
+### Cross-source pricing + unit-economics benchmarks
+
+Sub-grouped post-wave-23 — numerical data points scattered across the corpus consolidated here for quick reference. Each is a canonical benchmark articulated by a single founder but useful across categories. Treat as reference values to anchor pricing/economics decisions, not absolutes.
+
+**Valuation + acquisition:**
+
+- **Multiples of profit, 4-10x range** for small online businesses (Thomas Smale / FE International, $1.1B+ in deals sold). *"Revenue multiples are uncommon. Average small business is 4-10x annual profit."* Really good businesses higher, bad ones unsellable. The canonical valuation reference for the corpus — [[Zero to 1-1B from Flipping Websites]].
+- **Build-to-flip valuation: 2-4x EBITDA** for the bootstrap-app-flip mechanism (Lots, Dominico) — distinct from the higher 4-10x multiple of profit at the M&A-firm scale — [[I Flipped 4 Apps and Made 500000]], [[I Made 1M Flipping Apps]].
+- **Carry: 20% on returns above LP principal** (Alex Pattis / Syndicate). Standard syndicate / SPV-VC carry — [[I Became A Venture Capitalist With Only 1000]].
+- **Personal-holding-company CEO comp: $100-200K salary + 10-50% equity** (Alex Lieberman). Quarterly profit distribution post-PMF — [[The Multipreneur Hes Building A 10M Portfolio of Income Streams]].
+
+**Distribution + conversion:**
+
+- **4% cold-email reply rate for B2B SaaS** (Scott). To get N customers from cold email, send roughly 25N × your close-rate emails. 2-sentence emails outperform paragraph-length — [[He Built A 600-000 One Person Business with video editing]].
+- **$1/subscriber/year newsletter sponsorship benchmark** (Alex Garcia). 10K subs → reasonably charge $1K/ad slot. The corpus also includes higher-end exceptions (Justin Welsh at ~$17/sub/year given specialized B2B audience) — [[I Make 845-601 Writing This Online]], [[The Solopreneur He Makes 1-7M With 0 Employees]].
+- **3:1 CAC:LTV target** for mobile-app paid scaling (Steven Krohn / Mobile App Marketing Playbook). The break-even line for sustainable paid growth — [[The 1M Mobile App Playbook]].
+- **CAC under 30% of first-year revenue** (Mickey / Late). The B2B-SaaS profitability constraint for paid acquisition — [[Zero to 40K With One Marketing Channel]].
+- **Marketing spend < 20% of revenue rule** (Cast Magic / Ramon). Profitability-discipline ceiling on marketing budget — [[They Make 1-4M Year With AI]].
+
+**Onboarding + paywall:**
+
+- **Reverse-trial paywall lift: 0.5% → 8% conversion (16x)** (John Makavoy / Mumigo). When user dismisses paywall, auto-start free trial instead of letting them exit — [[How I Built a 30K Month Mobile App]].
+- **Hard paywall lift: ~20-25% conversion** vs. premium-from-start (Steven Krohn / PuffCount). Force unskippable paywall + extensive onboarding to internalize the problem — [[How I Built It 40K Month iPhone App]].
+- **Download-to-paid: 43% (best-in-corpus)** (Mat / Prayer Lock). Onboarding-length-as-conversion-lever (5min → 15min onboarding 3x'd organic conversion). 10% trial-to-paid is the paid-ads readiness gate — [[I Built a 20K Month Mobile App in 6 Months]].
+- **Trial-to-paid: 13% → 50% post-rebuild** (Eyal+Yali / Prop GPT). 4 months of zero marketing rebuild after diagnosing that 45% download-to-trial + 13% trial-to-paid = product problem, not distribution — [[How We Built It 30K Month Mobile App]].
+
+**Customer research + retention:**
+
+- **Churn 11%/month → 7%/month** via post-churn yes/no email (Dmytro / Screenshot.one). Single-question hypothesis-guided outreach gets ~100% response rate vs ~10% for open-ended — [[How I Built It 12K Month Micro SaaS Screenshot One]].
+- **$500 deposit on fake-demo BEFORE writing code** (Joseph+Teemo / Setter AI). Pre-sale validation benchmark — credit-card swipe is the real validation — [[How We Built a 10K Mo SaaS]].
+
+**Solopreneur economics:**
+
+- **16 clients × $5K/mo = $1M/year solopreneur base** (Brett Williams / Design Joy). Operating cost: $176/month total. 6 hours/day. 29% additional revenue from info products on top of services — [[The 1-8M Solopreneur Playbook]].
+- **$620/month total operating cost for $1.7M/year solopreneur** (Justin Welsh). Kajabi $399 is the single biggest line item. No paid ads ever — [[The Solopreneur He Makes 1-7M With 0 Employees]].
+- **$176/month operating cost for $1.8M/year productized service** (Brett Williams). $100 of which is Shutterstock — [[The 1-8M Solopreneur Playbook]].
+
+**Pricing iteration data:**
+
+- **$449 → $1K → $3K → $5K → $8K/month** progression over years (Brett Williams). Start grossly undercharged for momentum + reps + word-of-mouth — [[The 1-8M Solopreneur Playbook]].
+- **$5 → $7 → $17/month** progression (Dmytro / Screenshot.one). Triple price with no conversion drop = original was too low — [[How I Built It 12K Month Micro SaaS Screenshot One]].
+- **$500 → $3K average → $6-12K packages** progression (Scott / B2B SaaS video). 4-layer niche-down enabled the 10x — [[He Built A 600-000 One Person Business with video editing]].
+- **80/20 affiliate/AdSense for niche YouTubers** (Sherman Hu). Product-review niche + audience trust → higher per-view monetization than ad-only — [[He Makes 125-000 Year As A Niche YouTuber]].
+- **70-80% profit margin AI-ebook brand** (Joe Popolis). ~$3/book GPT-3 cost + ~$200/mo AI subs + retainer proofreader as the entire cost base — [[Meet The Kid Who Made 1M with ChatGPT]].
+
 ## Build stacks & tools
 
 _Frameworks (Next.js, Rails, etc.), backends, payments, auth, hosting. What's chosen and why. **For a full tool-by-tool catalog + stack archetypes, see [[Build Stacks and Tools]].** This section keeps the cross-source pattern observations; that page is the inverse view (what tool → which sources)._
@@ -292,6 +337,7 @@ Standalone tactics, observations, and meta-patterns that haven't (yet) spun off 
 - **VIP white-glove onboarding as retention + iteration source.** Lara's co-founder Rob gives his personal phone number to every customer; calls are recorded and pattern-mined for product fixes. Early users become evangelists. Same mechanic as Joseph's free Super Demos but for paid customers — [[How My App Hit 60K Month in 2 Months]].
 - **Internal referral credits** — Parakeet's compounding growth lever — [[I Made 1.5M from an App Youve Never Heard Of]].
 - **DM-100-per-day-with-paid-promo-opener for influencer acquisition.** George's tactical layer: open every cold DM with *"paid promo for your company?"* + move to phone ASAP + close at **$2-5 CPM** with 20-50% upfront + view-guarantee — [[How I Grew My Mobile App to 17K Per Month]].
+- **Novel public cold-outreach mechanics class.** A coherent **4-source pattern** of *unusual, public, memorable* outreach to specific targets that breaks through the standard cold-DM noise. (1) **Squatter marketing** — Henry+Dylan made videos for Sam Parr / All-In / Ali Abdaal / Will Smith unsolicited, repeatedly, until Calacanis said "I don't know what you want but you're hired"; the public posting forced the market to assume they were already hired. (2) **Custom gift to influencer's family** — Cardinal Mason sent a custom "email marketing is dad" onesie to Chase Dimond's newborn daughter; led directly to a relationship that opened first agency gigs. (3) **Public Twitter tag + screenshot of old artifact** — Danny Miranda tweeted at Gary Vaynerchuk + posted a screenshot of a blog post he'd written about Gary in 2009; Gary followed → public follow-back tweet → audience peer-pressured the booking. (4) **[[Free Work In Public Playbook]]** — Mark/Kazakhstan did unsolicited free redesigns of Wolf + Acquisition.com on X; the work performed three jobs simultaneously (portfolio piece, marketing collateral, brand-association halo). Unifying mechanism: *make the outreach asymmetric, public, and impossible to ignore — let the audience or market apply the closing pressure* — [[They Built A 2M Business To Fund Their Dreams]], [[I Made 2-3M Writing Like a 5th Grader]], [[How To Build A 100M Podcast Empire]], [[Teen From Kazakhstan Makes 1M Year Online]].
 
 #### Founder / operating tactics
 
@@ -322,6 +368,15 @@ War, depression, ethics crisis, or external collapse forcing a new direction.
 - **College "existential crisis" → solo travel → viral TikTok → SF startup job → product co-founder** — Nicole — [[My Two Apps Make 150K a Month Each]].
 - **Lost-content-sites-to-AI-Overviews pivot.** Jackie's foodie blog and other content sites were obliterated by Google's late-2023 algo update. The pivot wasn't "different product" — it was "different distribution model" (productized SaaS + daily YouTube) — [[I Make 250K a Month From 13 Businesses]].
 - **Ethics-crisis pivot.** Mat built an adult-content AI app to completion in January 2025, then felt "disgusted and disappointed" with himself → pivoted entirely into the Christian space to reconnect with his faith → 3 months of Christian apps nobody wanted → Prayer Lock. The crisis was internal rather than external — [[I Built a 20K Month Mobile App in 6 Months]].
+### Health / mortality crisis as career-forcing function
+
+Sub-grouped post-wave-23 as a coherent 6-source cluster emerged: personal physical health events (own diagnosis, family-member death, addiction, debilitating injury, panic attack) that compress the founder's time horizon and break them out of a default-path career. Distinct from "Crisis-driven pivots" (which captures war, depression, ethics, external collapse) — this cluster is specifically about confronting personal mortality or physical breakdown.
+
+- **Cancer diagnosis mid-product-grind.** David Park got a thyroid cancer diagnosis right as Jenny AI was hitting $50-80K MRR. Surgery happened on a fever-rescheduled emergency timeline. The post-surgery shopping-around-for-acquirers moment crystallized that he was running out of life-time, not just runway. He ultimately declined to sell → kept building → $1M → $3M ARR in 6 months — [[The Underdog From His Parents Basement to 25M]].
+- **Father's stroke at 19 as time-horizon compression.** Alex Lieberman's father died of a stroke at 46 the week before his junior year of college, "in perfect health, like me." That single event guided the next 8 years and shaped why he built Morning Brew + later the personal-holding-company model — *"every day could be our last and we really should spend our time in a way that aligns with our values"* — [[The Multipreneur Hes Building A 10M Portfolio of Income Streams]].
+- **Paralysis at 19 → 7-year arc to $100M.** Ryan Chen was paralyzed at 19. 7-year arc through years 1-5 hardest before Neuro (functional gum + mints) clicked. Daniel Lubetzky's trademark-lawsuit rescue was the inflection. The physical-mortality experience produced unusually high tolerance for years-long uncertainty — [[The Underdog From Life Changing Accident to 100M Year]].
+- **Recovery-philosophy as founder-philosophy.** Tim Stoddard's "make it till midnight" framing — built directly out of addiction recovery practice and now applied across Stazzy + Recovery Local + Copyblogger. The recovery-mindset is the operating-system, not just an origin detail — [[I Make 5M Year With 3 Businesses]].
+- **Panic attack on all fours as quit-tech trigger.** Justin Welsh: 10 consecutive years of high-stress tech (VP Sales at ZocDoc, scaling 0→$50M ARR) → massive panic attack December 16, 2018 — fingers numb, hallucinating, on all fours screaming. EMTs told him he wasn't dying. *"That was the end of my career in tech."* Built a $1.7M solopreneur business after — [[The Solopreneur He Makes 1-7M With 0 Employees]].
 - **Athletic-injury → recovery practice → app.** Nick Sweeney was a Division 1 cross-country skier; career-ending injury, couldn't walk for 10 months, doctor said he'd never walk normally again. Started breath work in desperation → walked again in 3 months, training full-time in 6 → became a breath-work coach helping people reverse chronic conditions → Coherence as the scaling mechanism — [[Our Mobile App Made 85K in 8 Months]].
 
 ### Corporate / VC refugees → indie product
@@ -386,6 +441,8 @@ Meta-observations that surface across many founders' stories regardless of categ
 - **5-15+ years of failed startups before the winner.** Now 4+ sources at this pattern strength: Lewis (15-20 failed tools), Gil (15 years, 6-7 failed startups), Anton (15 years, 6-7 failed startups), Loic (5 years building one unused SaaS). Marc Lou + Jordan implicit. **The pattern: the winner emerges from a portfolio of failures, not a single high-conviction bet.** The lessons accumulate; the survivors pay for everything — [[I Shipped My App in 12 Hours and Now It Makes 15K Month]], [[How I Built It 30K Month Micro-SaaS Subscribr Breakdown]], [[How He Makes 250K Per Month From a Simple App Letterly Breakdown]], [[My Apps Failed Until I Discovered This Playbook 35K Month Apps]].
 - **Non-native-English-speaker founders using AI as bridge.** Roman dictates Reddit posts to ChatGPT voice → polish; Nevo's open-source content is largely AI-assisted English. The bridge is now invisible at the consumer level — [[How I Used Reddit to Build a 34K Month SaaS]], [[How I Built It 17K Month Open Source SaaS]].
 - **Anti-pattern: no breakthrough narrative.** Marc Lou's "how I work" feature has no founding-moment — just routine + ship-rate philosophy. Demonstrates that some founders simply iterate for years until the routine itself is the answer — [[How I Work 77K Month Solopreneur]].
+- **"Move back to parents' house" as runway-extension during the build.** Now **4+ sources**: Sherman Hu (NYC software engineer → moved home to slash expenses, $300 first-year YouTube earnings + no kill-rate), David Park (Jenny AI grind from parents' bedroom, asked mom for Chipotle money), Adam Liddle (50+ apps from mom's basement out of $200K debt), Jack Frics (dropped out of college, McDonald's quit, built apps from mom's basement to $10K/mo). The family-funded runway lowers the kill-rate floor on long-arc builds — [[He Makes 125-000 Year As A Niche YouTuber]], [[The Underdog From His Parents Basement to 25M]], [[The Underdog From 200K in Debt to 1M App Maker]], [[I Built a 10K Month App from My Moms Basement]].
+- **Acquisition-as-second-business path (ETA).** Now **3+ sources**: Carl Hughes (after Draft.dev hit PMF + ran without him during 1-month paternity leave → existential question → talked to 50-100 founders → narrowed to 3-4 → closed on 1), John Rush (bought Unicorn Platform for ~$1M as his bootstrap entry after 10 VC years), Thomas Smale (the M&A firm itself — emerged from selling courses + books + then the buyers asking him to sell their businesses). The pattern: post-PMF founders don't always launch a new product — sometimes they buy one. Adjacent to [[Personal Holding Company]] (the holdco can fill via acquisition rather than building) — [[He Built A 2-5M Year Business In 2 Years]], [[I Make 250K Month From 20 Apps]], [[Zero to 1-1B from Flipping Websites]].
 
 ## Failed pivots before traction
 
@@ -697,7 +754,17 @@ Sub-grouped in wave 10 as the cluster crossed ~10+ entries with the new wave-10 
 
 ---
 
-_Post-wave-23 synthesis-review: 3 overdue concept pages promoted (2026-05-24):_
+_Post-wave-23 synthesis-review (round 2): 5 structural moves executed (2026-05-24):_
+
+A second post-wave-23 review pass executed Move-1/Move-3 structural additions that had accumulated on the watch list. Each pattern was at the 3-6+ source threshold; none warranted a concept page but all warranted explicit synthesis structure:
+
+1. **New h3 sub-section under Origin stories: "Health / mortality crisis as career-forcing function"** — 6 sources (David Park cancer, Alex Lieberman father's stroke, Ryan Chen paralysis, Tim Stoddard recovery, Justin Welsh panic attack, Nick Sweeney athletic injury). Nick Sweeney's bullet remains in Crisis-driven pivots (athletic-injury frame) but also extends the new cluster.
+2. **New bullet under Recurring shapes: "Move back to parents' house as runway-extension"** — 4 sources (Sherman Hu, David Park, Adam Liddle, Jack Frics).
+3. **New bullet under Recurring shapes: "Acquisition-as-second-business path (ETA)"** — 3 sources (Carl Hughes, John Rush, Thomas Smale).
+4. **New consolidated bullet under Growth tactics → Distribution + acquisition tactics: "Novel public cold-outreach mechanics class"** — 4 sources (Henry+Dylan squatter marketing, Cardinal Mason custom onesie, Danny Miranda public Twitter tag, Mark/Kazakhstan free-work-in-public). Unifying mechanism: asymmetric + public + impossible-to-ignore.
+5. **New h3 sub-section under Monetization patterns: "Cross-source pricing + unit-economics benchmarks"** — consolidated ~20 numerical data points scattered through the corpus (valuation multiples, CAC:LTV ratios, conversion lifts, pricing-iteration progressions, solopreneur operating costs).
+
+_Post-wave-23 synthesis-review (round 1): 3 overdue concept pages promoted (2026-05-24):_
 
 After wave 23 closed the apps backlog at 152 sources, executed the 3 overdue concept-page promotions that had been queued through wave-17 through wave-22:
 

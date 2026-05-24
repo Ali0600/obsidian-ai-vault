@@ -1330,6 +1330,32 @@ Carryover watch list for next synthesis-review (now smaller):
 
 Commit: 3 concept-page promotions as a single revertible unit (3 new concept files + synthesis page update + index update + this log entry).
 
+## [2026-05-24] lint | synthesis-review: 5 Move-1/Move-3 structural additions
+
+Executed the next batch of overdue structural moves from the post-wave-23 watch list. Each pattern was at the 3-6+ source threshold but didn't warrant a concept-page promotion (those were done in the previous step) — these are h3-sub-grouping additions and consolidated bullets that crystallize patterns directly inside the synthesis page.
+
+5 moves executed:
+
+1. **New h3 sub-section under Origin stories: "Health / mortality crisis as career-forcing function"** (between Crisis-driven pivots and Corporate / VC refugees). 6 sources: David Park (cancer), Alex Lieberman (father's stroke at 19), Ryan Chen (paralysis at 19), Tim Stoddard (addiction recovery), Justin Welsh (panic attack on all fours), Nick Sweeney (athletic injury). Distinct from Crisis-driven pivots (which covers war / depression / ethics / external collapse) — this is specifically personal-mortality / health-event triggers.
+
+2. **New bullet under Recurring shapes: "Move back to parents' house as runway-extension"** — 4 sources (Sherman Hu, David Park, Adam Liddle, Jack Frics). Family-funded runway lowers the kill-rate floor on long-arc builds.
+
+3. **New bullet under Recurring shapes: "Acquisition-as-second-business path (ETA)"** — 3 sources (Carl Hughes, John Rush, Thomas Smale). Post-PMF founders don't always launch new — sometimes they buy. Adjacent to [[Personal Holding Company]].
+
+4. **New consolidated bullet under Growth tactics → Other tactics → Distribution + acquisition tactics: "Novel public cold-outreach mechanics class"** — 4 sources articulating a coherent class (squatter marketing, custom-onesie-for-influencer's-baby, public Twitter tag with old artifact, free-work-in-public). Unifying mechanism: asymmetric + public + impossible-to-ignore outreach that breaks through cold-DM noise.
+
+5. **New h3 sub-section under Monetization patterns: "Cross-source pricing + unit-economics benchmarks"** — consolidated ~20 numerical data points that were scattered across the corpus into one quick-reference cluster organized by category (valuation + acquisition / distribution + conversion / onboarding + paywall / customer research + retention / solopreneur economics / pricing iteration). Includes: 4-10x multiples of profit, $1/sub/year newsletter sponsorship, 4% B2B-SaaS cold-email reply rate, 3:1 CAC:LTV target, 43% download-to-paid (Prayer Lock), reverse-trial paywall 16x lift, $176/mo $1.8M-business operating cost, $5-$7-$17 and $449-$8K pricing iteration data, etc.
+
+Added a "Post-wave-23 synthesis-review (round 2)" block to the synthesis page footer documenting all 5 moves above the existing round-1 block (the 3 concept-page promotions).
+
+Remaining watch-list items after this pass (smaller-scale, can wait):
+
+- "Industrial UGC system" at 4+ sources — still on watch. Possible concept page or future synthesis bullet.
+- Marketing channels section at ~12+ channels may eventually need restructuring.
+- Possible h3 sub-grouping in Monetization patterns (currently a flat ~30-bullet list at the top) — but the new "Cross-source pricing benchmarks" sub-section is the lightest-touch version of that restructuring.
+
+Commit: 5 Move-1/Move-3 structural additions as a single revertible unit (synthesis page additions + footer block + this log entry).
+
 
 
 
