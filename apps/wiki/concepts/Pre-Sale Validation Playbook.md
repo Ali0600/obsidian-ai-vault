@@ -1,4 +1,4 @@
-*Gil's playbook for **collecting payment from real customers BEFORE building any product**. Subscribr: **made $20K in 2-3 days via a 50-license lifetime pre-sale, then had 60 days to actually build and ship the product** — backed by a money-back guarantee that pressured Gil to deliver. The thesis: **standard "would you pay?" feedback is dangerous because it lets you think you have validation when you don't. The only real validation is a credit card swipe.** Distinct from [[Pre-Launch Waitlist Playbook]] (waitlist signups, not payment) and [[Content-First Validation Playbook]] (viral content engagement, not payment).*
+*Multi-source playbook for **collecting payment from real customers BEFORE building any product**. **Gil / Subscribr** made $20K in 2-3 days via a 50-license lifetime pre-sale to his audience. **Joseph + Teemo / Setter AI** made $500 deposit-payments via a fake-demo + warm-domain + B2B-Calendly mechanism with zero existing audience. The unifying thesis: **standard "would you pay?" feedback is dangerous because it lets you think you have validation when you don't. The only real validation is a credit card swipe.** Distinct from [[Pre-Launch Waitlist Playbook]] (waitlist signups, not payment) and [[Content-First Validation Playbook]] (viral content engagement, not payment).*
 
 # Pre-Sale Validation Playbook
 
@@ -159,15 +159,84 @@ For Subscribr: script-writing was a **massive bottleneck** for YouTube creators.
 - **Pre-sale:** build your own audience over months, then convert via pre-sale.
 - **Trade-off:** Partnership is faster but dilutive. Pre-sale is slower but keeps 100% equity.
 
+## The Setter AI variant: fake-demo + warm-domain + deposit framework (no-audience required)
+
+Gil's playbook requires an existing audience. Joseph + Teemo's variant from [[How We Built a 10K Mo SaaS]] doesn't — it manufactures the validation event from cold SEO traffic.
+
+### When this variant applies
+
+- You don't have an existing audience.
+- Your ICP can be reached via Google search for specific niche keywords.
+- Your product is high-ticket B2B (typically $500+/month) — the validation event needs to be a real-money sales call.
+
+### The Setter AI tactical execution
+
+#### Use a "warm" previously-indexed domain
+
+Don't start with a brand-new domain (Google indexing takes weeks). Use a domain from a prior business that's **already been indexed**. New page on warm domain gets indexed in 24 hours via Google Search Console's "request indexing" button.
+
+#### One H1 keyword
+
+Pick **one specific keyword with real search volume + low difficulty** (Ahrefs filter). Setter AI used "cold call automation" — moderate search volume, no difficulty. That's the entire H1.
+
+#### Fake demo on the landing page
+
+Generate a fake demo using **ElevenLabs (11 Labs)** or similar AI-voice/AI-video tools. Setter AI's fake AI-caller demo sounded production-grade even though the product didn't exist.
+
+#### Calendly link as the only CTA
+
+No "buy now" button. **One button: "Book a demo."** All inbound funnels into 1-on-1 sales calls.
+
+#### The deposit framework
+
+> *"Don't say 'please pay for my non-existing solution.' The better way is: deliver as much value as you can on the call and give them a 100% refundable deposit offer — say $500. It's a one-time payment that you take, the buyer gets full access once it launches. Add urgency: 'this secures you a spot in the first launch.'"*
+
+The mechanics:
+
+- **$500 minimum** (high-ticket — small deposits don't validate willingness-to-pay).
+- **100% refundable** — removes purchase risk for the buyer.
+- **Urgency framing** — "spot in first launch" creates FOMO + scarcity.
+- **The refund is the discipline lever** — you must ship in the promised window or refund.
+
+### Setter AI's result
+
+First Stripe payment of **$500 came BEFORE writing a single line of code**. A company with a billion-dollar revenue booked a call. **$500 from cold SEO traffic via fake demo was the validation event.**
+
+### Why the variant works
+
+| Mechanism | What it does |
+|---|---|
+| Warm domain | Google indexes within 24 hours |
+| Niche keyword | Buyers actively searching for the solution land on your page |
+| Fake demo | Communicates value better than text/copy |
+| Calendly | Forces qualified buyers into sales calls |
+| Deposit framework | Validates willingness-to-pay with real money |
+| Refundable | Removes purchase risk |
+| Urgency | Creates FOMO without lying about timelines |
+
+The stack: **cold SEO traffic + fake demo + 1-on-1 sales call + refundable deposit** = validation event in days, not months.
+
+## Choosing between the variants
+
+| You have | Use this variant |
+|---|---|
+| Existing audience (email list, X, YouTube) | Gil's pre-sale-to-audience variant |
+| No audience but a B2B-niche searchable on Google | Setter AI's fake-demo + warm-domain variant |
+| No audience + consumer audience that doesn't search Google | [[Distribution Partnership Playbook]] (Hassam) — trade equity for partner's distribution |
+| No audience + want to validate with viral content | [[Content-First Validation Playbook]] (Push School / Glow Up / Coherence) |
+
 ## Closing principle
 
-> *"You cannot fall in love with your idea without validating it by doing some sort of pre-sale, validating that people are willing to pay for it."*
+> *"You cannot fall in love with your idea without validating it by doing some sort of pre-sale, validating that people are willing to pay for it."* — Gil
 
-> *"Focus on generating profit from your business. There are many decisions you could make as money starts to come in that could creep into your profit — hiring expensive agencies, going off in a completely different product direction. Focus on profit, and everything else will be good."*
+> *"The only way to validate is when buyers swipe their credit card. Nothing validates your idea more than someone swiping their credit card."* — Teemo / Setter AI
+
+> *"Charge early. Don't be afraid to charge — because charging creates urgency and commitment, not only from you but also from your customer. Go high-ticket. Sell to rich people. They pay better."* — Teemo / Setter AI
 
 ## Sources
 
 - [[How I Built It 30K Month Micro-SaaS Subscribr Breakdown]] — Gil / Subscribr: the full 4-step pre-sale playbook + the $20K-before-the-product-was-built case study.
+- [[How We Built a 10K Mo SaaS]] — Joseph + Teemo / Setter AI: the fake-demo + warm-domain + deposit framework variant for B2B founders without existing audiences.
 
 ## Related
 

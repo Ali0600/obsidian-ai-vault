@@ -480,3 +480,65 @@ Other notable observations from wave 9:
 Synthesis-review **deferred** — structural pass last happened in wave 7. With ~100 backlog transcripts remaining and several cross-source patterns crystallizing (validated-but-better, vibe-coding-without-coding, simplicity-as-moat all approaching strong concept-page candidacy), the next synthesis-review will likely land 1-2 waves from now.
 
 Commit: wave 9 ingest as a single revertible unit (6 source pages + 2 new concept pages + 2 existing concept pages extended + synthesis light integration + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 10: 7 sources + 4 concept pages
+
+Processed wave 10 — the next 7 unprocessed transcripts (2025-09-24 → 2025-10-14). All 7 had transcripts (no empties this wave). Backlog after wave 10: ~93 unprocessed transcripts remaining.
+
+Sources added (7):
+
+- [[Teen From Kazakhstan Makes 1M Year Online]] — Mark, design agency: 19yo Kazakhstani founder, **$80K/month in 10 months at Silicon Valley scale**. Free-redesigns-on-X playbook. Doubling every 2 months ($10K → $20K → $40K → $80K).
+- [[I Built a 100K Month AI App]] — Dustin, Magi: aggregator of all major LLMs (ChatGPT + Claude + Gemini + image/video) under one subscription. **$100K/month, $1M+ lifetime**. Built in 8 weeks on Bubble + launched into 100K-email-subscriber list from 10 years of blogging.
+- [[My App Failed Then I Changed One Thing and Made 80K]] — Praneeth, Rabbit Holes AI / Canvas Mode: quit $250K software engineering job. Subscription V1 failed → pivoted to **BYOK + one-time-purchase desktop app → $80K in 6 months**.
+- [[I Built a 1M SaaS Using YouTube]] — Vasco, Arvo: AI-powered SEO tool, **$70K MRR, ~$1M/yr, 600+ paying clients at $99-$700/mo entirely from YouTube**. Multi-channel + Upwork-creator + multi-language strategy.
+- [[My Two Apps Made 30M]] — Will Cannon, UpLead + Signaturely: bootstrap, **$30M+ across 2 SaaS**, ~20 failed businesses prior. The cleanest articulation of "validated but better" + the 1-2-star-review-as-differentiation insight + cold-email-to-$1M-ARR script.
+- [[How We Built a 10K Mo SaaS]] — Joseph + Teemo, Setter AI: Bangkok co-founders, **$10K MRR with 38 high-ticket B2B customers ($500-$5K/mo)**. **$500 deposit collected via fake-demo + warm-domain BEFORE writing a line of code**.
+- [[This App Replaced My 9-5 150K Year]] — Chris, Wish List: **6-year side-project marathon** while in university + full-time job → $150K/yr quit-job income. 1.1M registered users, 4K paying, 99% margins.
+
+Concept pages spun off (4 — densest concept-page wave yet):
+
+- **2 wave-10 direct spin-offs**:
+  - [[Free Work In Public Playbook]] — Mark primary. Free unsolicited high-quality work for trending brands → posted on X → goes viral → inbound bookings. Distinct from [[Free Tools Marketing Playbook]] (engineering-as-marketing for SaaS) — this is design/service-as-marketing for agencies.
+  - [[YouTube Channels Playbook]] — Vasco primary. Build multiple YouTube channels under your brand + hire Upwork-found creators to populate them + 3-bucket content strategy + multi-language expansion + paid infeed ads on stagnated videos. Distinct from [[YouTube Creator Partnership Playbook]] (Loic = partner with existing creators) and [[YouTube Search Playbook]] (Ben/Jackie = treat YouTube as a search engine).
+
+- **2 long-awaited cross-source meta-concepts** (on the watch list since wave 7):
+  - [[Validated But Better Thesis]] — cross-source meta-concept across **11+ founders**. The dominant anti-novelty stance on this channel: don't invent — find a validated market + execute simpler/better/for a different audience. Anton is the strongest articulator; Will Cannon adds the "1-2-star reviews as differentiation map" insight. Holds in tension with George's "Gotcha Moment" novelty thesis.
+  - [[Audience As Moat Thesis]] — cross-source meta-concept across **7+ founders**. In a world where AI makes building cheap + AI-generated content is everywhere, the only durable moat is a real audience. Dustin's 100K-email-list + Vasco's YouTube + Mark's X + Lara's LinkedIn + Rob's X + Lewis's Twitter + Lots's Christian-email-list + Loic's creator-network — all articulate the same insight from different platform vantage points.
+
+Concept pages extended:
+
+- [[Pre-Sale Validation Playbook]] now at **2 sources** with Joseph + Teemo's Setter AI fake-demo + warm-domain + deposit-framework variant for B2B founders without existing audiences. Cleanly distinguishes from Gil's pre-sale-to-audience variant.
+
+Other notable observations from wave 10:
+
+- **The synthesis-review structural pass triggered** the spin-off of two long-awaited cross-source meta-concepts (Validated But Better, Audience As Moat). Both had been on the watch list since wave 7; the wave 10 ingestion finally pushed the source counts past the spin-off threshold (Validated But Better → 11+ sources, Audience As Moat → 7+ sources).
+- **AI-as-builder count** updated to 48+/62 sources. Adding Bubble + Xano to the explicit no-code-coding tool list.
+- **Full-time-job + nights-and-weekends pattern** now at **5+ sources** (Lewis, Max, Dominico, Chris, Praneeth — though Praneeth quit before scaling). Possible standalone concept page next review.
+- **"Solve a problem you have in your own hobby/life"** now at 8+ sources (Ethan, Steve, Bo, Mat, Pri, Nick Sweeney, Chris, John Makavoy). Strong origin-story meta-pattern.
+- **Praneeth's BYOK + one-time-purchase pricing pivot** is the cleanest pricing-failure-to-success story on this channel. Worth tracking as a pricing-model bullet for AI apps targeting power-user audiences.
+- **Will Cannon's cold-email script + 1-2-star-review-as-differentiation-source** are both novel tactical insights — added to the Validated But Better Thesis concept page.
+
+Wave 10 also triggered the **synthesis-review structural pass** (logged separately below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 10 (62 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 10 (62 sources). Structural moves executed:
+
+1. **4 new concept pages added to Named frameworks** — [[Free Work In Public Playbook]], [[YouTube Channels Playbook]], [[Validated But Better Thesis]] (11+ sources cross-source meta-concept), [[Audience As Moat Thesis]] (7+ sources cross-source meta-concept). The latter two were on the watch list from waves 7-9.
+2. **1 existing concept page extended**: [[Pre-Sale Validation Playbook]] now 2 sources with the Setter AI fake-demo + warm-domain + deposit-framework variant.
+3. **AI-as-builder count updated** to 48+/62 sources.
+4. **Lessons → "On the audience / distribution objection" cluster sub-grouped** into 4 sub-categories: general thesis + platform-specific + email-list + pricing-validation + data-over-vibes. This was on the watch list from wave 5 — finally executed.
+5. **Sources list extended** with 7 new entries.
+
+Wave 10 watch list for next synthesis-review:
+
+- **"Simplicity as moat / UX-as-multiplier"** at 5+ sources from wave 8 — has not yet been spun off as a standalone concept page. Strong candidate.
+- **Full-time-job + nights-and-weekends pattern** now at 5+ sources (Lewis + Max + Dominico + Chris + Praneeth). Possible Lessons cluster or concept page.
+- **"Solve a problem you have in your own hobby/life"** now at 8+ sources. Could become a synthesis bullet promoting the origin pattern to first-class status.
+- **Vibe-coding-without-coding-background** at 4+ sources (Sam + George + Hassam + Dustin). Watch for 5th.
+- **Non-native-English-speaker founder using AI as bridge** still at 2 sources (Roman, Nevo).
+- **Cold-email playbook** (Will Cannon's specific script + framing) is novel single-source but immediately actionable.
+- **1-2-star-review-as-differentiation-source** (Will Cannon) is novel and worth a synthesis-tactics bullet on the next review.
+- **Hackathon-as-distribution** (Connor / RevenueCat Shipathon) still at 1 source.
+
+Commit: wave 10 ingest + synthesis-review wave 10 as a single revertible unit (7 source pages + 4 new concept pages + 1 existing concept page extended + synthesis structural pass + index + this log entry).

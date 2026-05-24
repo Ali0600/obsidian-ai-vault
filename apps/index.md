@@ -42,7 +42,11 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[App Cloning Playbook]] — synthesized cloning playbook across 9+ sources. Six sub-variants: 1:1 clone + niche/geography/demographic switch (David), clone UI/UX + improve engine (Julian/Mat), copy onboarding patterns (Ethan/George/Max/Hassam/Connor), inspired-by-but-different (Maddox), clone from Acquire.com listing (Adrian), clone the use-case when the giant exits (Dennis). Most aggressive operationalization of "validated but better." (9 sources)
 - [[Streamer Collab Playbook]] — Kletchi's "pay micro-streamers in adjacent niches ~$120/video to demo your app inside their reactor-format content" playbook. One $120 collab → 2M views → tens of thousands in revenue (16,000× ROI). Distinct from every other influencer playbook. Show-don't-tell native integration for young-male audiences. (1 source)
 - [[ASO Playbook]] — John Makavoy's 3-step App Store Optimization playbook + localization keyword multiplier + reverse-trial paywall (0.5% → 8% conversion). Drove 5.2M+ downloads at $0 marketing spend for Mumigo. $0-CPI distribution wedge for utility apps with search-driven discovery. (1 source)
-- [[Build Stacks and Tools]] — cross-source reference: 10 stack archetypes + comprehensive tool catalog by category (AI coding / no-code / frontend / backend / hosting / LLM APIs / payments / analytics / email / marketing / creator pipeline / productivity / compliance / distribution). Inverse view of the synthesis page's Build stacks & tools and Marketing tools sections. (55 sources)
+- [[Free Work In Public Playbook]] — Mark's playbook for service businesses: do free unsolicited high-quality work for trending brands on X, take inbound bookings. Free redesigns of Wolf + Acquisition.com went viral → 10-16 cold bookings per viral post. $80K/mo design agency in 10 months at age 19. (1 source)
+- [[YouTube Channels Playbook]] — Vasco's "own multiple YouTube channels + hire Upwork-found creators to populate them" playbook for B2B SaaS. 3-bucket content strategy + multi-language expansion + paid infeed ads on stagnated organic videos. $70K MRR, ~$1M/yr for Arvo, 100% from YouTube. Distinct from [[YouTube Creator Partnership Playbook]] (partner with existing creators). (1 source)
+- [[Validated But Better Thesis]] — cross-source meta-concept across 11+ founders. Don't invent something completely new — find a validated market + execute simpler/better/for a different audience. The dominant anti-novelty stance on this channel. Anton (Letterly $250K/mo) is strongest articulator; Will Cannon ($30M across 2 SaaS) adds the "1-2-star reviews as differentiation map" insight. Holds in tension with George's "Gotcha Moment" novelty thesis. (11+ sources)
+- [[Audience As Moat Thesis]] — cross-source meta-concept across 7+ founders. In a world where AI makes building cheap, the only durable moat is a real audience. Dustin's 100K-email-list-from-blog + Vasco's YouTube + Mark's X + Lara's LinkedIn + Rob's X + Lewis's Twitter + Lots's Christian-email-list + Loic's creator-network. Audience is the multiplier on every launch. (7+ sources)
+- [[Build Stacks and Tools]] — cross-source reference: 10 stack archetypes + comprehensive tool catalog by category (AI coding / no-code / frontend / backend / hosting / LLM APIs / payments / analytics / email / marketing / creator pipeline / productivity / compliance / distribution). Inverse view of the synthesis page's Build stacks & tools and Marketing tools sections. (62 sources)
 
 ## Sources
 
@@ -101,10 +105,17 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[I Made 1M Flipping Apps]] — Dominico / SubGen + 6 micro-SaaS: Italian founder, $1M+ cumulative from build-validate-sell while working corporate 9-5 (1 source)
 - [[I Found a Business for Sale and Rebuilt It Into 20K Month]] — Adrian / Scrape Creators: found $30K MRR scraping API on Acquire.com, copied it, built to $20K MRR + 80% margins (1 source)
 - [[I Rebuilt a 1B App and Now Make 14K Month]] — Dennis / Yaphone: built Skype replacement in a weekend after Microsoft Skype shutdown; first sales in minutes (1 source)
+- [[Teen From Kazakhstan Makes 1M Year Online]] — Mark / design agency: 19yo Kazakhstani founder, $80K/month in 10 months via free unsolicited redesigns of trending brands going viral on X (1 source)
+- [[I Built a 100K Month AI App]] — Dustin / Magi: AI aggregator across all major LLMs, $100K/month + $1M+ lifetime. Built in 8 weeks on Bubble, launched into 100K-email-subscriber list from 10 years of blogging (1 source)
+- [[My App Failed Then I Changed One Thing and Made 80K]] — Praneeth / Rabbit Holes AI: quit $250K job. Subscription V1 failed → pivoted to BYOK + one-time-purchase desktop app → $80K in 6 months (1 source)
+- [[I Built a 1M SaaS Using YouTube]] — Vasco / Arvo: AI-powered SEO tool, $70K MRR + ~$1M/yr, 100% from YouTube via multi-channel + Upwork-creator playbook (1 source)
+- [[My Two Apps Made 30M]] — Will Cannon / UpLead + Signaturely: bootstrap, $30M+ across 2 SaaS, ~20 failed businesses prior. The cleanest "validated but better" + cold-email-to-$1M-ARR case study (1 source)
+- [[How We Built a 10K Mo SaaS]] — Joseph + Teemo / Setter AI: Bangkok co-founders, $10K MRR with 38 high-ticket B2B customers. $500 deposit collected via fake-demo + warm-domain BEFORE writing code (1 source)
+- [[This App Replaced My 9-5 150K Year]] — Chris / Wish List: 6-year side-project marathon while in university + full-time job → $150K/year quit-job income, 1.1M registered users (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (55 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (62 sources)
 
 ---
 
