@@ -1250,5 +1250,59 @@ Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 22 (144 sources)
 
 Commit: wave 22 ingest + synthesis-review wave 22 as a single revertible unit (7 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
 
+## [2026-05-24] ingest | batch wave 23: 8 sources (FINAL — backlog cleared)
+
+Processed 8 transcripts → 8 source pages. **Wave 23 clears the apps/ backlog** — 1 known-empty transcript (`xeUhKuJbeWQ`) and 1 unreadable cooking transcript remain unprocessable. Wave 23 lens: **2023 Pat Walls archive** — heavy on solopreneur + creator + productized-service + acquisition + physical-product variants.
+
+Source pages written:
+
+- [[Zero to 1-1B from Flipping Websites]] — Thomas Smale / FE International: $100 domain flips → $1.1B+ M&A deals sold. Stumbled into M&A via book/course buyers.
+- [[The Solopreneur He Makes 1-7M With 0 Employees]] — Justin Welsh: $1.7M solopreneur, panic-attack-on-all-fours quit-tech origin. Discovery → trust → expertise → offer funnel.
+- [[I Make 11M Year Selling One Product]] — Oliver Brocato / Tabs Chocolate: $11M/year sex-chocolate brand. Competitor-virality pre-validation + 60+ creator industrial UGC.
+- [[He Turned 500 Into 10M]] — Karthik / Greek House portfolio: $10M+ across 4 niche merch brands. Overnight Amazon shifts + Salesforce day job × 2.5 years. License-as-moat (300 college licenses).
+- [[How To Build A 100M Podcast Empire]] — Danny Miranda Podcast: 359 episodes / 3 per week × 2.5 years. Public Twitter mechanic to land Gary Vaynerchuk.
+- [[I Make 845-601 Writing This Online]] — Alex Garcia / Marketing Examined + 4 more: 5 newsletters / 150-160K subs / ~$845K/year. 50 threads in 50 days breakout.
+- [[He Makes 125-000 Year As A Niche YouTuber]] — Sherman Hu: NYC niche YouTuber, $125K/year (80% affiliate / 20% AdSense). Apple Watch Ultra viral via speed.
+- [[He Built A 600-000 One Person Business with video editing]] — Scott: productized B2B SaaS video service, $600K/year. 4-layer niche-down ladder + package pricing 10x lever.
+
+**No new concept pages this wave** — maintaining wave-17 through wave-22 discipline. Existing concept pages reinforced:
+
+- [[Productized Service Model]] — Scott (B2B SaaS video) reinforces. Now **9+ sources** for the model.
+- [[Side-Project Marathon Playbook]] — Karthik (overnight Amazon shifts), Danny Miranda (3 eps/week × 2.5 years), Sherman Hu (2 yrs to first 1K subs), Alex Garcia (50-day Twitter streak). Now **40+ sources**.
+- [[Audience As Moat Thesis]] — Justin Welsh (100K newsletter subs), Alex Garcia (150K+ across 5 newsletters). Now **17+ sources**.
+- [[Tweet-as-Launch Playbook]] — Alex Garcia (50 threads in 50 days), Danny Miranda (public Twitter tag mechanic).
+- [[Bootstrap Freedom Thesis]] — Sherman (quit six-figures for $125K lifestyle), Justin Welsh (panic-attack-quit-tech). Now **15+ sources**.
+
+Updated `apps/wiki/synthesis/Indie App Founders.md` — AI-as-builder count unchanged at **98+/152** (wave 23 is pre-AI-tools 2023 archive; denominator grew but no numerator additions). Sources list extended with 8 new entries. Wave-23 footer with definitive "backlog cleared" status + extensive watch list.
+
+Wave 23 watch list for next synthesis-review:
+
+- **3 overdue concept-page promotions still queued** ([[Personal Holding Company]] 6+ sources, [[Productized Service Model]] now 9+ sources, [[Customer Research Flywheel]] 5+ sources).
+- **"Industrial UGC system"** at 4+ sources — possible concept page or synthesis bullet.
+- **"Near-death event as career-forcing function"** at 6+ sources — synthesis bullet promotion warranted.
+- **"Move back into parents' house" runway extension** at 4+ sources.
+- **"Acquisition-as-business-path / ETA"** at 3+ sources.
+- **"Novel cold-outreach class"** at 4+ sources (squatter marketing + custom onesie + free-work-in-public + public Twitter tag).
+- **Multiple novel benchmarks for a "Pricing + Benchmarks" sub-section**: 4-10x multiples, $1/sub/year, 4% cold-email B2B SaaS, etc.
+
+**STATUS: APPS BACKLOG NOW CLEARED.** 152 source pages from 155 transcripts. The corpus is now coherent enough that the next session should focus on **synthesis-review with the 3 overdue concept-page promotions** rather than more ingestion.
+
+Wave 23 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 23 (152 sources — backlog cleared)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 23 (152 sources). Structural moves executed:
+
+1. **No new concept pages this wave** — but **3 overdue concept-page promotions are now definitively warranted for next synthesis-review** ([[Personal Holding Company]], [[Productized Service Model]] at 9+ sources, [[Customer Research Flywheel]]).
+2. **5+ existing concept pages reinforced**: Productized Service Model (9+), Side-Project Marathon (40+), Audience As Moat (17+), Tweet-as-Launch, Bootstrap Freedom (15+).
+3. **AI-as-builder count unchanged at 98+/152** — wave 23 is 2023 pre-AI-tools archive.
+4. **Sources list extended** with 8 new entries.
+5. **Multiple novel mechanics flagged**, including 4-source "industrial UGC system" pattern, 6-source "near-death career-forcing function" pattern, and a coherent "novel benchmarks" cluster (4-10x multiples, $1/sub/year, 4% cold-email reply, etc.).
+
+**STATUS: APPS BACKLOG NOW CLEARED.** Next session should pivot from ingestion → synthesis-review promotions.
+
+Commit: wave 23 ingest + synthesis-review wave 23 as a single revertible unit (8 source pages + 5+ concept pages reinforced + synthesis structural pass + index + this log entry). **Marks the end of the initial apps-domain ingestion campaign — 152 source pages, 4+ months of Starter Story content fully cataloged.**
+
+
 
 

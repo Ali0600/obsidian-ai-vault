@@ -205,10 +205,18 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[Hes Launching A New 1M Business Every Month]] — Hunter Hammonds / Assembly: 4 creator-led B2B businesses in 4 months, each $1M+ ARR. Product-audience fit + DAM framework (1 source)
 - [[Meet The Kid Who Made 1M with ChatGPT]] — Joe Popolis: 20yo AI-ebook brand, $390K profit / $930K offer. Pinterest-ads → landing-page funnel (1 source)
 - [[I Made 2-3M Writing Like a 5th Grader]] — Cardinal Mason: 21yo dropout → $2.3M from copywriting + email agency + Copy MBA. Onesie-cold-outreach + recurring-retainer thesis (1 source)
+- [[Zero to 1-1B from Flipping Websites]] — Thomas Smale / FE International: $100 domain flips → $1.1B+ in M&A deals sold. "Good businesses = evergreen + repeat + growing" valuation framework (1 source)
+- [[The Solopreneur He Makes 1-7M With 0 Employees]] — Justin Welsh: $1.7M solopreneur, $620/mo total cost, panic-attack quit-tech. Discovery → trust → expertise → offer content funnel (1 source)
+- [[I Make 11M Year Selling One Product]] — Oliver Brocato / Tabs Chocolate: $11M sex-chocolate brand. Competitor-virality as pre-validation + industrial UGC system (1 source)
+- [[He Turned 500 Into 10M]] — Karthik / Greek House portfolio: $10M+ across 4 niche-merch brands. Licensing-as-moat + overnight Amazon shifts side-project (1 source)
+- [[How To Build A 100M Podcast Empire]] — Danny Miranda Podcast: 359 episodes / 3 per week × 2.5 years. Public Twitter tag mechanic for Gary Vaynerchuk (1 source)
+- [[I Make 845-601 Writing This Online]] — Alex Garcia / Marketing Examined + 4 more: 5 newsletters, 150-160K subs, $845K/yr. 50 threads in 50 days breakout (1 source)
+- [[He Makes 125-000 Year As A Niche YouTuber]] — Sherman Hu: $125K/yr (80% affiliate / 20% AdSense). Apple Watch Ultra viral. Move-back-home runway extension (1 source)
+- [[He Built A 600-000 One Person Business with video editing]] — Scott: productized animated video service for B2B SaaS, $600K/yr. 4-layer niche-down ladder (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (144 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (152 sources)
 
 ---
 
