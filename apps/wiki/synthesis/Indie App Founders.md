@@ -1251,7 +1251,7 @@ Wave 12 watch list for next synthesis-review:
 - **Hacker News breakout** for technical/nerdy products (Nico, Jonathan, Nevo) — 3+ sources. Possible Marketing channels bullet promotion.
 - **Bootstrap-as-freedom thesis** (Nico, Lots, Dominico, Pieter Levels, Marc Lou, Florin Pop) — recurring framing that bootstrap means freedom to serve small markets profitably. Concept-page candidate at 5+ sources.
 - **Indie-hacker / no-VC persona positioning** (Nico's "no VC money, just a tiny company" in the footer) as differentiator — same playbook as Pieter Levels, Marc Lou, Florin Pop. Worth flagging in synthesis under Audience as moat or Marketing.
-- **"Find the gap" playbook articulations** are now multiple (Abhishek, Samuel, Thomas, Adrian, David) — App Cloning Playbook is one of the strongest cross-source concept pages on the vault.
+- **"Find the gap" playbook articulations** are now multiple (Abhishek, Samuel, Thomas, Adrian, David) — [[App Cloning Playbook]] is one of the strongest cross-source concept pages on the vault.
 - **Husband-and-wife co-founder team** (Mark + Julia / Papermark) — first instance on the channel. Watch for adjacent couple-cofounder cases.
 - **Tweet-as-launch** (Mark + Julia, Mark/design agency, Loic, Rob Hallum, Marc Lou) — 5+ sources. Strong Marketing channels candidate for explicit bullet.
 

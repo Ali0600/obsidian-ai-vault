@@ -106,7 +106,7 @@ The realistic timeline framing:
 - **Strong [[Side-Project Marathon Playbook]] reinforcement** — book → t-shirts → crypto YouTube → many failures before learning code → success.
 - **Reinforces "Solve a problem you have in your own life + would you pay for it" filter** at 16+ sources.
 - **ChipFast** as a referenced boilerplate (Marc Lou's product) — worth flagging in [[Build Stacks and Tools]] cross-pollination.
-- **Mom's basement** = sub-pattern of Bootstrap Freedom Thesis with minimum overhead.
+- **Mom's basement** = sub-pattern of [[Bootstrap Freedom Thesis]] with minimum overhead.
 
 ## Sources
 

@@ -71,4 +71,5 @@ Built first apps as a college sophomore during what she called an "existential c
 
 ## Related
 
+- [[Industrial UGC System]] — primary case study; Nicole's 400-500M monthly views + creator-training course is the most-systematized version in the corpus.
 - [[Indie App Founders]] — feeds Build stacks, Marketing channels, Marketing tools, Growth tactics, Origin stories, Failed pivots, Lessons sections.

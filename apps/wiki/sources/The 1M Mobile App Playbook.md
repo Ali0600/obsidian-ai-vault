@@ -179,6 +179,7 @@ For PuffCount + Posted, Steven uses:
 
 - [[Starter Story]] — channel
 - [[Mobile App Marketing Playbook]] — primary case study
+- [[Industrial UGC System]] — Steven productized this model into Posted (creators submit for free; pay only for approved)
 - [[Mobile UGC Spark Ads Playbook]] — adjacent paid-amplification variant
 - [[YouTube Creator Partnership Playbook]] — adjacent creator-partnership variant
 - [[Indie App Founders]] — synthesis

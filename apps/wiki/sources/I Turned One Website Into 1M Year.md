@@ -59,7 +59,7 @@ The boring-niche-positioning insight:
 
 > *"No one wants to get good at taking care of their pool. They just want to swim in the pool. **So I just want to get them from 'your pool's disgusting' to 'your pool's clear and safe' in no time. That's my entire goal. This is not a hobby business — I can't do an hour-long podcast where we're riffing about pool care. No one's going to listen. I have to be short, punchy, entertaining. That's the thing I've had to do this whole time.**"*
 
-The mechanism: **boring-niche customers want fast outcomes, not deep engagement**. Different content discipline vs. enthusiast-niche content. Adjacent to Boring Niche Thesis founders (Bo / Savvy Nomad, Thomas / Packager).
+The mechanism: **boring-niche customers want fast outcomes, not deep engagement**. Different content discipline vs. enthusiast-niche content. Adjacent to [[Boring Niche Thesis]] founders (Bo / Savvy Nomad, Thomas / Packager).
 
 ## "Pick a niche based on what you're least interested in"
 

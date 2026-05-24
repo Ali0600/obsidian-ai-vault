@@ -117,7 +117,7 @@ Reinforces [[Audience As Moat Thesis]] at 15+ sources.
 - **Novel "DAM framework" (Mon/Tue/Wed cognitive batching)** — scheduling artifact.
 - **Reinforces 6-month sabbatical-as-recharge** — adjacent to Paul Millerd + multiple.
 - **Reinforces "pay-it-forward decade" network mechanic** — adjacent to Alex Pattis + multiple.
-- **Reinforces "biggest regret: no audience"** — Audience As Moat Thesis source #15+.
+- **Reinforces "biggest regret: no audience"** — [[Audience As Moat Thesis]] source #15+.
 
 ## Sources
 
@@ -126,6 +126,8 @@ Reinforces [[Audience As Moat Thesis]] at 15+ sources.
 ## Related
 
 - [[Starter Story]] — channel
-- [[Portfolio of Income Streams]] — multipreneur thesis CROSSES PROMOTION THRESHOLD
+- [[Personal Holding Company]] — pure-holdco variant; product-audience fit + DAM framework; 4 creator-led B2B businesses in 4 months at $1M+ ARR each
+- [[Productized Service Model]] — Assembly's launch primitive; "productized service ≠ freelancing in disguise" warning
+- [[Portfolio of Income Streams]] — multipreneur thesis adjacent
 - [[Influencer-for-Equity]] — creator-as-partner adjacent
 - [[Indie App Founders]] — synthesis

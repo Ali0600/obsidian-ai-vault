@@ -46,7 +46,7 @@ Erikas's competitive analysis:
 
 > *"The thing I noticed about the Shopify app developers is that there's solo developers / indie hackers — and I thought they lack great user experience. All of their apps are kind of technical and complex for regular users. **The other type was VC-backed or huge corporations. The user experience was great. But the problem about them was that they actually move pretty slow. If there's a feature lacking, it would take months or maybe even a year to launch.**"*
 
-The structural gap: **bootstrapped designers can win by combining solo-dev velocity + VC-app UX quality**. Erikas explicitly positioned in this gap. Reinforces [[Simplicity As Moat Thesis]] (incumbent slowness) + Validated But Better Thesis (incumbent feature gaps).
+The structural gap: **bootstrapped designers can win by combining solo-dev velocity + VC-app UX quality**. Erikas explicitly positioned in this gap. Reinforces [[Simplicity As Moat Thesis]] (incumbent slowness) + [[Validated But Better Thesis]] (incumbent feature gaps).
 
 ## The reviews-as-growth-flywheel mechanic
 

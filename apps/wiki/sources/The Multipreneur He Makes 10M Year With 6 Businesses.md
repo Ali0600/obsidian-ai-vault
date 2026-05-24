@@ -126,6 +126,7 @@ Same insight as Dmytro's "don't outsource your decision" + Blake Anderson's "abs
 ## Related
 
 - [[Starter Story]] — channel
+- [[Personal Holding Company]] — Greg coined the "multipreneur" term; creator-multipreneur variant of the holdco model
 - [[Portfolio of Income Streams]] — multipreneur variant
 - [[Bootstrap Freedom Thesis]] — post-WeWork anti-VC variant
 - [[Reddit Distribution Playbook]] — adjacent (redditlist + gummysearch tools)

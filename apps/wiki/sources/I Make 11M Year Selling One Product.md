@@ -80,6 +80,7 @@ Adjacent to multiple "compound daily, don't expect overnight" framings.
 ## Related
 
 - [[Starter Story]] — channel
+- [[Industrial UGC System]] — 60+ in-house creators × thousands of reposter accounts; the cleanest "UGC factory as entire distribution engine" articulation
 - [[App Cloning Playbook]] — adjacent
 - [[Validated But Better Thesis]] — adjacent
 - [[Indie App Founders]] — synthesis

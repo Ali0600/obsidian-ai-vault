@@ -1377,6 +1377,40 @@ Updated synthesis page Related section + index Concepts section.
 
 Commit: Monetization h3 restructure + Industrial UGC System concept page + index + this log entry as a single revertible unit.
 
+## [2026-05-24] lint | apps domain — Pass 2 (Linking) fixes
+
+Ran a full lint pass over apps (152 sources / 52 concepts / 1 entity / 1 synthesis). Findings:
+- Pass 1 structural: 0 orphans, 1 hub-page-by-design (synthesis page).
+- Pass 2 linking: 13 missing back-links from newly-promoted concept pages to source pages + 6 prose wikilink gaps.
+- Pass 3 content: 0 unhandled contradictions, 0 obvious stale claims.
+- Pass 4 growth: 5 evidence-gap source candidates (failure-only sources, post-exit stories, lifestyle-business long-term outcomes, B2B negotiation tactics, acquisition deal terms) — logged as wishlist, not for action.
+- Pass 5 synthesis: 3 cross-page connection gaps + 3 open questions — deferred.
+
+User approved Pass 2 fixes only. Executed:
+
+**13 back-links from newly-promoted concept pages to source pages** — pattern was: source pages were written before the concept page existed, so they never linked back. Closing the deferred-promotion linking debt.
+
+- [[Industrial UGC System]] now linked from: My Two Apps Make 150K a Month Each (Nicole), He Made 10M with 3 iPhone Apps (Blake Anderson), The 1M Mobile App Playbook (Steven Krohn), I Make 11M Year Selling One Product (Oliver Brocato). Inbound count 2 → 6.
+- [[Personal Holding Company]] now linked from: The Multipreneur He Makes 10M Year With 6 Businesses (Greg), I Make 5M Year With 3 Businesses (Tim), I Make 2-4M Year With 6 YouTube Channels (Charlie), I Quit My 250K Job To Become an Author (Paul), The Multipreneur Hes Building A 10M Portfolio of Income Streams (Alex L), Hes Launching A New 1M Business Every Month (Hunter). Inbound count 3 → 9.
+- [[Customer Research Flywheel]] now linked from: The Underdog From His Parents Basement to 25M (David Park), How I Built It 12K Month Micro SaaS Screenshot One (Dmytro), I Built A 1M AI App No Code (David Brusser). Inbound count 3 → 7.
+
+**6 prose wikilink fixes** — converted bare concept-name mentions in source/synthesis prose to proper wikilinks:
+
+- `Hes Launching A New 1M Business Every Month.md:120` — "Audience As Moat Thesis" → [[Audience As Moat Thesis]].
+- `My Apps Make 4-5M Year With 0 Marketing.md:49` — "Validated But Better Thesis" → [[Validated But Better Thesis]].
+- `Indie App Founders.md:1254` — "App Cloning Playbook" → [[App Cloning Playbook]].
+- `I Make 15K Month With 2 AI Apps.md:81` — "Bootstrap Freedom Thesis" → [[Bootstrap Freedom Thesis]].
+- `I Built a 10K Month App from My Moms Basement.md:109` — "Bootstrap Freedom Thesis" → [[Bootstrap Freedom Thesis]].
+- `I Turned One Website Into 1M Year.md:62` — "Boring Niche Thesis" → [[Boring Niche Thesis]].
+
+Skipped: "Lifetime Deal Launch playbook" in section heading of `My App Made 120K in 24 Hours.md:43` — already has a proper wikilink on the line immediately below; the header phrase is fine as-is.
+
+Deferred (Pass 5 synthesis findings — not approved this turn): 3 cross-page connection additions ([[Customer Research Flywheel]] ↔ [[Pre-Sale Validation Playbook]], [[Industrial UGC System]] ↔ [[Influencer Marketing for Indie Apps]], [[Personal Holding Company]] ↔ [[Portfolio of Income Streams]] reverse link).
+
+Also deferred (Pass 4 wishlist): 5 evidence-gap source candidates for future ingest.
+
+Commit: 13 back-links + 6 prose wikilinks as a single revertible unit (15 source/synthesis files touched + this log entry).
+
 
 
 

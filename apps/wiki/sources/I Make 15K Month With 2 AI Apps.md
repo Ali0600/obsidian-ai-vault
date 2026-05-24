@@ -78,7 +78,7 @@ The closing principle:
 
 > *"I'm in a better mood. I'm happier overall. I'm more patient with my girlfriend. This gives me the mental clarity to focus on what's important on the business. **I think that's why the business is doing better — because I am feeling better. For me, that's more important — to optimize for life, not for revenue.**"*
 
-The lifestyle-first framing. Adjacent to Ian Meyer's "design business around life" + Bootstrap Freedom Thesis Variant A.
+The lifestyle-first framing. Adjacent to Ian Meyer's "design business around life" + [[Bootstrap Freedom Thesis]] Variant A.
 
 ## Build stack
 

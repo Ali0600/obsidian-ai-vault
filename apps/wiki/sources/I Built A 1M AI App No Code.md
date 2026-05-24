@@ -109,6 +109,7 @@ The mechanism: **trade free consulting for product-research interviews**. Reinfo
 ## Related
 
 - [[Starter Story]] — channel
+- [[Customer Research Flywheel]] — David Brusser's "customers emailed me Excel files → I require a call" mechanic; trade free consulting for product-research interviews
 - [[Bootstrap Freedom Thesis]] — adjacent
 - [[Build on Growing Platforms Playbook]] — Excel ecosystem variant
 - [[Reddit Distribution Playbook]] — adjacent

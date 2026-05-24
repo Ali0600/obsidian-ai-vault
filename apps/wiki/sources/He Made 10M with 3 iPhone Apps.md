@@ -118,6 +118,7 @@ The mechanism: **founder isolation as a strategic discipline**. Most advice is w
 
 - [[Starter Story]] — channel
 - [[Mobile App Marketing Playbook]] — primary case study
+- [[Industrial UGC System]] — Blake's "$100 creator spend → $80K MRR overnight" case study
 - [[Portfolio of Income Streams]] — 3-app portfolio
 - [[Validated But Better Thesis]] — adjacent (physical-product-validated-niche)
 - [[Indie App Founders]] — synthesis

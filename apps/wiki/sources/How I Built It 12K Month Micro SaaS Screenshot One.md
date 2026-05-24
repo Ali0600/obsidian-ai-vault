@@ -113,6 +113,7 @@ Same insight as Blake Anderson's "abstract yourself from social media advice" + 
 ## Related
 
 - [[Starter Story]] — channel
+- [[Customer Research Flywheel]] — Dmytro's post-churn yes/no email mechanic took churn from 11% → 7%
 - [[Validated But Better Thesis]] — adjacent
 - [[Build on Growing Platforms Playbook]] — workflow-platform variant
 - [[Simplicity As Moat Thesis]] — API product

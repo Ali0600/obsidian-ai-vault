@@ -89,6 +89,7 @@ Reinforces the wave-16 source page's deeper-dive on David Park's TikTok-as-distr
 
 - [[Starter Story]] — channel
 - [[The 10M AI SaaS Playbook]] — same founder, wave-16 deeper dive
+- [[Customer Research Flywheel]] — David's "ask why dislike not why like" is among the cleanest articulations of the inverted-framing mechanic
 - [[Side-Project Marathon Playbook]] — decade-of-failing variant
 - [[Bootstrap Freedom Thesis]] — declined-acquisition variant
 - [[Indie App Founders]] — synthesis

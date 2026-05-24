@@ -106,6 +106,7 @@ The mechanism: **deliberate idle-time is a writing input, not an antagonist of p
 ## Related
 
 - [[Starter Story]] — channel
+- [[Personal Holding Company]] — creator-multipreneur variant; "remove money from the work that matters" thesis
 - [[Bootstrap Freedom Thesis]] — adjacent
 - [[Side-Project Marathon Playbook]] — adjacent
 - [[Portfolio of Income Streams]] — adjacent

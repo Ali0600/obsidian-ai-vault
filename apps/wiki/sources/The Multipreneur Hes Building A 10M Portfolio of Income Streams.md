@@ -106,6 +106,8 @@ Adjacent to Ryan Chen (paralysis at 19), David Park (cancer diagnosis), Tim Stod
 ## Related
 
 - [[Starter Story]] — channel
-- [[Portfolio of Income Streams]] — multipreneur thesis now ready for concept-page promotion
+- [[Personal Holding Company]] — pure-holdco variant; Alex's articulation is among the cleanest in the corpus ("CEO of none, chairman of all"); the "you are a product" multipreneur-risk framing
+- [[Productized Service Model]] — Story Arb is a productized B2B ghostwriting service
+- [[Portfolio of Income Streams]] — multipreneur thesis adjacent
 - [[Tweet-as-Launch Playbook]] — adjacent
 - [[Indie App Founders]] — synthesis

@@ -101,6 +101,7 @@ Reinforces multiple "ship fast" insights across the corpus (Dawson's 5-hour MVP,
 ## Related
 
 - [[Starter Story]] — channel
+- [[Personal Holding Company]] — creator-multipreneur variant; YouTube audience as funnel into Paired staffing-as-a-service
 - [[Portfolio of Income Streams]] — multipreneur thesis variant
 - [[Build on Growing Platforms Playbook]] — YouTube variant
 - [[Indie App Founders]] — synthesis

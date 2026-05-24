@@ -127,6 +127,7 @@ Adjacent to Lane Wagner's "Claude as business coach for focus" + multiple founde
 ## Related
 
 - [[Starter Story]] — channel
+- [[Personal Holding Company]] — creator-multipreneur variant; recovery-philosophy-as-founder-philosophy
 - [[Portfolio of Income Streams]] — multipreneur variant
 - [[The Multipreneur He Makes 10M Year With 6 Businesses]] — paired multipreneur framework (Greg Eisenberg)
 - [[Indie App Founders]] — synthesis
