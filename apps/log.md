@@ -661,3 +661,80 @@ Wave 12 watch list for next synthesis-review:
 New tools surfaced in wave 12 (add to [[Build Stacks and Tools]] next pass): V0.dev (Anish — "biggest unlock in last 6 months"), Outrank.so (Samuel — SEO content automation), F5bot (Anish — Reddit keyword alerts), Map of Reddit (Anish — subreddit discovery), Bentop (Thomas — email + marketing automation), Coolify (Thomas — VPS deployment manager), Ferno (Thomas — customer support), RunPod (Nico — GPU rentals), Fal.ai (Nico — text-to-video API), Trigger.dev (Papermark — background jobs), PlanetScale (Papermark — Postgres hosting), Laravel (Abhishek — PHP framework).
 
 Commit: wave 12 ingest + synthesis-review wave 12 as a single revertible unit (7 source pages + 3 new concept pages + 3 existing concept pages extended + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 13: 7 sources + 2 concept pages + synthesis-review
+
+Processed wave 13 — the next 7 unprocessed transcripts (2025-06-18 → 2025-07-24). The empty 2025-12-07 xeUhKuJbeWQ file is still empty so skipped (will continue to flag as unprocessed). After wave 13: **83 sources ingested, ~72 unprocessed remaining**.
+
+Sources added (7):
+
+- [[My Side Project Makes 15K Month Quit My 9-5]] — Ben Boz / Tech Lockdown: software developer, **$15K MRR / 1,300 paying customers / 20K mailing list / 2M+ organic visitors over 2 years**. Adult internet-blocking VPN. Multiple failed side projects → Tech Lockdown clicked → laid off in 2023 → doubled down → 5×'d revenue. "Don't go full-time until customer acquisition is solved."
+- [[I Make 40K Month With This One Website]] — Angus Chang / Bank Statement Converter: Hong Kong solo, **$40K MRR / 99% margins / 5 years**. Single-purpose PDF→CSV tool. **The most explicit anti-social-media + anti-VC articulation on the channel**. Pulled paid ads → revealed organic compounding underneath.
+- [[How I Used Reddit to Hit 17K MRR With Zero Audience]] — Diego / App Alchemy: **$17K MRR in 4 months purely off Reddit with <100 X followers**. Cleanest 5-step Reddit playbook + Reddit-Ads-UI-as-free-subreddit-discovery sub-tactic + complementary-product-linking sub-tactic.
+- [[How I Built A 1M Business in 117 Days]] — Yasser / Chatbase: bootstrap, **$6.8M ARR in 2.5 years, launched to 16 Twitter followers**. The most extreme audience-as-moat counter-example. 3 viral-tweet mechanics (familiar UI + <20-sec aha + amplifier-account tagging).
+- [[This App Makes 25000 Month]] — Lucas Herman / Stage Timer: German solopreneur + wife, **$25K MRR / 4,400 customers / 80-90% margins / 5 years**. Single-purpose countdown timer. Dropbox-style logo-on-every-shared-link PLG mechanic = 33% of traffic.
+- [[How I Built It 15K Month Mobile App]] — Sebastian / Habit Kit: German solo, Flutter habit tracker, **$15K MRR / 300K+ downloads**. Novel "quit → retreat → quit again" marathon variant. ASO playbook with first-success-moment review prompt + Apple Search Ads as ranking-signal-not-direct-ROI.
+- [[I Make 100K Year From 2 AI Side Projects]] — Ramsree / SuperMeme + Question.ai: India, **2 AI side projects at $100K combined ARR while keeping full-time job, ~1-2 hours/week each**. The cleanest "deliberate don't-quit" articulation. Forward-AI-bet thesis (2nd source after Yasser).
+
+Concept pages spun off (2):
+
+- [[Bootstrap Freedom Thesis]] — cross-source meta-concept across **8+ founders** (Angus + Ramsree + Nico + Lots + Dominico + Marc Lou + Florin Pop + Ben Boz). Was on wave-12 watch list. Codifies 4 structural freedoms (small markets / own time horizon / lifestyle / no team management) + 4 bearable constraints + 3 motivational variants (lifestyle / cash / scale). Distinct from [[Audience As Moat Thesis]] (about distribution) and [[Build-to-Flip Playbook]] (about exit strategy).
+- [[Tweet-as-Launch Playbook]] — cross-source meta-concept across **6+ founders** (Yasser + Mark+Julia + Mark/design agency + Loic + Rob Hallum + Marc Lou). Was on wave-12 watch list. Yasser's 3-mechanic breakdown is the cleanest articulation: familiar interface anchoring + <20-second aha demo + tagging amplifier accounts that benefit from sharing. Plus the Papermark intent-tweet-then-MVP variant.
+
+Concept pages extended (3):
+
+- [[Reddit Distribution Playbook]] now **6 sources** with Diego (5-step playbook + Reddit-Ads-UI-as-free-discovery-tool sub-tactic + complementary-product-linking), Ben (put-value-in-post-body + reference-deeper-resource-at-bottom), Lucas (no-pricing single-Reddit-post validation variant). Densest distribution concept page after [[Build Stacks and Tools]].
+- [[Audience As Moat Thesis]] extended with the **wave-12/13 zero-audience counter-cluster** (Yasser/16-followers + Diego/<100 + Lucas + Angus). Each substitutes a different mechanism for audience-as-moat: tweet-as-launch / Reddit / PLG / SEO. **Thesis becomes**: "either invest in an audience OR invest in a substitute distribution mechanism that compounds."
+- [[Side-Project Marathon Playbook]] now **11+ sources** with Ben Boz (3 explicit failures + "didn't have a logo until a few hundred customers"), Sebastian (novel "quit → retreat → quit again" second-quit variant), Angus (4 career phases + the 2-year-suffering-curve articulation).
+
+Other notable observations from wave 13:
+
+- **"Solve a problem you have in your own life" now at 12+ sources** with Ben, Angus, Ramsree, Lucas, Sebastian, Diego all reinforcing. Promoted to first-class synthesis bullet in wave 12 — wave 13 continues the trend.
+- **Husband-and-wife co-founder team** now at **2 sources** (Mark+Julia/Papermark, Lucas+wife/Stage Timer). Watch list item from wave 12 — now has its 2nd source. Watch for 3rd.
+- **Forward-AI-bet thesis** ("build for AI capabilities just over the horizon") now at **2 sources** (Yasser, Ramsree). Worth flagging.
+- **PLG / self-serve no-sales** model recurring across Yasser, Angus, Lucas, Diego — possible synthesis bullet next review.
+- **Niching down as the unlock** explicitly articulated by Lucas (video-production niche) + Diego (vibe-coding) + Ramsree ("manual tasks AI can substitute") — adds to wave 12's articulators.
+- **The "AI-friendly tech stack as a build-speed lever" insight** (Diego: older + more-used libraries = better AI completions) is a novel framing worth flagging.
+- **AI-as-builder count** updated to **66+/83 sources**.
+
+Wave 13 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 13 (83 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 13 (83 sources). Structural moves executed:
+
+1. **2 new concept pages added to Named frameworks**: [[Bootstrap Freedom Thesis]] (8+ sources, watch-list since wave 12), [[Tweet-as-Launch Playbook]] (6+ sources, watch-list since wave 12).
+2. **3 existing concept pages extended**: [[Reddit Distribution Playbook]] now 6 sources; [[Audience As Moat Thesis]] extended with wave-12/13 zero-audience counter-cluster (Yasser + Diego + Lucas + Angus); [[Side-Project Marathon Playbook]] now 11+ sources.
+3. **AI-as-builder count updated** to 66+/83 sources.
+4. **Sources list extended** with 7 new entries.
+5. **Cross-pattern reinforcement**: "Solve a problem you have in your own life" now at 12+ sources; "Husband-and-wife co-founder team" at 2; "Forward-AI-bet thesis" at 2; "PLG / self-serve no-sales" recurring across 4+ wave-13 sources.
+
+Wave 13 watch list for next synthesis-review:
+
+- **"PLG / self-serve no-sales" pricing model** at 4+ sources from wave 13 alone. Possible synthesis bullet or concept page next review.
+- **Forward-AI-bet thesis** at 2+ sources (Yasser, Ramsree). Watch for 3rd.
+- **Husband-and-wife co-founder team** at 2+ sources. Watch for adjacent.
+- **Frame-every-release-as-a-launch** sub-tactic (Yasser) — novel virality sustenance pattern.
+- **"AI-friendly tech stack as a build-speed lever"** (Diego) — older + more-used libraries = better AI completions. Worth flagging.
+- **First-success-moment review prompt** (Sebastian) — high-leverage ASO micro-tactic worth surfacing.
+- **Apple Search Ads as ranking signal** (Sebastian) — novel paid-ads framing (not direct ROI).
+- **"Niche-keyword SEO + YouTube tutorial"** (Lucas) — long-tail content marketing distinct from Bhanu's free-tools approach.
+- **"Anti-paid-ads pivot revealed organic"** diagnostic (Angus) — pull paid ads to reveal whether organic is working.
+- **"Deliberate don't-quit" lifestyle-business pattern** (Ramsree) — strengthens [[Bootstrap Freedom Thesis]] Variant A. Watch for additional explicit articulators.
+
+New tools surfaced in wave 13 (add to [[Build Stacks and Tools]] next pass):
+- **Map of Reddit** (already added in wave 12).
+- **Astro** (Sebastian — App Store keyword research).
+- **App Figures** (Sebastian — app analytics + ASO + keyword research).
+- **Brevo** (Angus — transactional emails, formerly Sendinblue).
+- **Postmark** (Lucas — "email sending platform made for solopreneurs").
+- **Airtable as CRM** (Lucas — non-obvious tool reuse pattern).
+- **Chakra UI** + **Antesign** (Diego — UI component libraries for fast AI-friendly prototyping).
+- **Typedream** (Ramsree — no-code landing pages for fast SEO iteration).
+- **Plausible Analytics** (Ben — reinforces existing entry).
+- **SvelteKit** (Ben — frontend framework, alternative to Next.js).
+- **Sublime Text + Sublime Merge** (Lucas — non-Cursor AI coding via copy-paste).
+- **Mintlify** (Yasser — documentation).
+- **Dub** (Yasser — affiliates / link management; already in existing stacks).
+
+Commit: wave 13 ingest + synthesis-review wave 13 as a single revertible unit (7 source pages + 2 new concept pages + 3 existing concept pages extended + synthesis structural pass + index + this log entry).

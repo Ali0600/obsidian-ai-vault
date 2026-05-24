@@ -136,6 +136,53 @@ The capital cost is low. The time cost is high. The asset is permanent.
 
 So the thesis isn't universal. But for **founders building over multi-year horizons with multiple product launches**, the audience-as-moat thesis is the dominant strategic mode.
 
+## The wave-13 zero-audience counter-examples ($15K-$6.8M ARR without audience)
+
+Wave-12 + wave-13 surfaced **four founders making $15K-$6.8M ARR with effectively zero audience**, all in 2024-2025. They deserve consolidation as a counter-cluster:
+
+### Yasser / Chatbase (the most extreme)
+
+**16 Twitter followers + 3 lifetime tweets** when launched. Hit $1M ARR in 117 days. Now $6.8M ARR.
+
+> *"I launched Chatbase 2.5 years ago as a solopreneur to my 16 followers on Twitter and it went viral."*
+
+But: Yasser's launch tweet was *structurally* designed for viral lift — see [[Tweet-as-Launch Playbook]]. The amplifier-account-tagging mechanic effectively borrowed amplification from infrastructure companies (Langchain, Pinecone) that were themselves in audience-build mode.
+
+### Diego / App Alchemy
+
+**<100 X followers, no YouTube, no Instagram presence.** $17K MRR in 4 months entirely via Reddit. *"I built a 17K MR SaaS with less than 100 followers on X."*
+
+But: Diego's distribution was Reddit, which doesn't reward audience-build — it rewards post-by-post engagement. **Reddit substitutes for audience-as-moat in some niches.**
+
+### Lucas / Stage Timer
+
+**Single Reddit post in a niche subreddit (58 upvotes) was the entire launch.** No build-in-public. $25K MRR, 4,400 paying customers, 5 years.
+
+But: Lucas's growth is 50% Google organic + 33% word-of-mouth (Dropbox-style logo-on-every-shared-link). **Product-led growth substitutes for audience-as-moat in viral-product niches.**
+
+### Angus / Bank Statement Converter
+
+**Explicitly anti-social-media.** *"Don't make a Facebook, Instagram, and Twitter page for your business. I see a lot of people do this and I think it's a waste of time."* $40K MRR, 99% margins.
+
+But: Angus's growth is 100% Google organic on a long-tail search-driven keyword. **SEO substitutes for audience-as-moat in search-intent niches.**
+
+### The pattern across the counter-examples
+
+The four wave-12/13 zero-audience founders converge on a structural principle: **audience-as-moat isn't the only path — but each alternative requires a substitute mechanic**:
+
+| Founder | Substitute mechanism |
+|---|---|
+| Yasser | Tweet-as-launch (amplifier-tagging) |
+| Diego | Reddit (post-by-post engagement) |
+| Lucas | Product-led-growth (logo-on-every-shared-link) |
+| Angus | Long-tail Google SEO |
+
+The unified insight: **audience-as-moat is one mechanism for "free distribution at launch + compounding distribution later." Alternative mechanisms (PLG, SEO, Reddit, viral-tweet-design) can produce the same effect for some product categories.**
+
+The thesis becomes:
+
+> *"Either invest in an audience or invest in a substitute distribution mechanism that compounds. Founders without either are stuck cold-starting every launch."*
+
 ## The "audience helps directly + indirectly" nuance (Sebastian's variant)
 
 Sebastian Georgu's case study deserves its own discussion because it complicates the strict thesis.
@@ -209,6 +256,10 @@ Pat Walls's framing throughout the channel:
 - [[I Flipped 4 Apps and Made 500000]] — Lots: 1.2M-Christian-email-list moat across 4 flips.
 - [[My Apps Failed Until I Discovered This Playbook 35K Month Apps]] — Loic / Drop Magic: 500+ YouTube creator-network moat.
 - [[I Quit YouTube Built a 1M App Without My Audience]] — Sebastian Georgu / SaaS: the nuanced counter-example — chose not to use his 1M-subscriber audience for direct sales, but still benefited from indirect audience leverage (hiring, partnerships, credibility). $250K/mo in 9 months.
+- [[How I Built A 1M Business in 117 Days]] — Yasser / Chatbase: most extreme zero-audience counter-example (16 followers → $6.8M ARR) via tweet-as-launch amplifier-tagging.
+- [[How I Used Reddit to Hit 17K MRR With Zero Audience]] — Diego / App Alchemy: $17K MRR with <100 X followers via Reddit substitute.
+- [[This App Makes 25000 Month]] — Lucas Herman / Stage Timer: $25K MRR with no audience via single Reddit post + product-led-growth Dropbox-style logo-sharing.
+- [[I Make 40K Month With This One Website]] — Angus Chang / Bank Statement Converter: $40K MRR explicitly anti-social-media, 100% long-tail Google SEO substitute.
 
 ## Related
 

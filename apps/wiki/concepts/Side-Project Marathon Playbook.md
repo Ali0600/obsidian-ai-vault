@@ -65,6 +65,22 @@ Pattern repeats.
 
 The extreme case. Famously committed to "build 100 startups" — survived the failure rate by sheer volume.
 
+### Ben Boz / Tech Lockdown — 3 explicit failures before traction
+
+Lead-gen platform for freelance developers (over-obsessed with branding) → landing page builder (over-complicated, burnt out) → web agency for 2.5 years (hard business to run) → Tech Lockdown ($15K MRR). The lesson: *"I didn't have a logo until I had a few hundred customers."*
+
+### Sebastian / Habit Kit — the novel "quit → retreat → quit again" pattern
+
+Quit corporate dev job → 12-month deadline → went BACK to corporate at deadline (not enough revenue) → kept building on the side → quit AGAIN at start of 2024 when MRR justified. Now $15K MRR.
+
+The second-quit pattern is structurally distinct from "quit, struggle, succeed" — it's "quit, struggle, retreat, grow on the side, quit again with more conviction." A meta-marathon variant worth flagging.
+
+### Angus / Bank Statement Converter — multiple careers before traction
+
+Xbox Live indie games → Girlfriend Plus Android app → investment bank → crypto exchange → Bank Statement Converter. 4 distinct career phases before the one that worked. Now $40K MRR / 99% margins.
+
+His specific 2-year suffering articulation: *"In the first two years, I was working extremely hard on the business and making basically no money. What I realized was that those first two years of hard work, you don't get paid much, but you kind of get the money for that hard work in years four and onwards."*
+
 ## The 5 failure modes (Thomas's distillation)
 
 Most founders' failed projects fail for the same reasons. Thomas's 5:
@@ -166,6 +182,9 @@ Compare to a first-attempt founder who has none of these.
 - [[I Made 1M Flipping Apps]] — Dominico. 6 micro-SaaS before SubGen breakout.
 - [[I Built 3 SaaS Apps to 200K MRR Here's My Exact Playbook]] — Mike. 5 failed SaaS before current portfolio.
 - [[I Make 250K a Month From 13 Businesses]] — Florin Pop. 100 startups across 30 years.
+- [[My Side Project Makes 15K Month Quit My 9-5]] — Ben Boz / Tech Lockdown. 3 explicit prior failures + "didn't have a logo until a few hundred customers" discipline.
+- [[How I Built It 15K Month Mobile App]] — Sebastian / Habit Kit. Novel "quit → retreat → quit again" second-quit marathon variant.
+- [[I Make 40K Month With This One Website]] — Angus Chang / Bank Statement Converter. 4 distinct career phases before the one that worked + the 2-year-suffering compounding-payoff articulation.
 
 ## Related
 
