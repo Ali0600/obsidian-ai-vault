@@ -127,6 +127,28 @@ Cole spent **all his high school years and ~$300K on one Roblox game** trying to
 
 Tried Facebook Ads + Google Ads ("never worked") → discovered organic short-form content → 300M+ views → $300K Rummer revenue + 3 other businesses. Same pattern: years of trying channels until one ignites.
 
+### Saba Kennedy / V (Veed.io) — 2 years of poverty before $40M+
+
+The most-extreme resilience-arc on the channel. 2 years sharing one co-working-space entry card, eating discount supermarket food at night, can't afford friends' birthday dinners, sold all crypto to keep going. **Multiple YC rejections + got kicked out of VC's office + interns quit on same day**. Then 500-landing-pages SEO breakthrough ignited 0 → $1M → $40M+.
+
+### Adam Liddle / 50+ apps over 2 years — "1 app per month" deliberate challenge
+
+$200K in debt + bankruptcy looming + relationships broken → started "1 app per month" challenge from his lowest point. **50+ apps built**. Most failed. First flip ($24K Mi Logo) paid off the debt that would have caused bankruptcy. Eventually pivoted to portfolio model: $2-500/mo × dozens = $50K/mo total.
+
+### Ryan Chen / Neuro — 7-year compounding arc + paralyzed-at-19 start
+
+Years 1-5 were the hardest. Year 7 things clicked. **Year 3-4 took no salary — lived off credit card points + semi-pro poker for rent**. Now $100M/year. Started after spinal injury at 19 + 2 years of depression.
+
+### Guillaume Moubeche / lemlist — 10 years before "overnight success"
+
+> *"If you combine all experiences, close to 10 years."*
+
+T-shirt business with dad (sold 6 shirts, ruined family relationship 18 months) → lead-gen agency → LinkedIn tool crushed by one line of code → $1,000 in bank → lemlist → $150M valuation in 4 years.
+
+### Blake Anderson — taught self to code with ChatGPT at $0
+
+Lived at parents' house borrowing grocery money → 12-month $50K goal → taught self to code with ChatGPT May-June 2023 → Riz GPT launched July 2023 → $80K MRR overnight after $100 in creator spend → now $20M+/year across 3 apps. Compressed-marathon variant.
+
 ## The 5 failure modes (Thomas's distillation)
 
 Most founders' failed projects fail for the same reasons. Thomas's 5:
@@ -242,6 +264,10 @@ Compare to a first-attempt founder who has none of these.
 - [[I Built a 10K Month App from My Moms Basement]] — Jack Frics. 3-year multi-project arc (books, t-shirts, crypto YouTube) before learning code and building Curiosity Quench + PostBridge.
 - [[I Spent 24 Hours With Roblox Millionaires]] — Cole + Ian + Jake. Cole's $300K + 3-year failure on one Roblox game → 2-week pivot to "Or Die" at 1M daily active users.
 - [[I Make 60K Month with 4 Apps]] — Yuri. Multiple failed marketing channels (Facebook + Google Ads) before organic short-form content ignited 300M+ views and $300K Rummer revenue.
+- [[The Underdog From 200K in Debt to 1M App Maker]] — Adam Liddle. $200K debt + bankruptcy → "1 app per month" challenge → 50+ apps in 2 years → $50-60K/mo portfolio.
+- [[The Underdog From Life Changing Accident to 100M Year]] — Ryan Chen / Neuro. Paralyzed at 19 + 2 years depression → 7-year arc → $100M/year. Years 1-5 hardest.
+- [[The Underdog He Turned His Last 1000 Into 150M]] — Guillaume Moubeche / lemlist. 10 years of failures (T-shirts, lead-gen agency, LinkedIn tool crushed by one line of code) → $1,000 left → $150M valuation in 4 years.
+- [[He Made 10M with 3 iPhone Apps]] — Blake Anderson. Compressed-marathon variant — borrowing grocery money → taught self code with ChatGPT → $20M+/year across 3 apps in 18 months.
 
 ## Related
 

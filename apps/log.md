@@ -862,3 +862,67 @@ Wave 15 watch list for next synthesis-review:
 - **"Tutorial marketing"** still at 1 source (CJ from wave 14). Watch for adjacent.
 
 Commit: wave 15 ingest + synthesis-review wave 15 as a single revertible unit (7 source pages + 1 new concept page + 4 existing concept pages extended + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 16: 7 sources + 1 concept page + synthesis-review
+
+Processed wave 16 — the next 7 unprocessed transcripts (2024-12-17 → 2025-03-18). After wave 16: **104 sources ingested, ~51 unprocessed remaining**.
+
+Sources added (7):
+
+- [[The 10M AI SaaS Playbook]] — David Park / Jenny AI: **$10M+/year / 5M+ users**. The most comprehensive short-form influencer marketing framework on the channel.
+- [[I Quit My Job and Accidentally Built A 10M Business]] — Ian Meyer / Oceans: **$15M ARR offshore-talent-services in 3 years**. Word-of-mouth-only. Lifestyle-first business design.
+- [[The Underdog From 200K in Debt to 1M App Maker]] — Adam Liddle: **$200K debt → 50+ apps in 2 years → $50-60K/mo portfolio**. "1 app per month" challenge. YouTube paywall-experiment 5×'d revenue overnight.
+- [[The Underdog From Life Changing Accident to 100M Year]] — Ryan Chen / Neuro: paralyzed at 19 → **$100M/year functional gum + mints**. 7-year arc. Daniel Lubetzky trademark-lawsuit rescue. 96% employee satisfaction.
+- [[How I Built It 20K Month AI App as Non-Technical Founder]] — Colin Macintosh / SheetsResume.com: **$20K/mo in second month / nearly 100% margins**. 6 years of 20K+ Reddit resume answers = audience-as-moat foundation.
+- [[He Made 10M with 3 iPhone Apps]] — Blake Anderson: ~**$20M/year across 3 apps in 18 months**. $100 creator spend → $80K MRR overnight. Sense-of-urgency as productivity catalyst.
+- [[The Underdog He Turned His Last 1000 Into 150M]] — Guillaume Moubeche / lemlist: 10 years of failures → **$30M ARR / $150M valuation in 4 years**. "S-curve growth not exponential" + "magnet persona" + "red ocean > blue ocean" theses.
+
+Concept pages spun off (1):
+
+- [[Lifetime Pricing Thesis]] — cross-source meta-thesis across **6+ founders** (Praneeth, Anish, Mike, Yuri, Colin, Aayush, adjacent Lots). Was on wave-13 watch list. Subscription is the wrong default for many B2C/prosumer/one-time-task categories.
+
+Concept pages extended (2):
+
+- [[Side-Project Marathon Playbook]] now **27+ sources** with Saba's 2-year poverty arc, Adam's 50+ apps in 2 years, Ryan's 7-year arc, Guillaume's 10-year-overnight-success, Blake's compressed ChatGPT-learner variant.
+- [[Bootstrap Freedom Thesis]] reinforced with Ian Meyer's "lifestyle-first business design" articulation.
+
+Other notable observations from wave 16:
+
+- **AI-as-builder count** updated to **83+/104 sources**.
+- **Multiple novel mechanics + frameworks**:
+  - **David Park's 3-step short-form influencer marketing framework** — most-comprehensive on the channel. 5 deal-structuring tactics + multi-account multi-language scaling + meme-page extension + UGC creator economics + "ceiling > floor" influencer-evaluation heuristic.
+  - **"Magnet persona" thesis** (Guillaume) — target the persona that attracts other personas.
+  - **"S-curve growth not exponential"** (Guillaume + Ryan Chen indirectly).
+  - **"Red ocean > blue ocean for indie founders"** (Guillaume) — reinforces [[Validated But Better Thesis]].
+  - **"Lifestyle-first business design"** (Ian Meyer) — design business around founder's lifestyle.
+  - **"Find physical-product-validated niches and build software for them"** (Blake Anderson) — physical-product spending as proxy for software demand.
+  - **"$100 in creator spend → $80K MRR overnight"** (Blake Anderson) — extreme bootstrap-launch data point.
+  - **"Sense of urgency as productivity catalyst"** (Blake Anderson) — recurring across 4+ founders.
+  - **Word-of-mouth-only distribution** (Ian, Ryan, Lane Wagner indirectly) — possible synthesis bullet.
+  - **Non-SaaS / service-business model** at 5+ sources now (Ian, Mark, Ryan, Jake, Hassam).
+
+Wave 16 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 16 (104 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 16 (104 sources). Structural moves executed:
+
+1. **1 new concept page added to Named frameworks**: [[Lifetime Pricing Thesis]] (6+ sources from watch list since wave 13).
+2. **2 existing concept pages extended**: [[Side-Project Marathon Playbook]] now 27+ sources; [[Bootstrap Freedom Thesis]] reinforced.
+3. **AI-as-builder count updated** to 83+/104 sources.
+4. **Sources list extended** with 7 new entries.
+5. **Multiple novel mechanics flagged** in wave-16 footer (David Park's comprehensive framework, magnet persona, S-curve growth, red ocean > blue ocean, lifestyle-first business design, physical-product-validated niches, $100-creator-spend launch tactic, sense-of-urgency catalyst, word-of-mouth-only distribution, non-SaaS service-business model).
+
+Wave 16 watch list for next synthesis-review:
+
+- **"Underdog founder narrative" rock-bottom-to-success arc** now at **5+ sources** (Saba, Adam, Ryan, Guillaume, adjacent Anya). Strong synthesis-section candidate.
+- **"S-curve growth not exponential"** at 2+ sources (Guillaume, Ryan Chen). Possible synthesis bullet.
+- **"Magnet persona"** at 1 source but novel and immediately actionable.
+- **Non-SaaS / service-business model** at 5+ sources. Possible meta-concept or synthesis bullet.
+- **"Find physical-product-validated niches"** at 1 source (Blake). Watch for adjacent.
+- **"Sense of urgency"** at 4+ sources — possible Lessons cluster bullet.
+- **Tutorial marketing** (CJ from wave 14) still at 1 source.
+- **"YouTube experiments in public as growth lever"** (Adam Liddle) at 1 source.
+- **"5-minute response = customer-experience leverage"** (Ian) — could promote to synthesis bullet.
+
+Commit: wave 16 ingest + synthesis-review wave 16 as a single revertible unit (7 source pages + 1 new concept page + 2 existing concept pages extended + synthesis structural pass + index + this log entry).
