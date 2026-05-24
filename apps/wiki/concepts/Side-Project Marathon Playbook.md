@@ -107,6 +107,26 @@ Polus tried web design, copywriting, sales funnels, game-dev coursework, and "co
 
 2015-2018 full-on MOOCs (Coursera, Udacity) → 2018-2020 experimentation → LinkedIn + Twitter content → 2021-2022 Udemy course ($10K) → 2022-2023 no-code MVP of Question.ai → modern tech stack rebuild → SuperMeme. 7+ years of accumulated skill-building before the $100K-ARR-while-9-5 outcome.
 
+### Saba Kennedy / V (Veed.io) — 2-year poverty arc before $1M → $40M
+
+The most-extreme bootstrap-resilience arc. 2 years of no money, no users, kicked out of office, interns quit, multiple YC rejections — before the 500-landing-pages SEO breakthrough ignited 0 → $1M → $40M+ growth. *"If you knew how hard it would be, would you do it? The company could have failed at so many points."*
+
+### Nico / 17 apps in a year — highest-velocity flip variant
+
+Locked himself in a hotel room for 2 months to learn code → built 17 apps in a year → 15 failed → 2 flipped for $265K combined. Now living in Bali. The highest-velocity failure-accumulation marathon on the channel.
+
+### Jack Frics / 3-year multi-project arc
+
+McDonald's quit + college dropout → tried selling t-shirts → wrote a book → crypto YouTube channel → multiple other failed projects → eventually learned code → built Curiosity Quench → $10K MRR. Jack's framing: *"It may take 3-4 years. But just the ability to not give up, to keep going is going to be the number one thing."*
+
+### Cole + Ian (Roblox Millionaires) — Cole's $300K + 3-year failure
+
+Cole spent **all his high school years and ~$300K on one Roblox game** trying to combine everything → failed → saw Ian's "Bake the Baby" blow up in a couple weeks → "let's make a game in 2 weeks" → Or Die hit 1M daily active users at $45-70K/month. *"It taught me a valuable lesson about test first and then build. Don't build then test."*
+
+### Yuri / 4 distinct businesses — try-many-channels until one works
+
+Tried Facebook Ads + Google Ads ("never worked") → discovered organic short-form content → 300M+ views → $300K Rummer revenue + 3 other businesses. Same pattern: years of trying channels until one ignites.
+
 ## The 5 failure modes (Thomas's distillation)
 
 Most founders' failed projects fail for the same reasons. Thomas's 5:
@@ -217,6 +237,11 @@ Compare to a first-attempt founder who has none of these.
 - [[I Built an App with Cursor and Made 100K on Launch Day]] — Alex Finn / Creator Buddy. 3-year audience-build marathon (not failure-accumulation, audience-accumulation variant).
 - [[I Built an App with Cursor Made 30K and Quit My Job]] — Polus / Creator Hunter. Multiple side-hustle careers before AI removed the code-limitation barrier.
 - [[I Make 100K Year From 2 AI Side Projects]] — Ramsree / SuperMeme + Question.ai. 7+ years of accumulated MOOC + content + experimentation skill-building.
+- [[I Got Rejected From YC Then Built a 200M Startup]] — Saba Kennedy / V. 2-year poverty arc + multiple YC rejections before 0→$1M→$40M+ via the 500-landing-pages SEO breakthrough.
+- [[I Locked Myself In A Room Made 17 Apps Sold 2 for 265K]] — Nico. 17 apps in a year, 15 failed, 2 flipped for $265K. Highest-velocity failure-accumulation variant.
+- [[I Built a 10K Month App from My Moms Basement]] — Jack Frics. 3-year multi-project arc (books, t-shirts, crypto YouTube) before learning code and building Curiosity Quench + PostBridge.
+- [[I Spent 24 Hours With Roblox Millionaires]] — Cole + Ian + Jake. Cole's $300K + 3-year failure on one Roblox game → 2-week pivot to "Or Die" at 1M daily active users.
+- [[I Make 60K Month with 4 Apps]] — Yuri. Multiple failed marketing channels (Facebook + Google Ads) before organic short-form content ignited 300M+ views and $300K Rummer revenue.
 
 ## Related
 

@@ -1,4 +1,4 @@
-*Cross-source meta-thesis across **8+ founders**: bootstrap isn't a worse version of VC — it's a structurally different game with a structural advantage. The advantage: **freedom to serve small markets profitably, optimize for lifestyle over scale, and operate on the founder's preferred time horizon**. Articulated explicitly by Nico (Neural Frames), Lots, Dominico, Marc Lou, Florin Pop, Angus Chang (Bank Statement Converter), Ramsree (SuperMeme + Question.ai), Ben Boz (Tech Lockdown). Distinct from [[Audience As Moat Thesis]] (about distribution moats) and from [[Build-to-Flip Playbook]] (about exit strategy). This is about **the structure of the game itself**.*
+*Cross-source meta-thesis across **11+ founders**: bootstrap isn't a worse version of VC — it's a structurally different game with a structural advantage. The advantage: **freedom to serve small markets profitably, optimize for lifestyle over scale, and operate on the founder's preferred time horizon**. Articulated explicitly by Nico (Neural Frames), Lots, Dominico, Marc Lou, Florin Pop, Angus Chang (Bank Statement Converter), Ramsree (SuperMeme + Question.ai), Ben Boz (Tech Lockdown), Saba Kennedy (V — most-extreme resilience-arc), Erikas (Kaching — $0-marketing-spend variant), Lane Wagner (Boot.dev — hybrid bootstrap+angel variant). Distinct from [[Audience As Moat Thesis]] (about distribution moats) and from [[Build-to-Flip Playbook]] (about exit strategy). This is about **the structure of the game itself**.*
 
 # Bootstrap Freedom Thesis
 
@@ -171,6 +171,9 @@ The mechanism: **explicit bootstrap signaling as a differentiator against corpor
 - [[I Made 500K From 8 Different Income Streams]] — Florin Pop. 100 startups, 30 years, $500K+ across 8 streams.
 - [[My Side Project Makes 15K Month Quit My 9-5]] — Ben Boz / Tech Lockdown. "Don't quit unless you've solved customer acquisition" + indie-hacker authenticity positioning.
 - [[How I Built A 1M Business in 117 Days]] — Yasser / Chatbase. Variant C: bootstrap-to-$6.8M, "aim higher" regret.
+- [[I Got Rejected From YC Then Built a 200M Startup]] — Saba Kennedy / V (Veed.io). Most-extreme resilience-arc case study: 2 years of poverty + multiple YC rejections before bootstrap-to-$40M+. The "if you knew how hard it would be, would you do it?" reframe.
+- [[My Apps Make 4-5M Year With 0 Marketing]] — Erikas / Kaching Shopify apps. $4.5M ARR / 90% margin / $0 marketing — the ultimate $0-marketing-spend bootstrap discipline via the [[Marketplace Reviews Flywheel Playbook]] mechanic.
+- [[My Coding Game Makes 1M Per Month]] — Lane Wagner / Boot.dev. Hybrid bootstrap + $330K angel — $5.7M revenue / $2.5M profit. Demonstrates the "raise enough to extend runway, otherwise stay solo" middle path.
 
 ## Related
 

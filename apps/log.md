@@ -797,3 +797,68 @@ Wave 14 watch list for next synthesis-review:
 - **"Remove the free plan" as a growth lever** (Leandro) — pricing-change diagnostic worth flagging.
 
 Commit: wave 14 ingest + synthesis-review wave 14 as a single revertible unit (7 source pages + 1 new concept page + 4 existing concept pages extended + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 15: 7 sources + 1 concept page + synthesis-review
+
+Processed wave 15 — the next 7 unprocessed transcripts (2025-03-25 → 2025-05-07). After wave 15: **97 sources ingested, ~58 unprocessed remaining**.
+
+Sources added (7):
+
+- [[I Got Rejected From YC Then Built a 200M Startup]] — Saba Kennedy / V (Veed.io): bootstrap, **2 years of poverty + multiple YC rejections before scaling 0→$1M→$40M+**. The 500-landing-pages-one-per-search-term SEO breakthrough. The "if you knew how hard it would be, would you do it?" reframe.
+- [[My Coding Game Makes 1M Per Month]] — Lane Wagner / Boot.dev: coding learning platform, **~$1M/month / 25,332 paying members / $5.7M revenue / $2.5M profit**. Hybrid bootstrap + $330K angel. "Purple Cow" differentiation + gaming-audience cross-niche YouTube influencer marketing.
+- [[I Spent 24 Hours With Roblox Millionaires]] — Cole + Ian + Jake: 3 Roblox creators sharing an Austin apartment. **Or Die ($45-70K/mo, 1M DAU) + Bake the Baby ($25K/mo, 150K DAU) + Vector 3 agency ($36K/mo)**. Roblox = "YouTube for games" with 400M MAU.
+- [[My Apps Make 4-5M Year With 0 Marketing]] — Erikas / Kaching Shopify apps: **$4.5M ARR / 90% margin / $0 marketing**. Primary case study for new [[Marketplace Reviews Flywheel Playbook]] concept page.
+- [[I Make 60K Month with 4 Apps]] — Yuri / Rummer + Parakeet AI + Optivase + Apply Agent: **4 distinct businesses at $60K/mo combined**. 300M+ organic short-form views drove $300K Rummer revenue. 3×5×3 content batching + credit-based pricing differentiation.
+- [[I Locked Myself In A Room Made 17 Apps Sold 2 for 265K]] — Nico: locked himself in a hotel room for 2 months learning code → **17 apps in a year → sold 2 for $265K combined**. Make Logo MVP'd via Tally.so + Stripe + manual logo delivery. Highest-velocity-flip variant.
+- [[I Built a 10K Month App from My Moms Basement]] — Jack Frics: dropped out of college, McDonald's quit, **2 apps to $10K/mo / 95% margins from mom's basement**. The cleanest 1-hour-a-day organic-content playbook: 2×2 image template + 6-second video + mistake-bait + 3-account-spacing + 300+ iterations.
+
+Concept pages spun off (1):
+
+- [[Marketplace Reviews Flywheel Playbook]] — Erikas's 4-touchpoint review-collection system + gamified CS bonus + grandfather-and-monetize-new-users portfolio mechanic. **3 sources** (Erikas + Sebastian + John Makavoy). Distinct from [[ASO Playbook]] (broader keyword + metadata + ranking) — this is the deep sub-mechanism of "marketplace review collection as $0-marketing-spend growth flywheel."
+
+Concept pages extended (4):
+
+- [[Build on Growing Platforms Playbook]] now **6 sources** with Erikas / Shopify Marketplace.
+- [[Side-Project Marathon Playbook]] now **22+ sources** with Saba, Nico, Jack Frics, Cole's $300K + 3-year Roblox failure, Yuri, Lane Wagner.
+- [[Bootstrap Freedom Thesis]] now **11+ sources** with Saba (most-extreme resilience-arc variant), Erikas (ultimate $0-marketing-spend variant), Lane Wagner (hybrid bootstrap+angel middle path).
+- [[Build-to-Flip Playbook]] reinforced with Nico's 17-apps-in-a-year highest-velocity-flip variant.
+
+Other notable observations from wave 15:
+
+- **AI-as-builder count** updated to **78+/97 sources**.
+- **Multiple novel mechanics**:
+  - **500 landing pages, one per search term** SEO at scale (Saba) — order-of-magnitude larger than Bhanu's 50-free-tools.
+  - **"Purple Cow" differentiation** (Lane Wagner citing Seth Godin) — design-layer differentiation distinct from feature-layer.
+  - **Gaming-audience-for-coding-product cross-niche YouTube influencer marketing** (Lane) — adjacent to Kletchi's adjacent-niche streamer strategy.
+  - **Tally.so + Stripe as no-backend MVP** (Nico) — Make Logo collected payment via form → Nico manually delivered logos. Lower-friction than John Rush's variant.
+  - **Native-content-style FB Ad creative > polished studio creative** (Nico) — reinforces [[Mobile UGC Spark Ads Playbook]].
+  - **3×5×3 content-batching framework** (Yuri) — 45 video combinations from one batch.
+  - **6-second video + 2×2 image template + mistake-bait + multi-account-spacing** (Jack Frics) — most-systematized 1-hour-a-day organic-content playbook.
+  - **Acquire.com listing as a landing page** (Nico) — sell strategy reinforces Lots's 3rd-highest-bidder ego play.
+  - **Friend-network-as-co-founder-discovery** (John Rush) + **Facebook-post-as-co-founder-sales-pitch** (Erikas) + **cold-email-content-creators-as-co-founder** (Yuri) — 3 distinct co-founder-discovery mechanisms.
+  - **Roblox = "YouTube for games" with 400M MAU UGC creator economy** — novel platform-economy case study.
+
+Wave 15 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 15 (97 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 15 (97 sources). Structural moves executed:
+
+1. **1 new concept page added to Named frameworks**: [[Marketplace Reviews Flywheel Playbook]] (Erikas + Sebastian + John Makavoy = 3 sources).
+2. **4 existing concept pages extended**: [[Build on Growing Platforms Playbook]] now 6 sources; [[Side-Project Marathon Playbook]] now 22+ sources; [[Bootstrap Freedom Thesis]] now 11+ sources; [[Build-to-Flip Playbook]] reinforced.
+3. **AI-as-builder count updated** to 78+/97 sources.
+4. **Sources list extended** with 7 new entries.
+5. **Multiple novel mechanics flagged** in wave-15 footer (500-landing-pages SEO, Purple Cow differentiation, gaming-audience cross-niche, Tally.so+Stripe no-backend MVP, native-content-style ads, 3×5×3 batching, 6-second video templates, Acquire.com listing strategies, 3 distinct co-founder-discovery mechanisms, Roblox platform economy).
+
+Wave 15 watch list for next synthesis-review:
+
+- **"Credit-based / one-time pricing as differentiation"** thesis now at **5+ sources** (Praneeth, Anish, Mike, Yuri, adjacent Lots). Worth promoting to synthesis bullet.
+- **"Acquire.com listing strategy"** at 2+ sources (Nico, Adrian). Could justify a sub-section of [[Build-to-Flip Playbook]].
+- **"Tally.so + Stripe + manual delivery as no-backend MVP"** at 2+ sources (Nico, adjacent John Rush). Watch for adjacent.
+- **"Roblox platform economy"** — novel platform case study. Watch for adjacent gaming-platform creator stories.
+- **"Purple Cow / design-layer differentiation"** at 1 source (Lane Wagner). Watch for adjacent.
+- **"Co-founder via cold-email-to-content-creators"** at 1 source (Yuri). Watch for adjacent.
+- **"3×5×3 content batching"** (Yuri) + **"2×2 6-second template"** (Jack) — both novel organic-content sub-tactics.
+- **"Tutorial marketing"** still at 1 source (CJ from wave 14). Watch for adjacent.
+
+Commit: wave 15 ingest + synthesis-review wave 15 as a single revertible unit (7 source pages + 1 new concept page + 4 existing concept pages extended + synthesis structural pass + index + this log entry).
