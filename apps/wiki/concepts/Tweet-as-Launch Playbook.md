@@ -1,4 +1,4 @@
-*Cross-source playbook: **a single tweet from a small account is enough to launch a $1M+ business** if the tweet encodes the right mechanics. **Yasser/Chatbase** is the cleanest case study — launched to 16 followers, went viral, hit $1M ARR in 117 days, now $6.8M ARR. **Mark + Julia/Papermark** went from tweet → 40K views → weekend MVP → 100K-view launch tweet → first paying customers in days → $75K MRR. Plus secondary corroborators (Mark/design agency, Loic, Rob Hallum, Marc Lou) where tweets played critical launch or marketing roles. The mechanic: **structure the tweet for max viral lift via 3 specific levers — familiar interface anchoring + <20-sec aha demo + tagging amplifier accounts that benefit from sharing it**. Distinct from [[Build in Public Playbook]] (sustained content) and [[Audience As Moat Thesis]] (pre-built distribution).*
+*Cross-source playbook across **10+ founders**: **a single tweet from a small account is enough to launch a $1M+ business** if the tweet encodes the right mechanics. **Yasser/Chatbase** is the cleanest case study — launched to 16 followers, went viral, hit $1M ARR in 117 days, now $6.8M ARR. **Alex Finn/Creator Buddy** (wave 14) extended the playbook — Elon-Musk-retweeted X-algorithm-explainer thread → hundreds of thousands of followers → $300K ARR in 90 days. **CJ Mazafir/Code Guide** built $42K MRR / $500K ARR in 90 days off a 400-retweet thread → 1,800 waitlist. **Polus/Creator Hunter** got 500K impressions on one debate-attached tweet. **Mark + Julia/Papermark** went from tweet → 40K views → weekend MVP → 100K-view launch tweet. **Jacob + Alex/Faceless Video** — paid Twitter thread ($200) → 100K views → uncalled influencer amplification → $1M ARR. The mechanic: **structure the tweet for max viral lift via 4 specific levers — familiar interface anchoring + <20-sec aha demo + tagging amplifier accounts + attaching to an active platform debate or announcement**. Distinct from [[Build in Public Playbook]] (sustained content) and [[Audience As Moat Thesis]] (pre-built distribution).*
 
 # Tweet-as-Launch Playbook
 
@@ -73,6 +73,44 @@ The principle: **the first launch tweet is the hardest; subsequent launches buil
 
 The mechanism: every release tweet should be self-contained as a launch announcement, not a "v2.3 update." This treats every release as another shot at viral amplification.
 
+## Mechanic 4: Attach to an active platform debate (Polus + Alex Finn)
+
+A 4th mechanic surfaced in wave 14, distinct from the 3 Yasser mechanics:
+
+**Polus / Creator Hunter** (500K impressions on one tweet):
+
+> *"This post did the most in terms of numbers — close to 500K impressions. I found an angle to attach it to trends happening in the space. A lot of people when they're building in public never go viral because they never join the bigger conversation. **So it's 100 times easier to just bring your ideas to where the focus is already happening.** This post had a simple visual demo, real raw human reaction — but most importantly, it tapped into the main debate at the time which was: 'is AI coding actually good enough to build a full SaaS?'**"*
+
+**Alex Finn / Creator Buddy** (audience-origin variant):
+
+> *"In March 2023, Elon Musk open-sources the X algorithm code. I immediately open up the GitHub, I go through all the code, and I decide to write a thread on Twitter about the open-source algorithm. **That thread goes super viral. Elon retweets it. Mark Cuban engages with it. I get hundreds of thousands of followers.**"*
+
+The mechanism: **structure your launch around a debate or announcement already happening on the platform**. Inherits attention from the debate itself. Same compounding-amplifier effect as Yasser's mechanic 3 (tagging amplifier accounts), but the amplifier is the conversation itself.
+
+When to use:
+- A major platform (X, OpenAI, Anthropic, Google, etc.) just announced or open-sourced something.
+- An ongoing debate is dominating your niche's feed (e.g. "is AI coding good enough," "is Bubble real," "is X follower count gameable").
+- Your product is a natural pivot-point in the debate (proof, counter-example, or extension).
+
+## The CJ tutorial-marketing variant: launch via embedded teaching
+
+**CJ Mazafir / Code Guide** ($42K MRR / $500K ARR in 90 days) coined "tutorial marketing" as a sustained variant of tweet-as-launch:
+
+> *"I coined this term called tutorial marketing. I write 4 threads per week and 3 long-form posts. Same playbook: in the hook you talk about the problem, then you show them the exact blueprint — what's the ideal solution — and then **you position your SaaS in between, just a part of the solution.** That type of content actually performs really well because that's bookmarkable content and shareable content. **If your content is bookmarked, the algorithm is on your side.**"*
+
+The structure:
+1. **Hook = the problem.**
+2. **Body = the complete blueprint solution.**
+3. **Embed = your product is one piece of the solution (not the whole answer).**
+
+Distinct from the single-event launch tweet — this is the **sustained version** that converts the launch energy into ongoing top-of-funnel.
+
+## The Jacob + Alex paid-thread variant
+
+A pricing data point: **Jacob + Alex / Faceless Video** spent **$200 on a paid Twitter thread** that got 100K+ views and triggered uncalled influencer amplification. The mechanism here is buying the initial impression burst → letting product virality + amplifier-account effects compound.
+
+The threshold: ~$200 for a paid promoted Twitter thread can produce launch-day momentum for a viral-product B2C SaaS. Adjacent to Yasser's sponsored-post tactic ($4K on LinkedIn page).
+
 ## The Mark/design agency variant: viral free work in public
 
 **Mark / design agency** (wave 10, $80K/mo) uses a related but distinct mechanic — **free unsolicited redesigns of trending brands tweeted at the brand**:
@@ -133,6 +171,10 @@ The 3-tweet rhythm extends the news cycle from one moment to 48 hours of attenti
 - [[My Apps Failed Until I Discovered This Playbook 35K Month Apps]] — Loic / Drop Magic + Minea. Tweet-as-launch alongside YouTube partnerships.
 - [[How I Used Twitter to Hit 10K Month]] — Rob Hallum / SuperX. X-native build-in-public + launch-tweet variant.
 - [[How I Work 77K Month Solopreneur]] — Marc Lou. Portfolio launches across 35 products.
+- [[I Built an App with Cursor and Made 100K on Launch Day]] — Alex Finn / Creator Buddy. Audience-origin variant via Elon-retweeted X-algorithm-explainer thread.
+- [[From Zero to 42K Month in 90 Days with AI]] — CJ Mazafir / Code Guide. "Tutorial marketing" sustained variant + 400-retweet launch → 1,800 waitlist.
+- [[I Built an App with Cursor Made 30K and Quit My Job]] — Polus / Creator Hunter. Debate-attached tweet (500K impressions) on "is AI coding good enough."
+- [[I Built a 1M SaaS 100 With No Code Bubble]] — Jacob + Alex / Faceless Video. Paid Twitter thread ($200 → 100K views) + uncalled-influencer-amplification variant.
 
 ## Related
 

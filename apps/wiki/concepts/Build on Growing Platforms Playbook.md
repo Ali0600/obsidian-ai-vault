@@ -123,6 +123,7 @@ If your tool is **a generic extension that the platform could trivially absorb**
 - **Reinforced by Pontus (Cursor Directory)** — built on Cursor's marketplace momentum the moment Cursor was breaking out. Same mechanic: ride the host platform's growth curve.
 - **Reinforced by Eyal+Yali (Prop GPT)** — built on Zillow's data layer in the real-estate vertical. Different host but same approach.
 - **Reinforced by Steve/Joinable** — built specifically on Google Play (rather than iOS), riding Android's growing US market share.
+- **Reinforced by Leandro/Cinto Sheets** (wave 14) — built on **Google Workspace Marketplace** at the moment Notion's API launched. Two-platform straddle: established marketplace distribution (Workspace) + new API opportunity (Notion). $9K MRR / 70K users / 90% margins over 4 years on the same plugin.
 - **Distinct from [[Distribution Partnership Playbook]] (Hassam)** — Hassam trades equity for one partner's distribution. Platform-extension builders inherit distribution structurally from being on the marketplace.
 - **Adjacent to [[Validated But Better Thesis]]** — borrowing the proven pattern from an established platform = "validated."
 
@@ -132,6 +133,7 @@ If your tool is **a generic extension that the platform could trivially absorb**
 - [[How I Built a 30K Month Mobile App]] — Pontus / Cursor Directory. Built on Cursor's marketplace.
 - [[How We Built It 30K Month Mobile App]] — Eyal + Yali / Prop GPT. Built on Zillow data.
 - [[I Built a 100K Month Android App]] — Steve / Joinable. Built specifically on Google Play.
+- [[How I Built It 9K Month Micro-SaaS]] — Leandro / Cinto Sheets. Google Workspace Marketplace + Notion-API launch timing. 4 years, 70K users, 90% margins.
 
 ## Related
 

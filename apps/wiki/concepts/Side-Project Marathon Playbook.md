@@ -1,4 +1,4 @@
-*The side-project marathon: **the founders who succeeded on Starter Story rarely succeeded on attempt 1, 5, or even 10**. The pattern across 8+ sources is years of failed projects, micro-traction, abandoned GitHub repos, and 30+ launches before something clicks. The motivational thesis is "marathon, not sprint" — personal sustainability, momentum across years, and survival of the boredom valley between bursts of traction. Distinct from VC's "fail fast" framing — bootstrappers can't "pivot the company" because each project IS the company. They pivot themselves across projects.*
+*The side-project marathon: **the founders who succeeded on Starter Story rarely succeeded on attempt 1, 5, or even 10**. The pattern now spans **17+ sources** — years of failed projects, micro-traction, abandoned GitHub repos, and 30+ launches before something clicks. The motivational thesis is "marathon, not sprint" — personal sustainability, momentum across years, and survival of the boredom valley between bursts of traction. Distinct from VC's "fail fast" framing — bootstrappers can't "pivot the company" because each project IS the company. They pivot themselves across projects. **Two distinct variants now articulated**: failure-accumulation marathon (Thomas, Jacob, CJ, etc.) and audience-accumulation marathon (Alex Finn's 3-year X content build before launching).*
 
 # Side-Project Marathon Playbook
 
@@ -80,6 +80,32 @@ The second-quit pattern is structurally distinct from "quit, struggle, succeed" 
 Xbox Live indie games → Girlfriend Plus Android app → investment bank → crypto exchange → Bank Statement Converter. 4 distinct career phases before the one that worked. Now $40K MRR / 99% margins.
 
 His specific 2-year suffering articulation: *"In the first two years, I was working extremely hard on the business and making basically no money. What I realized was that those first two years of hard work, you don't get paid much, but you kind of get the money for that hard work in years four and onwards."*
+
+### Jacob + Alex / Faceless Video — 7th attempt at $1M ARR
+
+Jacob's **7 prior failed SaaS attempts** before Faceless Video clicked. His framing: *"If I didn't go through six ideas before Faceless, I probably still would have been trying to make that first idea work, and it just may not have worked at all. **Failing fast is a win-win. There's no lose scenario.**"*
+
+### CJ Mazafir / Code Guide — public 12-startups-in-12-months challenge, 11 of 12 failed
+
+CJ publicly committed to "12 startups in 12 months" and ended up building **11 products of his own — 10 of which collapsed**. The 12th (Code Guide) hit $42K MRR / $500K ARR in 90 days.
+
+The deliberate-marathon-as-skill-building variant: each failed startup builds the AI-coding + content + distribution skills that the eventual winner needs. Adjacent to Florin Pop's 100-startups-in-30-years but on a much-compressed timeline.
+
+### John Rush — 10 years VC + multiple bootstrap before SEO Bot breakout
+
+10 years building VC-back startups → 2022 bought Unicorn Platform → 26-app portfolio → SEO Bot breakout at $100K MRR. Build-in-public **dropped his failure rate from 90% to 10%** — the clearest data point on what marathon discipline buys you.
+
+### Alex Finn / Creator Buddy — 3 years of X content before the launch
+
+Not a "failed startups" marathon — instead, a 3-year audience-build marathon. Alex spent 3 years creating X content (including the Elon-retweeted X-algorithm-explainer thread in March 2023) before launching Creator Buddy in January 2025. Marathon as audience-accumulation, not failure-accumulation.
+
+### Polus / Creator Hunter — multiple side-hustle careers before code
+
+Polus tried web design, copywriting, sales funnels, game-dev coursework, and "couldn't understand code" before AI removed the limitation. Creator Hunter is his first AI-enabled win at $30K total / 350 paid customers.
+
+### Ramsree / SuperMeme + Question.ai — multi-year MOOC + content + experimentation arc
+
+2015-2018 full-on MOOCs (Coursera, Udacity) → 2018-2020 experimentation → LinkedIn + Twitter content → 2021-2022 Udemy course ($10K) → 2022-2023 no-code MVP of Question.ai → modern tech stack rebuild → SuperMeme. 7+ years of accumulated skill-building before the $100K-ARR-while-9-5 outcome.
 
 ## The 5 failure modes (Thomas's distillation)
 
@@ -185,6 +211,12 @@ Compare to a first-attempt founder who has none of these.
 - [[My Side Project Makes 15K Month Quit My 9-5]] — Ben Boz / Tech Lockdown. 3 explicit prior failures + "didn't have a logo until a few hundred customers" discipline.
 - [[How I Built It 15K Month Mobile App]] — Sebastian / Habit Kit. Novel "quit → retreat → quit again" second-quit marathon variant.
 - [[I Make 40K Month With This One Website]] — Angus Chang / Bank Statement Converter. 4 distinct career phases before the one that worked + the 2-year-suffering compounding-payoff articulation.
+- [[I Built a 1M SaaS 100 With No Code Bubble]] — Jacob + Alex / Faceless Video. 7th attempt at $1M ARR. "Failing fast is a win-win" framing.
+- [[From Zero to 42K Month in 90 Days with AI]] — CJ Mazafir / Code Guide. Public 12-startups-in-12-months challenge with 11 of 12 failed before the winner.
+- [[I Make 250K Month From 20 Apps]] — John Rush / 26-app portfolio. 10 years VC + multiple bootstrap before SEO Bot breakout. Build-in-public dropped failure rate 90%→10%.
+- [[I Built an App with Cursor and Made 100K on Launch Day]] — Alex Finn / Creator Buddy. 3-year audience-build marathon (not failure-accumulation, audience-accumulation variant).
+- [[I Built an App with Cursor Made 30K and Quit My Job]] — Polus / Creator Hunter. Multiple side-hustle careers before AI removed the code-limitation barrier.
+- [[I Make 100K Year From 2 AI Side Projects]] — Ramsree / SuperMeme + Question.ai. 7+ years of accumulated MOOC + content + experimentation skill-building.
 
 ## Related
 

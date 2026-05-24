@@ -216,12 +216,36 @@ First Stripe payment of **$500 came BEFORE writing a single line of code**. A co
 
 The stack: **cold SEO traffic + fake demo + 1-on-1 sales call + refundable deposit** = validation event in days, not months.
 
+## The John Rush variant: pre-sale + manual service delivery before code
+
+A 3rd variant from John Rush ($3M ARR across 26 SaaS apps, all bootstrap). Uses pre-sale at 90% off + **delivers the solution manually first, no code**:
+
+> *"I launch a waitlist and see whether I am able to generate 100 signups. I email them all and offer them a 90% discount on a pre-sale before I build anything. And then if I get five sales, I build the first MVP. **I don't even build a product. I actually deliver the solution manually. At this stage, I don't care about the margins yet. I just care about the solution being delivered to the customers and whether they actually are satisfied with that. Usually I have to iterate, iterate until they like it. And it's easier to iterate when there is no product, when there's no code.**"*
+
+The mechanism: **iterate the service before you iterate the code**. The 5-sale threshold is a minimum-viable-demand signal. The manual delivery is a minimum-viable-product surrogate that:
+
+- Doesn't require code (founder's routine + manual service handle it).
+- Reveals what the customers actually want (vs. what they say they want).
+- Saves the cost of refactoring failed product hypotheses.
+
+Sequence:
+1. Own pain → search for solutions → if none, talk on internet → resonance check.
+2. **100-signup waitlist** (the minimum-audience-size threshold).
+3. Email the 100 → offer **pre-sale at 90% discount**.
+4. **5 sales = the minimum validation** to proceed.
+5. **Deliver manually for the first 5** — no code yet. Iterate the service.
+6. Once the manual service satisfies customers, **find a co-maker (50/50 split)** and build the actual product over 2-3 months.
+7. Big Twitter launch.
+
+The "5 sales is enough" threshold is novel — Gil's framework requires 50, John's requires 5. The difference: John's manual-delivery sequence absorbs the iteration cost that Gil's 60-day-build sequence cannot.
+
 ## Choosing between the variants
 
 | You have | Use this variant |
 |---|---|
 | Existing audience (email list, X, YouTube) | Gil's pre-sale-to-audience variant |
 | No audience but a B2B-niche searchable on Google | Setter AI's fake-demo + warm-domain variant |
+| Small audience + willingness to manually deliver | John Rush's pre-sale + manual-service variant (5-sale threshold) |
 | No audience + consumer audience that doesn't search Google | [[Distribution Partnership Playbook]] (Hassam) — trade equity for partner's distribution |
 | No audience + want to validate with viral content | [[Content-First Validation Playbook]] (Push School / Glow Up / Coherence) |
 
@@ -237,6 +261,8 @@ The stack: **cold SEO traffic + fake demo + 1-on-1 sales call + refundable depos
 
 - [[How I Built It 30K Month Micro-SaaS Subscribr Breakdown]] — Gil / Subscribr: the full 4-step pre-sale playbook + the $20K-before-the-product-was-built case study.
 - [[How We Built a 10K Mo SaaS]] — Joseph + Teemo / Setter AI: the fake-demo + warm-domain + deposit framework variant for B2B founders without existing audiences.
+- [[I Make 250K Month From 20 Apps]] — John Rush / 26-app portfolio: the pre-sale + manual-service-delivery-before-code variant with 5-sale validation threshold.
+- [[From Zero to 42K Month in 90 Days with AI]] — CJ Mazafir / Code Guide: the 1,800-waitlist-before-shipping variant (X-thread-driven).
 
 ## Related
 

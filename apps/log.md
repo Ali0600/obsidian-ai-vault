@@ -738,3 +738,62 @@ New tools surfaced in wave 13 (add to [[Build Stacks and Tools]] next pass):
 - **Dub** (Yasser — affiliates / link management; already in existing stacks).
 
 Commit: wave 13 ingest + synthesis-review wave 13 as a single revertible unit (7 source pages + 2 new concept pages + 3 existing concept pages extended + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 14: 7 sources + 1 concept page + synthesis-review
+
+Processed wave 14 — the next 7 unprocessed transcripts (2025-05-21 → 2025-06-14). The empty 2025-12-07 xeUhKuJbeWQ file is still empty so skipped. After wave 14: **90 sources ingested, ~65 unprocessed remaining**.
+
+Sources added (7):
+
+- [[I Built a 1M SaaS 100 With No Code Bubble]] — Jacob + Alex / Faceless Video: **$1M+ ARR / 1.1M+ users / 100% built on Bubble no-code in 10 months**. 7th attempt. Twitter thread $200 → 100K+ views → uncalled influencer amplification. Strongest "Bubble can scale" case study on the channel.
+- [[How I Built It 9K Month Micro-SaaS]] — Leandro / Cinto Sheets: Argentinian solo, **$9K MRR / 70K users / 90% margins over 4 years on Google Workspace Marketplace**. Notion-to-Sheets sync plugin. Removed free plan → MRR $5K→$8K in months. F5bot Reddit keyword-tracking variant.
+- [[I Built an App with Cursor and Made 100K on Launch Day]] — Alex Finn / Creator Buddy: **$300K ARR / $25K MRR / 500 paid subs in 90 days**. $100K ARR in 15 minutes of launch day. Built 3 years of X audience via Elon-Musk-retweeted X-algorithm-explainer thread. **Canonical [[Audience As Moat Thesis]] case study + the micro-steps prompting framework for Cursor**.
+- [[How to Use AI to Find a 1M Idea Reddit Claude]] — Steph France (guest framework expert), Gold Mining Framework: meta-episode demonstrating **7-step AI-first idea-discovery pipeline** (Claude + Google + Google Trends + Reddit + Lovable) producing a validated landing page in ~45 minutes.
+- [[I Make 250K Month From 20 Apps]] — John Rush / 26-app portfolio: **$3M ARR / 26 SaaS / 1M B2B users**. Left VC after 10 years → bought Unicorn Platform for ~$1M as bootstrap entry. Strongest [[Bootstrap Freedom Thesis]] articulation. Code-level cross-promotion ecosystem. Build-in-public dropped failure rate **90%→10%**. Pre-sale + manual-delivery 5-sale validation variant.
+- [[I Built an App with Cursor Made 30K and Quit My Job]] — Polus / Creator Hunter: **$30K total / 350 paid / 90% margins** built on daily commute. The cleanest **Perplexity → Bolt → Cursor sequential pipeline** on the channel. 500K-impression debate-attached tweet ("is AI coding good enough?").
+- [[From Zero to 42K Month in 90 Days with AI]] — CJ Mazafir / Code Guide: **$42K MRR / $500K ARR in 90 days** fixing AI hallucinations. 12-startups-in-12-months challenge, 11 of 12 failed. Coined **"tutorial marketing"** — bookmarkable threads with product embedded mid-solution. Platform-vendor partnerships with Cursor/Windsurf/Bolt/Lovable as a distribution channel.
+
+Concept pages spun off (1):
+
+- [[AI-First Idea Discovery Playbook]] — Steph France's Gold Mining Framework. 7-step Claude + Google + Reddit + Lovable pipeline. The **cold-start substitute** for founders with no personal problem + no audience. Distinct from [[Pre-Sale Validation Playbook]] (validates known idea) and [[Content-First Validation Playbook]] (creator-led validation).
+
+Concept pages extended (4):
+
+- [[Tweet-as-Launch Playbook]] now **10+ sources** with Alex Finn (Elon-retweeted X-algorithm-thread variant), CJ (tutorial-marketing sustained variant), Polus (debate-attached tweet variant), Jacob+Alex (paid-thread + uncalled-influencer-amplification variant). New **Mechanic 4 added: attach to active platform debate/announcement**.
+- [[Pre-Sale Validation Playbook]] now **4 sources** with John Rush's pre-sale + manual-service-delivery variant (5-sale threshold; iterate the service before iterating the code) and CJ's 1,800-waitlist-from-X-thread variant.
+- [[Build on Growing Platforms Playbook]] now **5 sources** with Leandro / Google Workspace Marketplace.
+- [[Side-Project Marathon Playbook]] now **17+ sources** with Jacob+Alex (7th attempt), CJ (12-in-12 with 11 failed), John Rush (90%→10% failure-rate flip), Alex Finn (novel "audience-accumulation marathon" 3-year X build), Polus, Ramsree. **Two variants now codified**: failure-accumulation + audience-accumulation.
+
+Other notable observations from wave 14:
+
+- **AI-as-builder count** updated to **73+/90 sources**.
+- **Multiple novel mechanics**: tutorial marketing (CJ), cross-promotion ecosystem via code-level integrations (John Rush), micro-steps prompting framework (Alex Finn), Perplexity→Bolt→Cursor sequential pipeline (Polus), platform-vendor partnerships (CJ).
+- **"Bubble can scale to $1M+ ARR"** (Jacob+Alex) — counter to the "Bubble is just for prototyping" assumption. Joins Bo / Thomas / Dustin Bubble case studies.
+- **"Remove the free plan" growth lever** (Leandro) — moved MRR from $5K → $8K in months. Pricing-change diagnostic worth flagging.
+- **HN-spike-doesn't-equal-conversion** (Leandro) — HN drives backlinks + domain rating + visibility, but not direct paying customers. Counter-balance to Yasser/Nevo/Jonathan HN-launch-as-revenue framing.
+
+Wave 14 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 14 (90 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 14 (90 sources). Structural moves executed:
+
+1. **1 new concept page added to Named frameworks**: [[AI-First Idea Discovery Playbook]] (Steph France).
+2. **4 existing concept pages extended**: [[Tweet-as-Launch Playbook]] now 10+ sources with Mechanic 4 added; [[Pre-Sale Validation Playbook]] now 4 sources with John Rush variant; [[Build on Growing Platforms Playbook]] now 5 sources; [[Side-Project Marathon Playbook]] now 17+ sources with audience-accumulation variant codified.
+3. **AI-as-builder count updated** to 73+/90 sources.
+4. **Sources list extended** with 7 new entries.
+5. **Multiple novel mechanics flagged** in wave-14 footer (tutorial marketing, code-level cross-promotion ecosystem, micro-steps prompting, Perplexity→Bolt→Cursor pipeline, platform-vendor partnerships, "remove the free plan" growth lever, HN-spike-≠-conversion).
+
+Wave 14 watch list for next synthesis-review:
+
+- **"Tutorial marketing"** (CJ) — concept-page candidate at 2+ sources. Watch for adjacent.
+- **"Cross-promotion ecosystem via code-level integrations"** (John Rush) — distinct from Katie's email variant. Possible concept page at 2+ sources.
+- **"Micro-steps prompting framework for AI coding"** (Alex Finn) — synthesis sub-pattern under AI-as-builder.
+- **"PLG / self-serve no-sales"** still at 4+ sources from wave 13 + reinforced by Yasser, Jacob+Alex, Polus.
+- **Husband-and-wife co-founder team** still at 2 sources.
+- **Forward-AI-bet thesis** still at 2 sources.
+- **The "Perplexity → Bolt → Cursor" sequential pipeline** (Polus) — novel AI-coding workflow.
+- **The "12-startups-in-12-months challenge" deliberate-marathon variant** (CJ) — adjacent to Florin Pop's 100-startups + Dominico's 6-flips. Possible sub-pattern.
+- **"Remove the free plan" as a growth lever** (Leandro) — pricing-change diagnostic worth flagging.
+
+Commit: wave 14 ingest + synthesis-review wave 14 as a single revertible unit (7 source pages + 1 new concept page + 4 existing concept pages extended + synthesis structural pass + index + this log entry).
