@@ -6,30 +6,41 @@ This page aggregates patterns across founder interviews — what's working, what
 
 ## Monetization patterns
 
-_Pricing models, revenue tiers, freemium vs. paid-only, B2B vs. B2C, ARR/MRR milestones. What works for solo founders at different stages. Note unit economics where founders share them._
+_Pricing models, revenue tiers, freemium vs. paid-only, B2B vs. B2C, ARR/MRR milestones. What works for solo founders at different stages. Note unit economics where founders share them. Sub-grouped post-wave-23 as the section crossed ~25 bullets._
+
+### Subscription models (B2B + consumer + usage-based)
 
 - **3-tier subscription is the default for B2B-ish SaaS.** Basic / mid (usually the most popular) / premium. Savvy Nomad runs this at ~$1k/customer/year ARPU and $1.7M ARR — [[I Make 1.7M a Year in a Boring Niche]].
 - **Hard paywall + weekly/monthly subscription is the default for consumer mobile apps.** No free tier; pay-to-use from day one. Glam Up and Sprout each peaked at ~$150-250K MRR on this model — [[My Two Apps Make 150K a Month Each]]. Flo confirmed via A/B test that hard paywall + 7-day trial beats premium-from-start — [[How This App Makes 35K a Month]]. Mat's Prayer Lock uses $9.99/wk OR $49.99/yr with no free tier and **43% download-to-paid conversion** (one of the best onboarding conversion rates observed on this channel) — [[I Built a 20K Month Mobile App in 6 Months]].
+- **Three-tier subscription with usage anchor** (Starter / Agency / Enterprise) for niche micro-SaaS — Nick's Block to Pin starter at $39/month — [[I Make 16K a Month Even in a Tiny Niche]].
+- **Usage-tier subscription** calibrated to consumption. Lancer: $79/30 proposals → $300/250 proposals → $500 unlimited. Customer self-selects volume tier — [[I Built a 10K SaaS Using Other Peoples Customers]].
 - **Usage-based pricing keyed to a quantifiable variable** works when the product has discrete events. Once charges $2-$50 per event keyed to guest count — [[I Built a 20K App in 83 Days]].
-- **Split user/customer model** can unlock closed ecosystems. Parakeet Chat's inmates are users, families pay $15-20/month — [[I Made 1.5M from an App Youve Never Heard Of]].
-- **Portfolio approach** — many small products totaling $77K/month — [[How I Work 77K Month Solopreneur]]. Florin Pop's explicit articulation: $500K+ across 8 streams (course / SaaS / YouTube / ebook / consulting / freelancing / smaller products), all serving developers. See [[Portfolio of Income Streams]] for the cross-source synthesis — [[I Made 500K From 8 Different Income Streams]].
-- **"Concrete-value pricing" thesis:** sell a quantifiable ROI on the onboarding screen — [[I Make 1.7M a Year in a Boring Niche]].
-- **Pivot for purchasing power.** Sprout (formerly PrepearAI) pivoted from beauty to college-student job-seekers — [[My Two Apps Make 150K a Month Each]].
+- **Per-site / per-seat pricing tiers** for plugin / extension products. Katie's WordPress plugin portfolio uses 1 site / 5 sites / 20 sites tiers + annual OR lifetime option (LTDs ~15% of revenue) — [[I Make 150K a Month From 20 Tiny Apps]].
+
+### Lifetime deals + paywall variants
+
 - **[[Lifetime Deal Launch]]** can generate 6 figures in 24 hours when paired with a warmed audience and a structured pre-launch sequence. Umberto's Flogga hit $120K+ on day one via three-tier LTD ($109/$199/$349) — [[My App Made 120K in 24 Hours]].
 - **LTD + usage-based pricing as a subscription alternative** — Task Magic used both early on because monthly subscription churn was killing unit economics — [[I Spent 24 Hours With a SaaS Millionaire]].
 - **LTD as a Mac-app customer expectation.** Aayush's Elephas keeps LTD permanently because Mac-app buyers expect one-time-payment options for downloadable software; raises LTD price gradually as ARR compounds — [[How I Built a 13K Month SaaS]].
 - **LTD with permanent founding-customer pricing.** Lara's Cleo offered 50% off for life to waitlist beta-launch buyers — "if you buy now, you'll never pay the newer price." Scarcity ("only 500 spots") paired with permanence — [[How My App Hit 60K Month in 2 Months]].
 - **Transaction-abandonment paywall** — if a user dismisses the standard paywall, immediately offer a discounted alternative. Few solo founders implement this; meaningful CRO lever — [[Im 14 and I Built a 14K Month App]].
+
+### Hybrid + unconventional models
+
+- **Split user/customer model** can unlock closed ecosystems. Parakeet Chat's inmates are users, families pay $15-20/month — [[I Made 1.5M from an App Youve Never Heard Of]].
+- **Portfolio approach** — many small products totaling $77K/month — [[How I Work 77K Month Solopreneur]]. Florin Pop's explicit articulation: $500K+ across 8 streams (course / SaaS / YouTube / ebook / consulting / freelancing / smaller products), all serving developers. See [[Portfolio of Income Streams]] for the cross-source synthesis — [[I Made 500K From 8 Different Income Streams]].
+- **Open-source freemium with paid cloud hosting** as the developer-tools monetization shape. Self-hosted free → paid cloud once teams need collaboration features. Jonathan's Chartbrew ($9K MRR) and Nevo's Postiz ($17K MRR, 80% margins, paid cloud + future enterprise self-host support) are two convergent instances; the wave-4 watch-list item "Open-Source Developer Tools Playbook" has now been spun off as [[Open Source SaaS Launch Playbook]] — [[I Built a Niche App to 9K MRR]], [[How I Built It 17K Month Open Source SaaS]].
+- **AdSense monetization for high-volume / low-intent audiences.** Maddox's Duckmath made $15K/month on ~1.5M monthly users at ~1¢ per user-month. Suited to consumer-traffic sites where subscription isn't viable — [[I Make 15K a Month From One Website]].
+- **Pivot for purchasing power.** Sprout (formerly PrepearAI) pivoted from beauty to college-student job-seekers — [[My Two Apps Make 150K a Month Each]].
+- **"Concrete-value pricing" thesis:** sell a quantifiable ROI on the onboarding screen — [[I Make 1.7M a Year in a Boring Niche]].
+
+### B2B economics + sales discipline
+
+- **Connector commission economics:** 20-30% lifetime commission to partners who refer/sign customers. Optionally paired with an upfront "paid intro meeting" fee (Ivan paid $1,000 just to get on a call with a key Upwork coach). See [[Connector Strategy]] — [[I Built a 10K SaaS Using Other Peoples Customers]].
+- **Bottom-of-funnel commercial-intent search as a revenue engine.** Mickey's Late hit $40K MRR with paid CPA target of $120 and CAC kept under 30% of first-year revenue. Discipline beats creativity for B2B-SaaS pricing math — [[Zero to 40K With One Marketing Channel]].
 - **Ad break-even is acceptable at scale.** Joinable spent ~$500K on Google Ads, attributed ~$500K in revenue — 1.0× ROAS — but the actual profit is the multi-year long-tail of subscriber retention beyond first-year payback — [[I Built a 100K Month Android App]].
 - **Charge upfront where you can.** Annual or longer-term prepayment improves cashflow — [[I Make 1.7M a Year in a Boring Niche]].
 - **Charge during beta even at low prices** to validate willingness-to-pay. Thomas charged $25/month from beta on Packager — [[I Make 60K a Month From the Most Boring SaaS]]. Aayush's distilled version: *"Put more buy buttons on the internet"* — the buy button is the validation, not the signup — [[How I Built a 13K Month SaaS]].
-- **Usage-tier subscription** calibrated to consumption. Lancer: $79/30 proposals → $300/250 proposals → $500 unlimited. Customer self-selects volume tier — [[I Built a 10K SaaS Using Other Peoples Customers]].
-- **Connector commission economics:** 20-30% lifetime commission to partners who refer/sign customers. Optionally paired with an upfront "paid intro meeting" fee (Ivan paid $1,000 just to get on a call with a key Upwork coach). See [[Connector Strategy]] — [[I Built a 10K SaaS Using Other Peoples Customers]].
-- **Bottom-of-funnel commercial-intent search as a revenue engine.** Mickey's Late hit $40K MRR with paid CPA target of $120 and CAC kept under 30% of first-year revenue. Discipline beats creativity for B2B-SaaS pricing math — [[Zero to 40K With One Marketing Channel]].
-- **AdSense monetization for high-volume / low-intent audiences.** Maddox's Duckmath made $15K/month on ~1.5M monthly users at ~1¢ per user-month. Suited to consumer-traffic sites where subscription isn't viable — [[I Make 15K a Month From One Website]].
-- **Open-source freemium with paid cloud hosting** as the developer-tools monetization shape. Self-hosted free → paid cloud once teams need collaboration features. Jonathan's Chartbrew ($9K MRR) and Nevo's Postiz ($17K MRR, 80% margins, paid cloud + future enterprise self-host support) are two convergent instances; the wave-4 watch-list item "Open-Source Developer Tools Playbook" has now been spun off as [[Open Source SaaS Launch Playbook]] — [[I Built a Niche App to 9K MRR]], [[How I Built It 17K Month Open Source SaaS]].
-- **Per-site / per-seat pricing tiers** for plugin / extension products. Katie's WordPress plugin portfolio uses 1 site / 5 sites / 20 sites tiers + annual OR lifetime option (LTDs ~15% of revenue) — [[I Make 150K a Month From 20 Tiny Apps]].
-- **Three-tier subscription with usage anchor** (Starter / Agency / Enterprise) for niche micro-SaaS — Nick's Block to Pin starter at $39/month — [[I Make 16K a Month Even in a Tiny Niche]].
 - **Reddit as a paid-impression substitute.** Roman accumulated 11M Reddit impressions in 4 months — equivalent paid-ad spend would be "hundreds of thousands of dollars." Treating Reddit as a free top-of-funnel allows founders without ad budget to compete at impression scale — [[How I Used Reddit to Build a 34K Month SaaS]].
 
 ### Cross-source pricing + unit-economics benchmarks
@@ -751,6 +762,7 @@ Sub-grouped in wave 10 as the cluster crossed ~10+ entries with the new wave-10 
 - [[Personal Holding Company]] — promoted 2026-05-24 post-wave-23. 6+ sources: Greg + Tim + Charlie Chang + Paul Millerd + Alex Lieberman + Hunter Hammonds.
 - [[Productized Service Model]] — promoted 2026-05-24 post-wave-23. 9+ sources: Brett + Charlie/Paired + Nick Buzz + Andre + Carl + Hunter + Alex L + Henry+Dylan + Scott. 5-step playbook.
 - [[Customer Research Flywheel]] — promoted 2026-05-24 post-wave-23. 5+ sources: David Park + Dmytro + David Brusser + Aaron Spivak + Carl Hughes. "Why did you NOT buy" inverted framing.
+- [[Industrial UGC System]] — promoted 2026-05-24 post-wave-23. 4+ sources: Nicole + Blake Anderson + Steven Krohn + Oliver Brocato. Organic content factory at 10s-100s of creators, native-looking videos, ride-the-trend speed.
 
 ---
 

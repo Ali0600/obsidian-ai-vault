@@ -1356,6 +1356,27 @@ Remaining watch-list items after this pass (smaller-scale, can wait):
 
 Commit: 5 Move-1/Move-3 structural additions as a single revertible unit (synthesis page additions + footer block + this log entry).
 
+## [2026-05-24] lint | synthesis-review: Monetization patterns h3 restructure + Industrial UGC System concept-page promotion
+
+Two cleanup moves to close out the apps-domain structural work:
+
+**Move 1: Monetization patterns h3 restructure.** The section was a ~25-bullet flat list at the top of the synthesis page — inconsistent with how Growth tactics, Origin stories, Failed pivots, and Lessons are organized (all use h3 sub-groupings). Restructured into 4 thematic h3 sub-groupings (preserving every original bullet, just regrouping):
+
+- **Subscription models (B2B + consumer + usage-based)** — 3-tier defaults, hard-paywall mobile, usage-tier, usage-keyed, per-site/per-seat.
+- **Lifetime deals + paywall variants** — [[Lifetime Deal Launch]], LTD-as-subscription-alt, LTD-as-Mac-app-expectation, LTD-with-founding-pricing, transaction-abandonment paywall.
+- **Hybrid + unconventional models** — split user/customer, portfolio approach, open-source freemium, AdSense for low-intent, pivot-for-purchasing-power, concrete-value pricing.
+- **B2B economics + sales discipline** — connector commission, bottom-of-funnel commercial-intent search, ad break-even at scale, charge upfront, charge during beta, Reddit as paid-impression substitute.
+
+The existing **Cross-source pricing + unit-economics benchmarks** h3 (added earlier this session) stays at the bottom as the 5th sub-grouping. Monetization patterns now scans the same way the other major sections do.
+
+**Move 2: [[Industrial UGC System]] concept-page promotion.** 4+ sources (Nicole, Blake Anderson, Steven Krohn, Oliver Brocato) — the final clear-threshold concept-page candidate on the watch list. Distinguishing feature: organic UGC ≠ ad spend. The content factory itself is the moat, not any individual creator or piece of content. Covers: thesis (why this exists as a structural answer), 6 common mechanics (multiple-creators-multiple-accounts, native-looking content, ride-the-trend speed, format-multiplication, baseline+performance comp, Posted as productized version), when-it-works-vs-when-it-doesn't, operational risks, cross-source connections to [[Mobile App Marketing Playbook]] / [[Mobile UGC Spark Ads Playbook]] / [[YouTube Creator Partnership Playbook]] / [[Audience As Moat Thesis]].
+
+Updated synthesis page Related section + index Concepts section.
+
+**Status:** apps-domain structural debt now fully cleared. 17 concept pages total. Synthesis page has consistent h3 sub-grouping across every major h2 section. All watch-list patterns at 3+ sources have homes (either dedicated concept pages or named synthesis sub-sections / bullets).
+
+Commit: Monetization h3 restructure + Industrial UGC System concept page + index + this log entry as a single revertible unit.
+
 
 
 
