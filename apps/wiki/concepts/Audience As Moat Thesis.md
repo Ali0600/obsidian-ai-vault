@@ -132,8 +132,34 @@ The capital cost is low. The time cost is high. The asset is permanent.
 - **You're flipping apps fast** ([[Build-to-Flip Playbook]] in pure form) — Adrian / Scrape Creators got to $20K MRR with minimal audience, just Twitter scraping content + DM outreach. Audience-as-moat applies when you're compounding over time, not flipping.
 - **You're cloning into a search-driven niche** — Chris (Wishlist) hit $150K/yr with no audience via pure App Store ASO + reviews. The audience-as-moat thesis is for *direct conversion via trust*; search-driven conversion is a different mechanism.
 - **You have a [[Distribution Partnership Playbook]] alternative** — Hassam's 50/50 equity-for-distribution path skips audience-build entirely.
+- **You're deliberately choosing the harder path** — Sebastian Georgu walked away from his 1M-subscriber YouTube audience to build a SaaS without it. Hit **$250K/mo** in ~9 months. The thesis isn't disproven — he acknowledged the audience helped indirectly (hiring, applications, partner outreach) — but he proved you can also build without using direct audience-to-sales conversion. See [[I Quit YouTube Built a 1M App Without My Audience]].
 
 So the thesis isn't universal. But for **founders building over multi-year horizons with multiple product launches**, the audience-as-moat thesis is the dominant strategic mode.
+
+## The "audience helps directly + indirectly" nuance (Sebastian's variant)
+
+Sebastian Georgu's case study deserves its own discussion because it complicates the strict thesis.
+
+Sebastian had a 1M-subscriber YouTube audience. He **deliberately chose not to use it** for his SaaS launch — no videos about the SaaS, no mailing-list blast, no founder-as-creator posts.
+
+But he still benefited from the audience via **indirect leverage**:
+
+> *"I didn't post videos on my YouTube channel and directly drive traffic to the software, but I did use my personal brand as a leverage a lot. People knew who I was. It was easy for me to reach out to people. Developers did want to work with me from time to time. If I made a post on Twitter about hiring people, I would get applications. I think that also definitely contributes quite a bit to how fast we were able to do it."*
+
+The **two channels of audience leverage**:
+
+| Channel | What it does |
+|---|---|
+| **Direct** | Audience → buyer / customer pipeline |
+| **Indirect** | Audience → developer hiring + partner outreach + credibility on cold contacts + press attention |
+
+Sebastian deliberately gave up the **direct** channel but kept the **indirect** channel.
+
+**The implication:** audience-as-moat operates through both channels even if you only use one. Founders without audience are at a disadvantage on both. Founders with audience can choose how to deploy it.
+
+This is the **weaker form** of the audience-as-moat thesis:
+
+> *"Audience makes everything way easier. You can win without it — but it's harder, and you're giving up free leverage."*
 
 ## Anti-patterns
 
@@ -182,6 +208,7 @@ Pat Walls's framing throughout the channel:
 - [[I Shipped My App in 12 Hours and Now It Makes 15K Month]] — Lewis Pereira / AudioPen: Twitter moat across 15-20 tools.
 - [[I Flipped 4 Apps and Made 500000]] — Lots: 1.2M-Christian-email-list moat across 4 flips.
 - [[My Apps Failed Until I Discovered This Playbook 35K Month Apps]] — Loic / Drop Magic: 500+ YouTube creator-network moat.
+- [[I Quit YouTube Built a 1M App Without My Audience]] — Sebastian Georgu / SaaS: the nuanced counter-example — chose not to use his 1M-subscriber audience for direct sales, but still benefited from indirect audience leverage (hiring, partnerships, credibility). $250K/mo in 9 months.
 
 ## Related
 

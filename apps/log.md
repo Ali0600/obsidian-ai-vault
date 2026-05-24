@@ -542,3 +542,58 @@ Wave 10 watch list for next synthesis-review:
 - **Hackathon-as-distribution** (Connor / RevenueCat Shipathon) still at 1 source.
 
 Commit: wave 10 ingest + synthesis-review wave 10 as a single revertible unit (7 source pages + 4 new concept pages + 1 existing concept page extended + synthesis structural pass + index + this log entry).
+
+## [2026-05-24] ingest | batch wave 11: 7 sources + 3 concept pages
+
+Processed wave 11 — the next 7 unprocessed transcripts (2025-08-27 → 2025-09-20). All 7 had transcripts. After wave 11: 69 sources ingested, ~86 unprocessed remaining.
+
+Sources added (7):
+
+- [[The 1M Mobile App Playbook]] — Steven / PuffCount + Posted: $0 → $44K MRR + 50M+ TikTok views, exited to European studio. The most systematized mobile-app marketing framework on this channel.
+- [[I Quit YouTube Built a 1M App Without My Audience]] — Sebastian Georgu / SaaS: former 1M-subscriber YouTuber, deliberately walked away from audience, $250K/mo SaaS in 9 months.
+- [[My App Makes 41K Month]] — Joe / Weightly: 6+ year side-project marathon at Shutterfly, $41K MRR / $500K/year. Competes with Yelp + OpenTable.
+- [[How I Made 65K in 3 Days]] — Devin / Supergrow: $65K LTD launch via Rocket Up platform broker (40% cut). Now $230K/year.
+- [[Our Simple App Made 100K in 90 Days]] — Nikita + Yevghini / Natural Right: $100K in 90 days via TikTok 1:1 replication, non-native English founders from Serbia + Poland.
+- [[This App Made Over 1M]] — Anya / Rooted: panic-attack relief app, $1M+ lifetime + 4M+ downloads, built solo over 6+ years with 4-day-week schedule.
+- [[How I Built a 4M Business Simple Strategy]] — Sean / Alia: $0 → $4M ARR in a year after repositioning the company (same product, different framing).
+
+Concept pages spun off (3):
+
+- [[Mobile App Marketing Playbook]] (Steven) — 3-phase framework (research / organic / paid). Distinct from [[Mobile UGC Spark Ads Playbook]].
+- [[Repositioning Playbook]] (Sean) — post-launch framing pivot, 4-vector framework tested sequentially.
+- [[Non-Native-English AI Bridge Playbook]] — cross-source meta-concept across 3+ founders. Was on watch list since wave 7; wave 11 added the 3rd source (Nikita + Yevghini) to push past threshold.
+
+Concept pages extended:
+
+- [[Audience As Moat Thesis]] now at 8 sources with Sebastian Georgu's nuanced counter-example. Thesis weakens to: *"audience helps via both direct + indirect channels; you can win without it, but it's harder."*
+- [[Validated But Better Thesis]] extended from 11+ → 13+ sources with wave 11 additions (Joe, Devin, Nikita+Yevghini).
+
+Other notable observations from wave 11:
+
+- **"Side-project marathon" pattern** now at 6+ sources (Lewis, Max, Dominico, Chris, Praneeth, Joe, Anya). Strong candidate for Lessons cluster or concept page next review.
+- **"Solve a problem you have in your own life"** now at 9+ sources (Ethan, Steve, Bo, Mat, Pri, Nick Sweeney, Chris, John Makavoy, Anya, Joe). Possible first-class synthesis-bullet promotion.
+- **"Compete with billion-dollar giants via narrow focus"** at 3+ sources (Will Cannon, Praneeth, Joe).
+- **Devin's Rocket Up LTD platform** is the explicit platform-broker variant of [[10-Step LTD-Funded SaaS Playbook]].
+- **Steven's "Posted"** is the productized variant of the creator-multiplication mechanic.
+
+Wave 11 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 11 (69 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 11 (69 sources). Structural moves executed:
+
+1. **3 new concept pages added to Named frameworks**: [[Mobile App Marketing Playbook]], [[Repositioning Playbook]], [[Non-Native-English AI Bridge Playbook]] (cross-source promotion from watch list).
+2. **2 existing concept pages extended**: [[Audience As Moat Thesis]] now at 8 sources; [[Validated But Better Thesis]] now at 13+ sources.
+3. **AI-as-builder count updated** to 54+/69 sources.
+4. **Sources list extended** with 7 new entries.
+
+Wave 11 watch list for next synthesis-review:
+
+- "Side-project marathon" pattern at 6+ sources — strong candidate for Lessons cluster or concept page.
+- "Solve a problem you have in your own life" at 9+ sources — possible synthesis bullet promotion.
+- "Compete with billion-dollar giants via narrow focus" at 3+ sources.
+- "Simplicity as moat / UX-as-multiplier" still at 5+ sources from wave 8.
+- Will Cannon's "1-2-star reviews as differentiation" + Anya's "user-review-keyword-matching" — novel tactics.
+- Joseph + Teemo's "have a job" thesis for B2B-idea-discovery — contrarian and worth tracking.
+
+Commit: wave 11 ingest + synthesis-review wave 11 as a single revertible unit (7 source pages + 3 new concept pages + 2 existing concept pages extended + synthesis structural pass + index + this log entry).
