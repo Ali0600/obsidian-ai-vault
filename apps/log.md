@@ -1151,3 +1151,51 @@ Wave 20 watch list flagged above. Synthesis page sections holding within capacit
 
 Commit: wave 20 ingest + synthesis-review wave 20 as a single revertible unit (6 source pages + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
 
+## [2026-05-24] ingest | batch wave 21: 7 source pages from 8 transcripts (multipreneur + YouTube + no-code + solopreneur + author + DTC + paired David Park/Brett/Pat Walls)
+
+Processed 8 transcripts → 7 source pages (Brett Williams's two interviews consolidated into one paired source page). Wave 21 lens: **multipreneur + non-coder no-code + solopreneur + author + DTC variants** + extending the David Park / Pat Walls / Brett Williams paired-interview cross-references.
+
+Source pages written:
+
+- [[I Make 2-4M Year With 6 YouTube Channels]] — Charlie Chang: $2.4M/year, 6+ YouTube channels + Paired staffing
+- [[I Built A 1M AI App No Code]] — David Brusser / Formula Bot: $26K MRR Bubble.io no-code, Reddit launch viral, Microsoft platform-trap cautionary
+- [[The Underdog From His Parents Basement to 25M]] — David Park / Jenny AI (paired with wave-16 The 10M AI SaaS Playbook): decade-of-failing arc, "ask why users dislike your product"
+- [[The 1-8M Solopreneur Playbook]] — Brett Williams / Design Joy (paired 2023-05 + 2024-01 interviews, consolidated): $1.8M/yr productized design, async-only boundaries, 5-step Pat Walls playbook framing
+- [[How I Built A 1M Business From This Starbucks]] — Pat Walls / Starter Story origin (paired with wave-17/19): Starbucks deep-work commitment device + Klaviyo $12K trigger
+- [[I Quit My 250K Job To Become an Author]] — Paul Millerd / The Pathless Path: self-published author, $125-130K royalties, "remove money from the work that matters" thesis
+- [[The Underdog He Turned His Last 4000 Into 48M]] — Aaron Spivak / Hush Blankets: $4K → $48M acquisition, "call every customer who stopped buying" mechanic, $1M Kickstarter in 30 days
+
+**No new concept pages this wave** — continuing wave-17/18/19/20 discipline. Existing concept pages reinforced:
+
+- [[Portfolio of Income Streams]] — **multipreneur thesis now at 3-4+ sources** (Greg + Tim + Charlie Chang + Paul Millerd as creator-portfolio variant). Crosses the concept-page promotion threshold but per discipline, deferred to next synthesis-review.
+- [[Side-Project Marathon Playbook]] — now 37+ sources (Paul's 100-day Quora pre-quit + Brett's 3.5 years + Pat's daily-Starbucks + Aaron's nights-while-juice-shop).
+- [[Bootstrap Freedom Thesis]] — now 14+ sources (David Brusser deliberate-bootstrap + Aaron Spivak declined-investors-through-$48M + Paul "light it on fire for the work that matters" + David Park declined-cancer-era-acquisition).
+
+Updated `apps/wiki/synthesis/Indie App Founders.md` AI-as-builder count to 97+/137 (David Brusser / Bubble.io added). Sources list extended with 7 new entries. Wave-21 footer appended with structural moves + extensive watch list.
+
+Wave 21 watch list for next synthesis-review:
+
+- **[[Customer Research Flywheel]] strong NEW concept-page candidate** at 4+ sources (David Park ask-why-dislike + Dmytro post-churn yes/no email + David Brusser take-complaint-calls + Aaron Spivak call-churned-customers). Recommended for promotion.
+- **[[Productized Service Model]] concept-page candidate** at 3+ sources (Brett Williams + Charlie Chang Paired + Nick Buzz Baked.design + Andre/ListKit).
+- **[[Solopreneur With Boundaries]] concept-page candidate** at 3+ sources (Brett + Marc Lou + Dmytro + multiple deliberate-solo postures).
+- **Multipreneur concept page** at 3-4+ sources — ready for promotion.
+- **The Microsoft "free add-on" platform-trap** (David Brusser) — worth surfacing in Build-on-Growing-Platforms playbook as cautionary instance.
+- **"Geographic arbitrage to extend runway"** (David Park → Malaysia + Marc Lou → Bali + multiple) — 2+ sources.
+- **"Audience-as-distribution-for-adjacent-business"** pattern now at 4+ sources (Charlie Chang + Greg Eisenberg + Pat Walls + Mark+Julia/Papermark).
+- Multiple novel tactical artifacts flagged (Pat Walls Starbucks commitment device, Paul's "remove money," 2-stage Reddit virality, Kickstarter as MRR-bootstrap, TV-as-press-flywheel).
+
+Wave 21 also triggered the **synthesis-review structural pass** (logged below).
+
+## [2026-05-24] lint | synthesis review: Indie App Founders wave 21 (137 sources)
+
+Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 21 (137 sources). Structural moves executed:
+
+1. **No new concept pages this wave** — maintaining the wave-17/18/19/20 discipline.
+2. **3 existing concept pages reinforced**: [[Portfolio of Income Streams]] (multipreneur thesis at 3-4+ sources, crosses threshold), [[Side-Project Marathon Playbook]] (37+ sources), [[Bootstrap Freedom Thesis]] (14+ sources).
+3. **AI-as-builder count updated** to 97+/137 sources (David Brusser / Bubble.io added).
+4. **Sources list extended** with 7 new entries.
+5. **Multiple novel mechanics flagged** including 4 distinct customer-research-as-product-mechanic instances suggesting a [[Customer Research Flywheel]] consolidation concept-page.
+
+Commit: wave 21 ingest + synthesis-review wave 21 as a single revertible unit (7 source pages covering 8 transcripts + 3 concept pages reinforced + synthesis structural pass + index + this log entry).
+
+

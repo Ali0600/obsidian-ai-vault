@@ -191,10 +191,17 @@ Format: `- [[Page Name]] — one-line summary (N sources)`
 - [[I Built This 5M Year Business From A Van]] — Jeremy / Van Man: $5M+/year natural toothpaste. Twitter-community-as-product-foundation + meme-marketing (1 source)
 - [[I Made 30M With My Side Project]] — Kevin Espiritu / Epic Gardening: tens of millions/year. 6-year 3×/yearly compounding. Creator → product-line pivot (1 source)
 - [[The Underdog From Dead Broke to 30M]] — Casey Hollow / Qalo: $30M revenue / $100M lifetime silicone wedding rings. Hand-trimmed 50K rings + Andy Dalton Hard Knocks inflection (1 source)
+- [[I Make 2-4M Year With 6 YouTube Channels]] — Charlie Chang: $2.4M/year across 6+ YouTube channels + Paired staffing co. Multipreneur thesis. "Age + big number + dollar amount" title formula (1 source)
+- [[I Built A 1M AI App No Code]] — David Brusser / Formula Bot: $26K MRR / $2.7M ARR / 750K users on Bubble.io. Reddit r/excel→r/InternetIsBeautiful 2-stage viral launch. Microsoft platform-trap cautionary tale (1 source)
+- [[The Underdog From His Parents Basement to 25M]] — David Park / Jenny AI (paired with wave-16): decade-of-failing + Calacanis $100K + Zay Khan Twitter thread + thyroid cancer + declined to sell. "Ask why users dislike your product" (1 source, paired)
+- [[The 1-8M Solopreneur Playbook]] — Brett Williams / Design Joy (covers 2 paired interviews): $1.8M/year productized design, zero employees, 6 hrs/day, $176/month total cost. 5-step Pat Walls playbook (1 source, paired)
+- [[How I Built A 1M Business From This Starbucks]] — Pat Walls / Starter Story origin: deep-work daily ritual + Klaviyo $12K sponsorship as quit-trigger (1 source, paired)
+- [[I Quit My 250K Job To Become an Author]] — Paul Millerd / The Pathless Path: quit $250K consulting → self-published author $125-130K total royalties. "Remove money from the work that matters" (1 source)
+- [[The Underdog He Turned His Last 4000 Into 48M]] — Aaron Spivak / Hush Blankets: $4K → $48M acquisition. "Call every customer who stopped buying" → cooling weighted blanket → $1M Kickstarter in 30 days (1 source)
 
 ## Synthesis
 
-- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (130 sources)
+- [[Indie App Founders]] — patterns across founder interviews: monetization, build stacks, AI-as-builder posture, marketing, growth, origin stories, failed pivots, lessons (137 sources)
 
 ---
 
