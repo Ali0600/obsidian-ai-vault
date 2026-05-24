@@ -1411,6 +1411,37 @@ Also deferred (Pass 4 wishlist): 5 evidence-gap source candidates for future ing
 
 Commit: 13 back-links + 6 prose wikilinks as a single revertible unit (15 source/synthesis files touched + this log entry).
 
+## [2026-05-24] note | schema update + lint Pass 5 cross-page connections
+
+Two follow-ups to the wave-23 cleanup + lint Pass 2 work.
+
+**Schema update — root CLAUDE.md §7 gains 2 operational rules** lifted from the apps-domain structural-debt incident (waves 17-22 deferral pattern + Pass 2 back-link debt):
+
+1. **"Promote concept pages at the wave that crosses the threshold, not in a deferred pass."** When a pattern hits 3+ sources during batch ingest, promote it in the same wave's commit while sources are fresh in context. Don't accumulate "concept-page candidates" on a watch list across multiple waves. Documents the apps-domain wave-17-through-wave-22 case study as the cost-of-deferral evidence.
+
+2. **"A concept-page promotion isn't complete until the back-links exist."** Adding a concept page without back-links from each cited source page leaves the new page invisible from graph view + Obsidian's backlinks panel. The "promote → add back-links" sequence is one atomic step, not two.
+
+Both rules apply going forward to all four domains (apps / money / politics / stocks). Lifting them now — before any new-domain work starts — prevents repeating the same debt pattern in stocks / money / politics.
+
+**Lint Pass 5 cross-page connections — 4 edits**:
+
+- [[Pre-Sale Validation Playbook]] now references [[Customer Research Flywheel]] (reverse link — Customer Research Flywheel already linked here). Sibling validation mechanics at different trigger moments (pre-purchase swipe vs post-purchase/churn outreach).
+- [[Industrial UGC System]] ↔ [[Influencer Marketing for Indie Apps]] — both directions added. Adjacent / distinct: industrial UGC = internal creators in founder's brand voice; influencer marketing = external creators with their own audiences. Two ends of the creator-economy spectrum.
+- [[Portfolio of Income Streams]] now references [[Personal Holding Company]] (reverse link — Personal Holding Company already linked here). Adjacent / distinct: holdco = CEO-managed variant, Portfolio of Income Streams = solo-operator variant.
+
+Both moves close out the post-wave-23 cleanup + lint work. Apps domain is now fully consolidated:
+
+- 152 source pages, 53 concept pages, 1 entity, 1 synthesis page.
+- All concept-page promotion thresholds met.
+- All back-links bidirectional.
+- All synthesis sub-grouping consistent.
+- All cross-page connection gaps closed.
+- Schema rules lifted into root CLAUDE.md.
+
+The apps-domain work is complete. The next session can pivot to a new domain (stocks recommended) without leaving apps-domain debt behind.
+
+Commit: root CLAUDE.md schema update + 4 cross-page connection edits + this log entry as a single revertible unit.
+
 
 
 

@@ -200,5 +200,6 @@ Florin's distilled version: *"Stop comparing your level 3 with someone's level 2
 
 - [[Multi-Product Cross-Promotion]] — horizontal portfolio variant (same product type)
 - [[Tentpole Strategy]] — vertical-funnel portfolio variant
+- [[Personal Holding Company]] — adjacent but different. Holdco is the CEO-managed structural variant (founder owns the entities, hires CEOs to run them). Portfolio of Income Streams is the solo-operator variant (founder runs each project themselves, sequentially).
 - [[Micro-SaaS Niche Playbook]] — focus-on-one-thing counterpoint
 - [[Indie App Founders]] — synthesis

@@ -112,6 +112,7 @@ This is the first explicit "industrial UGC as a service" articulation in the cor
 - [[Mobile App Marketing Playbook]] — Steven's 3-phase framework (industrial UGC is phase 2).
 - [[Mobile UGC Spark Ads Playbook]] — Mat's amplification mechanism on top of organic UGC.
 - [[YouTube Creator Partnership Playbook]] — Loic's external-creator scale (500+) but different relationship structure.
+- [[Influencer Marketing for Indie Apps]] — adjacent / distinct. Influencer marketing pays external creators with their own audiences; industrial UGC operates internal creators in the founder's brand voice. Two ends of the creator-economy spectrum.
 - [[Audience As Moat Thesis]] — the system-as-moat counter-variant.
 - [[Build Stacks and Tools]] — tool catalog.
 - [[Indie App Founders]] — synthesis hub.

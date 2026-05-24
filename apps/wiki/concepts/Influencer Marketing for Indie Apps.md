@@ -80,5 +80,6 @@ Direct sources from the wiki:
 
 ## Related
 
+- [[Industrial UGC System]] — adjacent / distinct. The internal-creator-factory variant where the founder operates 10s-100s of accounts in their own brand voice. Influencer marketing pays external creators with audiences; industrial UGC operates internal creators without independent audiences.
 - [[Indie App Founders]] — synthesis page; this concept appears under Marketing channels as a single summary bullet.
 - [[apps/index|Apps domain index]]

@@ -268,6 +268,7 @@ The "5 sales is enough" threshold is novel — Gil's framework requires 50, John
 
 - [[Pre-Launch Waitlist Playbook]] — sibling launch-day-peak validation
 - [[Content-First Validation Playbook]] — sibling viral-content validation
+- [[Customer Research Flywheel]] — sibling validation-via-customer-outreach mechanic. Pre-sale validates *before* any product exists (credit-card swipe = the test); Customer Research Flywheel validates *after* purchase or churn (inverted "why did you NOT buy" framing). Both pre-revenue validation, different trigger moments.
 - [[Distribution Partnership Playbook]] — alternative path for no-audience founders
 - [[Build in Public Playbook]] — audience-build prerequisite
 - [[Indie App Founders]] — synthesis
