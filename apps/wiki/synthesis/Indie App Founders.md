@@ -691,12 +691,34 @@ Sub-grouped in wave 10 as the cluster crossed ~10+ entries with the new wave-10 
 - [[Starter Story]] — the channel feeding most of these sources.
 - [[Build Stacks and Tools]] — inverse-view tool catalog.
 - [[Commitment Metric]] — Brian's pre-build validation framework, spun off in synthesis-review wave 1.
+- [[Personal Holding Company]] — promoted 2026-05-24 post-wave-23. 6+ sources: Greg + Tim + Charlie Chang + Paul Millerd + Alex Lieberman + Hunter Hammonds.
+- [[Productized Service Model]] — promoted 2026-05-24 post-wave-23. 9+ sources: Brett + Charlie/Paired + Nick Buzz + Andre + Carl + Hunter + Alex L + Henry+Dylan + Scott. 5-step playbook.
+- [[Customer Research Flywheel]] — promoted 2026-05-24 post-wave-23. 5+ sources: David Park + Dmytro + David Brusser + Aaron Spivak + Carl Hughes. "Why did you NOT buy" inverted framing.
+
+---
+
+_Post-wave-23 synthesis-review: 3 overdue concept pages promoted (2026-05-24):_
+
+After wave 23 closed the apps backlog at 152 sources, executed the 3 overdue concept-page promotions that had been queued through wave-17 through wave-22:
+
+- **[[Personal Holding Company]]** — 6+ sources. Two variants: pure holdco (Alex Lieberman, Hunter Hammonds) + creator-multipreneur (Greg, Tim, Charlie, Paul).
+- **[[Productized Service Model]]** — 9+ sources. 5-step Brett Williams / Pat Walls playbook + niche-down ladder + "$500-vs-$5K client" math + retainer-vs-one-off pricing.
+- **[[Customer Research Flywheel]]** — 5+ sources. The unifying mechanic: "ask why did you NOT buy" inverted framing → hypothesis-guided single-question outreach → same customers become launch audience for the fix.
+
+Carryover watch list for next synthesis-review (still pending):
+
+- **"Industrial UGC system"** at 4+ sources (Nicole + Blake Anderson + Steven Krohn + Oliver Brocato) — possible concept page or synthesis bullet.
+- **"Near-death event as career-forcing function"** at 6+ sources (David Park / cancer + Alex Lieberman / father's stroke + Ryan Chen / paralysis + Tim Stoddard / recovery + Aaron Spivak / business near-death + Justin Welsh / panic attack) — synthesis bullet candidate.
+- **"Move back into parents' house" runway extension** at 4+ sources (Sherman Hu + David Park + Adam Liddle + Jack Frics).
+- **"Acquisition-as-business-path / ETA"** at 3+ sources (Thomas Smale + Carl Hughes + John Rush).
+- **"Novel cold-outreach class"** at 4+ sources (squatter marketing + custom onesie + free-work-in-public + public Twitter tag).
+- Multiple novel benchmarks for a possible "Pricing + Benchmarks" sub-section.
 
 ---
 
 _Last reviewed: 2026-05-24 (synthesis-review wave 23, 152 sources — 8 added in wave 23 batch ingest — backlog of Pat Walls's 2023 archive cleared). Wave 23 structural moves executed:
 
-1. **No new concept pages this wave** — continuing the wave-17 through wave-22 discipline. The 3 overdue concept-page candidates from wave 22 ([[Personal Holding Company]], [[Productized Service Model]], [[Customer Research Flywheel]]) remain queued for next synthesis-review.
+1. **No new concept pages this wave** during the ingest pass — but **3 overdue promotions executed immediately after wave 23** in a dedicated synthesis-review step (see block above): [[Personal Holding Company]], [[Productized Service Model]], [[Customer Research Flywheel]].
 
 2. **Multiple existing concept pages reinforced**:
    - [[Productized Service Model]] reinforced again with Scott (B2B SaaS video) + Carl Hughes (Draft.dev, wave 22) — **now 9+ sources** for the model.

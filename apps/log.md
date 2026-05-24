@@ -1303,6 +1303,33 @@ Reviewed `apps/wiki/synthesis/Indie App Founders.md` after wave 23 (152 sources)
 
 Commit: wave 23 ingest + synthesis-review wave 23 as a single revertible unit (8 source pages + 5+ concept pages reinforced + synthesis structural pass + index + this log entry). **Marks the end of the initial apps-domain ingestion campaign — 152 source pages, 4+ months of Starter Story content fully cataloged.**
 
+## [2026-05-24] lint | synthesis-review: 3 overdue concept-page promotions
+
+Honest assessment first: the wave-17 through wave-22 discipline of "no new concept pages this wave" was right when patterns were at 2 sources, but should have flexed once the multipreneur thesis hit 3 sources in wave 19-20. Deferring repeatedly meant accumulating a growing watch-list and writing the concept pages cold rather than while the sources were fresh in context. **Going forward the rule is: promote at 3+ sources during the wave that crosses the threshold, not in a deferred pass.**
+
+Executed the 3 overdue concept-page promotions that had been queued through wave-17 through wave-22:
+
+- **[[Personal Holding Company]]** — 6+ sources. Two variants documented: pure holdco (Alex Lieberman / Story Arb, Hunter Hammonds / Assembly with formal entity + CEO comp + equity distribution) and creator-multipreneur (Greg Eisenberg / Late Checkout, Tim Stoddard / 3 businesses, Charlie Chang / 6+ YouTube + Paired, Paul Millerd / book + Strategy U + workshops). Common mechanics + risks + adjacent contrasts ([[Solopreneur With Boundaries]] counter, [[Build-to-Flip Playbook]] different exit) covered.
+
+- **[[Productized Service Model]]** — 9+ sources. Cleanest 5-step Brett Williams / Pat Walls playbook articulated as the spine (demand-based pricing → async boundaries → $5K-vs-$500-client targeting → high-demand-low-touch → build-once-sell-forever). All 9 sources documented: Brett, Charlie/Paired, Nick Buzz/Baked, Andre/ListKit, Carl/Draft.dev, Hunter/Assembly, Alex L/Story Arb, Henry+Dylan/Clip.co, Scott. Income-ceiling pattern surfaced: solo-bounded ~$1.8M, holdco ~$5M+.
+
+- **[[Customer Research Flywheel]]** — 5+ sources. The unifying inversion: "ask why did you NOT buy, not why do you like it." 5 source-specific mechanics in detail (David Park's "ask why dislike", Dmytro's post-churn yes/no email, David Brusser's "customers email me complaints → I require a call", Aaron Spivak's Calendly-to-every-churned-customer, Carl Hughes's pre-build competitor-customer interviews). Common patterns + why-this-works-vs-alternatives covered.
+
+Updated `apps/wiki/synthesis/Indie App Founders.md` Related section with the 3 new concept page wikilinks + added a dedicated "Post-wave-23 synthesis-review" block above the wave-23 footer documenting the promotions + carrying over the remaining watch list.
+
+Updated `apps/index.md` Concepts section with the 3 new entries.
+
+Carryover watch list for next synthesis-review (now smaller):
+
+- "Industrial UGC system" at 4+ sources — possible concept page or synthesis bullet.
+- "Near-death event as career-forcing function" at 6+ sources — synthesis bullet.
+- "Move back into parents' house" at 4+ sources — synthesis bullet.
+- "Acquisition-as-business-path / ETA" at 3+ sources — synthesis bullet.
+- "Novel cold-outreach class" at 4+ sources — synthesis sub-section.
+- Multiple novel benchmarks for a "Pricing + Benchmarks" sub-section.
+
+Commit: 3 concept-page promotions as a single revertible unit (3 new concept files + synthesis page update + index update + this log entry).
+
 
 
 
